@@ -79,6 +79,7 @@ def merge(existing: list[tuple[str, str, str]], saldo: list[tuple[str, str, str]
     # being correctly produced by saldo_convert.py: ~96k pairs / ~109k
     # readings dictionary-wide were affected before this fix.
     existing_form_lemma = {(f, l) for f, l, _ in existing}
+    existing_noun_form_lemma = {(f, l) for f, l, t in existing if t.startswith("NN:")}
 
     added = []
     added_set = set()
@@ -86,7 +87,15 @@ def merge(existing: list[tuple[str, str, str]], saldo: list[tuple[str, str, str]
         form, lemma, tag = row
         if row in existing_set or row in added_set:
             continue
-        if (form, lemma) in existing_form_lemma:
+        # Noun plural readings are the exception: the old dictionary often
+        # has only the singular reading of a zero-plural noun (poäng,
+        # nagellack, vaccin, millimeter), which made "tre poäng" look like a
+        # number error. Adding a plural reading never removes one.
+        # Only where the old entry is already a noun: "om" (ohm) and "te"
+        # must not gain noun readings next to their function-word ones.
+        if (form, lemma) in existing_form_lemma and not (
+                tag.startswith(("NN:OF:PLU", "NN:BF:PLU"))
+                and (form, lemma) in existing_noun_form_lemma):
             continue
         added.append(row)
         added_set.add(row)
