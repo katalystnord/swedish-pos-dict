@@ -46,7 +46,17 @@ SKIP_MSD_TOKENS = {"c", "cm", "ci", "sms"}
 PARADIGM_GENDER_RE = re.compile(r"^nn_\d*([un])[a-z]?_")
 
 
+# Plural-only nouns (pluralia tantum: kläder, inälvor, stadgar, griller) have
+# a "p" in the gender slot and no singular forms, so the dual-gender path,
+# which pairs plurals against a singular, dropped them. "np" already parses
+# as neuter above (ordalag); rp/dp/ip are utrum by default (kläder,
+# tropikerna, honoratiores). Gender is not visible in plural agreement.
+PLURAL_ONLY_RE = re.compile(r"^nn_[rdi]p_")
+
+
 def noun_gender_from_paradigm(paradigm: str) -> str | None:
+    if PLURAL_ONLY_RE.match(paradigm):
+        return "UTR"
     m = PARADIGM_GENDER_RE.match(paradigm)
     if not m:
         return None
