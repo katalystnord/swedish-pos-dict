@@ -295611,6 +295611,7 @@ gales	gala	VB:PRS:KONJ:PF
 gols	gala	VB:PRT:PF
 gole	gala	VB:PRT:KONJ
 goles	gala	VB:PRT:KONJ:PF
+galas	gala	VB:INF:PF
 galits	gala	VB:SUP:PF
 galts	gala	VB:SUP:PF
 galande	gala	VB:PREPC
@@ -295980,6 +295981,8 @@ trädde	träda	VB:PRT
 trädades	träda	VB:PRT:PF
 träddes	träda	VB:PRT:PF
 träd	träda	VB:IMP
+träda	träda	VB:INF
+trädas	träda	VB:INF:PF
 trädat	träda	VB:SUP
 trätt	träda	VB:SUP
 trädats	träda	VB:SUP:PF
@@ -296219,6 +296222,7 @@ svälts	svälta	VB:PPC:NEU:GEN
 svältas	svälta	VB:PPC:PLU:GEN
 svälte	svälta	VB:PPC:PLU
 svältes	svälta	VB:PPC:PLU:GEN
+stupas	stupa	VB:PRS:PF
 stupe	stupa	VB:PRS:KONJ
 stupes	stupa	VB:PRS:KONJ:PF
 stöp	stupa	VB:PRT
@@ -296226,6 +296230,7 @@ stöps	stupa	VB:PRT:PF
 stupades	stupa	VB:PRT:PF
 stöpe	stupa	VB:PRT:KONJ
 stöpes	stupa	VB:PRT:KONJ:PF
+stupas	stupa	VB:INF:PF
 stupats	stupa	VB:SUP:PF
 stupandes	stupa	VB:PREPC:GEN
 stupad	stupa	VB:PPC:UTR
@@ -296335,9 +296340,14 @@ sumnas	simma	VB:PPC:PLU:GEN
 sumne	simma	VB:PPC:PLU
 sumnes	simma	VB:PPC:PLU:GEN
 nästar	nästa	VB:PRS
+nästas	nästa	VB:PRS:PF
 nästade	nästa	VB:PRT
+näste	nästa	VB:PRT
 nästades	nästa	VB:PRT:PF
 nästes	nästa	VB:PRT:PF
+nästa	nästa	VB:IMP
+nästa	nästa	VB:INF
+nästas	nästa	VB:INF:PF
 nästat	nästa	VB:SUP
 nästats	nästa	VB:SUP:PF
 nästande	nästa	VB:PREPC
@@ -296778,11 +296788,13 @@ spädds	spä	VB:PPC:UTR:GEN
 spädda	spä	VB:PPC:PLU
 späddas	spä	VB:PPC:PLU:GEN
 råder	rå	VB:PRS
+rås	rå	VB:PRS:PF
 råds	rå	VB:PRS:PF
 råddes	rå	VB:PRT:PF
 råd	rå	VB:IMP
 råda	rå	VB:INF
 rådas	rå	VB:INF:PF
+rås	rå	VB:INF:PF
 råtts	rå	VB:SUP:PF
 rådande	rå	VB:PREPC
 rående	rå	VB:PREPC
@@ -297861,6 +297873,7 @@ pipes	pipa	VB:PRS:KONJ:PF
 peps	pipa	VB:PRT:PF
 pipe	pipa	VB:PRT:KONJ
 pipes	pipa	VB:PRT:KONJ:PF
+pipas	pipa	VB:INF:PF
 pipits	pipa	VB:SUP:PF
 pipande	pipa	VB:PREPC
 pipandes	pipa	VB:PREPC:GEN
@@ -298289,6 +298302,7 @@ slinkes	slinka	VB:PRS:KONJ:PF
 slanks	slinka	VB:PRT:PF
 slunke	slinka	VB:PRT:KONJ
 slunkes	slinka	VB:PRT:KONJ:PF
+slinkas	slinka	VB:INF:PF
 slunkits	slinka	VB:SUP:PF
 slinkande	slinka	VB:PREPC
 slinkandes	slinka	VB:PREPC:GEN
@@ -300085,6 +300099,7 @@ dragets	dra	VB:PPC:NEU:GEN
 dragnas	dra	VB:PPC:PLU:GEN
 dragne	dra	VB:PPC:PLU
 dragnes	dra	VB:PPC:PLU:GEN
+deltas	delta	VB:PRS:PF
 deltages	delta	VB:PRS:PF
 deltags	delta	VB:PRS:PF
 deltage	delta	VB:PRS:KONJ
@@ -300093,6 +300108,7 @@ deltogs	delta	VB:PRT:PF
 deltoge	delta	VB:PRT:KONJ
 deltoges	delta	VB:PRT:KONJ:PF
 deltag	delta	VB:IMP
+deltas	delta	VB:INF:PF
 deltagas	delta	VB:INF:PF
 deltagits	delta	VB:SUP:PF
 deltagande	delta	VB:PREPC
@@ -302743,6 +302759,7 @@ kommes	komma	VB:PRS:PF
 kommes	komma	VB:PRS:KONJ:PF
 koms	komma	VB:PRT:PF
 kommes	komma	VB:PRT:KONJ:PF
+kommas	komma	VB:INF:PF
 kommits	komma	VB:SUP:PF
 kommandes	komma	VB:PREPC:GEN
 kommens	komma	VB:PPC:UTR:GEN
@@ -305947,6 +305964,7 @@ sprickes	spricka	VB:PRS:KONJ:PF
 spracks	spricka	VB:PRT:PF
 sprucke	spricka	VB:PRT:KONJ
 spruckes	spricka	VB:PRT:KONJ:PF
+sprickas	spricka	VB:INF:PF
 spruckits	spricka	VB:SUP:PF
 sprickande	spricka	VB:PREPC
 sprickandes	spricka	VB:PREPC:GEN
@@ -306996,8 +307014,12 @@ troendes	tro	VB:PREPC:GEN
 trodds	tro	VB:PPC:UTR:GEN
 troddas	tro	VB:PPC:PLU:GEN
 tilltror	tilltro	VB:PRS
+tilltros	tilltro	VB:PRS:PF
 tilltrodde	tilltro	VB:PRT
 tilltroddes	tilltro	VB:PRT:PF
+tilltro	tilltro	VB:IMP
+tilltro	tilltro	VB:INF
+tilltros	tilltro	VB:INF:PF
 tilltrott	tilltro	VB:SUP
 tilltrotts	tilltro	VB:SUP:PF
 tilltroende	tilltro	VB:PREPC
@@ -307065,8 +307087,13 @@ sammanbotts	sammanbo	VB:PPC:NEU:GEN
 sammanbodda	sammanbo	VB:PPC:PLU
 sammanboddas	sammanbo	VB:PPC:PLU:GEN
 sammanboddes	sammanbo	VB:PPC:PLU:GEN
+sambor	sambo	VB:PRS
+sambos	sambo	VB:PRS:PF
 sambodde	sambo	VB:PRT
 samboddes	sambo	VB:PRT:PF
+sambo	sambo	VB:IMP
+sambo	sambo	VB:INF
+sambos	sambo	VB:INF:PF
 sambott	sambo	VB:SUP
 sambotts	sambo	VB:SUP:PF
 samboende	sambo	VB:PREPC
@@ -308581,6 +308608,7 @@ värmandes	värma	VB:PREPC:GEN
 värmds	värma	VB:PPC:UTR:GEN
 värmdas	värma	VB:PPC:PLU:GEN
 värjes	värja	VB:PRS:PF
+värjas	värja	VB:INF:PF
 värjandes	värja	VB:PREPC:GEN
 värjd	värja	VB:PPC:UTR
 värjds	värja	VB:PPC:UTR:GEN
@@ -309742,6 +309770,8 @@ längs	länga	VB:PRS:PF
 längde	länga	VB:PRT
 längdes	länga	VB:PRT:PF
 läng	länga	VB:IMP
+länga	länga	VB:INF
+längas	länga	VB:INF:PF
 längt	länga	VB:SUP
 längts	länga	VB:SUP:PF
 längande	länga	VB:PREPC
@@ -312280,6 +312310,7 @@ hötte	hötta	VB:PPC:PLU
 höttes	hötta	VB:PPC:PLU:GEN
 hyttade	hytta	VB:PRT
 hyttades	hytta	VB:PRT:PF
+hyttas	hytta	VB:INF:PF
 hyttat	hytta	VB:SUP
 hyttats	hytta	VB:SUP:PF
 hyttandes	hytta	VB:PREPC:GEN
@@ -312289,6 +312320,7 @@ hyttat	hytta	VB:PPC:NEU
 hyttats	hytta	VB:PPC:NEU:GEN
 hyttade	hytta	VB:PPC:PLU
 hyttades	hytta	VB:PPC:PLU:GEN
+hyttas	hytta	VB:PPC:PLU:GEN
 överla	överlägga	VB:PRT
 överlas	överlägga	VB:PRT:PF
 överläggande	överlägga	VB:PREPC
@@ -313798,6 +313830,7 @@ föranleddas	föranleda	VB:PPC:PLU:GEN
 födes	föda	VB:PRS:PF
 föds	föda	VB:PRS:PF
 föddes	föda	VB:PRT:PF
+födas	föda	VB:INF:PF
 fötts	föda	VB:SUP:PF
 födande	föda	VB:PREPC
 födandes	föda	VB:PREPC:GEN
@@ -314235,6 +314268,7 @@ avkändas	avkänna	VB:PPC:PLU:GEN
 yres	yra	VB:PRS:PF
 yrs	yra	VB:PRS:PF
 yrdes	yra	VB:PRT:PF
+yras	yra	VB:INF:PF
 yrts	yra	VB:SUP:PF
 yrandes	yra	VB:PREPC:GEN
 yrd	yra	VB:PPC:UTR
@@ -316122,6 +316156,7 @@ tvångsinlöstes	tvångsinlösa	VB:PPC:PLU:GEN
 trätes	träta	VB:PRS:PF
 träts	träta	VB:PRS:PF
 trättes	träta	VB:PRT:PF
+trätas	träta	VB:INF:PF
 trätts	träta	VB:SUP:PF
 trätandes	träta	VB:PREPC:GEN
 trätts	träta	VB:PPC:UTR:GEN
@@ -317182,6 +317217,7 @@ läktes	läka	VB:PPC:PLU:GEN
 läckes	läcka	VB:PRS:PF
 läcks	läcka	VB:PRS:PF
 läcktes	läcka	VB:PRT:PF
+läckas	läcka	VB:INF:PF
 läckts	läcka	VB:SUP:PF
 läckande	läcka	VB:PREPC
 läckandes	läcka	VB:PREPC:GEN
@@ -317457,6 +317493,8 @@ inreses	inresa	VB:PRS:PF
 inreste	inresa	VB:PRT
 inrestes	inresa	VB:PRT:PF
 inres	inresa	VB:IMP
+inresa	inresa	VB:INF
+inresas	inresa	VB:INF:PF
 inrest	inresa	VB:SUP
 inrests	inresa	VB:SUP:PF
 inresande	inresa	VB:PREPC
@@ -318193,6 +318231,7 @@ avskräckandes	avskräcka	VB:PREPC:GEN
 avskräcktas	avskräcka	VB:PPC:PLU:GEN
 avreses	avresa	VB:PRS:PF
 avrestes	avresa	VB:PRT:PF
+avresas	avresa	VB:INF:PF
 avrests	avresa	VB:SUP:PF
 avresande	avresa	VB:PREPC
 avresandes	avresa	VB:PREPC:GEN
@@ -318315,7 +318354,10 @@ vänslades	vänslas	VB:PRT:PF
 vänslas	vänslas	VB:IMP
 vänslas	vänslas	VB:INF:PF
 vänslats	vänslas	VB:SUP:PF
+våras	våras	VB:PRS:PF
 vårades	våras	VB:PRT:PF
+våras	våras	VB:IMP
+våras	våras	VB:INF:PF
 vårats	våras	VB:SUP:PF
 våndas	våndas	VB:PRS:PF
 våndades	våndas	VB:PRT:PF
@@ -318337,7 +318379,10 @@ vistades	vistas	VB:PRT:PF
 vistas	vistas	VB:IMP
 vistas	vistas	VB:INF:PF
 vistats	vistas	VB:SUP:PF
+vintras	vintras	VB:PRS:PF
 vintrades	vintras	VB:PRT:PF
+vintras	vintras	VB:IMP
+vintras	vintras	VB:INF:PF
 vintrats	vintras	VB:SUP:PF
 varas	varas	VB:PRS:PF
 varades	varas	VB:PRT:PF
@@ -318459,7 +318504,10 @@ sparkades	sparkas	VB:PRT:PF
 sparkas	sparkas	VB:IMP
 sparkas	sparkas	VB:INF:PF
 sparkats	sparkas	VB:SUP:PF
+somras	somras	VB:PRS:PF
 somrades	somras	VB:PRT:PF
+somras	somras	VB:IMP
+somras	somras	VB:INF:PF
 somrats	somras	VB:SUP:PF
 smågnabbas	smågnabbas	VB:PRS:PF
 smågnabbades	smågnabbas	VB:PRT:PF
@@ -318974,10 +319022,13 @@ zappas	zappa	VB:INF:PF
 zappats	zappa	VB:SUP:PF
 zappande	zappa	VB:PREPC
 zappandes	zappa	VB:PREPC:GEN
+yras	yra	VB:PRS:PF
 yrades	yra	VB:PRT:PF
 yrats	yra	VB:SUP:PF
 vrålandes	vråla	VB:PREPC:GEN
+vippas	vippa	VB:PRS:PF
 vippades	vippa	VB:PRT:PF
+vippas	vippa	VB:INF:PF
 vippats	vippa	VB:SUP:PF
 vippande	vippa	VB:PREPC
 vippandes	vippa	VB:PREPC:GEN
@@ -319213,7 +319264,9 @@ skrinnas	skrinna	VB:INF:PF
 skrinnats	skrinna	VB:SUP:PF
 skrinnande	skrinna	VB:PREPC
 skrinnandes	skrinna	VB:PREPC:GEN
+skrevas	skreva	VB:PRS:PF
 skrevades	skreva	VB:PRT:PF
+skrevas	skreva	VB:INF:PF
 skrevats	skreva	VB:SUP:PF
 skrevandes	skreva	VB:PREPC:GEN
 skraltar	skralta	VB:PRS
@@ -319661,8 +319714,12 @@ lubbandes	lubba	VB:PREPC:GEN
 lovande	lova	VB:PREPC
 lovandes	lova	VB:PREPC:GEN
 loskar	loska	VB:PRS
+loskas	loska	VB:PRS:PF
 loskade	loska	VB:PRT
 loskades	loska	VB:PRT:PF
+loska	loska	VB:IMP
+loska	loska	VB:INF
+loskas	loska	VB:INF:PF
 loskat	loska	VB:SUP
 loskats	loska	VB:SUP:PF
 loskande	loska	VB:PREPC
@@ -319788,8 +319845,12 @@ kryllats	krylla	VB:SUP:PF
 kryllande	krylla	VB:PREPC
 kryllandes	krylla	VB:PREPC:GEN
 krubbar	krubba	VB:PRS
+krubbas	krubba	VB:PRS:PF
 krubbade	krubba	VB:PRT
 krubbades	krubba	VB:PRT:PF
+krubba	krubba	VB:IMP
+krubba	krubba	VB:INF
+krubbas	krubba	VB:INF:PF
 krubbat	krubba	VB:SUP
 krubbats	krubba	VB:SUP:PF
 krubbande	krubba	VB:PREPC
@@ -320105,7 +320166,9 @@ halvnäckat	halvnäcka	VB:SUP
 halvnäckats	halvnäcka	VB:SUP:PF
 halvnäckande	halvnäcka	VB:PREPC
 halvnäckandes	halvnäcka	VB:PREPC:GEN
+halkas	halka	VB:PRS:PF
 halkades	halka	VB:PRT:PF
+halkas	halka	VB:INF:PF
 halkats	halka	VB:SUP:PF
 halkande	halka	VB:PREPC
 halkandes	halka	VB:PREPC:GEN
@@ -320125,7 +320188,9 @@ gäspades	gäspa	VB:PRT:PF
 gäspas	gäspa	VB:INF:PF
 gäspats	gäspa	VB:SUP:PF
 gäspandes	gäspa	VB:PREPC:GEN
+gungas	gunga	VB:PRS:PF
 gungades	gunga	VB:PRT:PF
+gungas	gunga	VB:INF:PF
 gungats	gunga	VB:SUP:PF
 gungande	gunga	VB:PREPC
 gungandes	gunga	VB:PREPC:GEN
@@ -320225,7 +320290,9 @@ gluttas	glutta	VB:INF:PF
 gluttats	glutta	VB:SUP:PF
 gluttande	glutta	VB:PREPC
 gluttandes	glutta	VB:PREPC:GEN
+glipas	glipa	VB:PRS:PF
 glipades	glipa	VB:PRT:PF
+glipas	glipa	VB:INF:PF
 glipats	glipa	VB:SUP:PF
 glipande	glipa	VB:PREPC
 glipandes	glipa	VB:PREPC:GEN
@@ -320444,7 +320511,9 @@ flexande	flexa	VB:PREPC
 flexandes	flexa	VB:PREPC:GEN
 flaxandes	flaxa	VB:PREPC:GEN
 flamsandes	flamsa	VB:PREPC:GEN
+flammas	flamma	VB:PRS:PF
 flammades	flamma	VB:PRT:PF
+flammas	flamma	VB:INF:PF
 flammats	flamma	VB:SUP:PF
 flammandes	flamma	VB:PREPC:GEN
 flabbandes	flabba	VB:PREPC:GEN
@@ -320610,11 +320679,15 @@ böstat	bösta	VB:SUP
 böstats	bösta	VB:SUP:PF
 böstande	bösta	VB:PREPC
 böstandes	bösta	VB:PREPC:GEN
+bönas	böna	VB:PRS:PF
 bönades	böna	VB:PRT:PF
+bönas	böna	VB:INF:PF
 bönats	böna	VB:SUP:PF
 bönande	böna	VB:PREPC
 bönandes	böna	VB:PREPC:GEN
+böljas	bölja	VB:PRS:PF
 böljades	bölja	VB:PRT:PF
+böljas	bölja	VB:INF:PF
 böljats	bölja	VB:SUP:PF
 böljandes	bölja	VB:PREPC:GEN
 bölas	böla	VB:PRS:PF
@@ -320779,7 +320852,9 @@ blossas	blossa	VB:INF:PF
 blossats	blossa	VB:SUP:PF
 blossande	blossa	VB:PREPC
 blossandes	blossa	VB:PREPC:GEN
+blommas	blomma	VB:PRS:PF
 blommades	blomma	VB:PRT:PF
+blommas	blomma	VB:INF:PF
 blommats	blomma	VB:SUP:PF
 blommandes	blomma	VB:PREPC:GEN
 blinkas	blinka	VB:PRS:PF
@@ -320915,8 +320990,12 @@ vimlats	vimla	VB:SUP:PF
 vimlande	vimla	VB:PREPC
 vimlandes	vimla	VB:PREPC:GEN
 ugglar	uggla	VB:PRS
+ugglas	uggla	VB:PRS:PF
 ugglade	uggla	VB:PRT
 ugglades	uggla	VB:PRT:PF
+uggla	uggla	VB:IMP
+uggla	uggla	VB:INF
+ugglas	uggla	VB:INF:PF
 ugglat	uggla	VB:SUP
 ugglats	uggla	VB:SUP:PF
 ugglande	uggla	VB:PREPC
@@ -321070,11 +321149,15 @@ skymlats	skymla	VB:SUP:PF
 skymlande	skymla	VB:PREPC
 skymlandes	skymla	VB:PREPC:GEN
 skrävlandes	skrävla	VB:PREPC:GEN
+skramlas	skramla	VB:PRS:PF
 skramlades	skramla	VB:PRT:PF
+skramlas	skramla	VB:INF:PF
 skramlats	skramla	VB:SUP:PF
 skramlande	skramla	VB:PREPC
 skramlandes	skramla	VB:PREPC:GEN
+skallras	skallra	VB:PRS:PF
 skallrades	skallra	VB:PRT:PF
+skallras	skallra	VB:INF:PF
 skallrats	skallra	VB:SUP:PF
 skallrandes	skallra	VB:PREPC:GEN
 sjabblas	sjabbla	VB:PRS:PF
@@ -321274,8 +321357,12 @@ pjollrats	pjollra	VB:SUP:PF
 pjollrande	pjollra	VB:PREPC
 pjollrandes	pjollra	VB:PREPC:GEN
 pinglar	pingla	VB:PRS
+pinglas	pingla	VB:PRS:PF
 pinglade	pingla	VB:PRT
 pinglades	pingla	VB:PRT:PF
+pingla	pingla	VB:IMP
+pingla	pingla	VB:INF
+pinglas	pingla	VB:INF:PF
 pinglat	pingla	VB:SUP
 pinglats	pingla	VB:SUP:PF
 pinglande	pingla	VB:PREPC
@@ -321650,7 +321737,9 @@ bullrades	bullra	VB:PRT:PF
 bullras	bullra	VB:INF:PF
 bullrats	bullra	VB:SUP:PF
 bullrandes	bullra	VB:PREPC:GEN
+bubblas	bubbla	VB:PRS:PF
 bubblades	bubbla	VB:PRT:PF
+bubblas	bubbla	VB:INF:PF
 bubblats	bubbla	VB:SUP:PF
 bubblandes	bubbla	VB:PREPC:GEN
 bluddrar	bluddra	VB:PRS
@@ -321698,7 +321787,9 @@ vacklades	vackla	VB:PRT:PF
 vacklas	vackla	VB:INF:PF
 vacklats	vackla	VB:SUP:PF
 vacklandes	vackla	VB:PREPC:GEN
+sysslas	syssla	VB:PRS:PF
 sysslades	syssla	VB:PRT:PF
+sysslas	syssla	VB:INF:PF
 sysslats	syssla	VB:SUP:PF
 sysslande	syssla	VB:PREPC
 sysslandes	syssla	VB:PREPC:GEN
@@ -321904,8 +321995,12 @@ yoloats	yoloa	VB:SUP:PF
 yoloande	yoloa	VB:PREPC
 yoloandes	yoloa	VB:PREPC:GEN
 yogar	yoga	VB:PRS
+yogas	yoga	VB:PRS:PF
 yogade	yoga	VB:PRT
 yogades	yoga	VB:PRT:PF
+yoga	yoga	VB:IMP
+yoga	yoga	VB:INF
+yogas	yoga	VB:INF:PF
 yogat	yoga	VB:SUP
 yogats	yoga	VB:SUP:PF
 yogande	yoga	VB:PREPC
@@ -322271,8 +322366,12 @@ svimmats	svimma	VB:SUP:PF
 svimmande	svimma	VB:PREPC
 svimmandes	svimma	VB:PREPC:GEN
 svackar	svacka	VB:PRS
+svackas	svacka	VB:PRS:PF
 svackade	svacka	VB:PRT
 svackades	svacka	VB:PRT:PF
+svacka	svacka	VB:IMP
+svacka	svacka	VB:INF
+svackas	svacka	VB:INF:PF
 svackat	svacka	VB:SUP
 svackats	svacka	VB:SUP:PF
 svackande	svacka	VB:PREPC
@@ -322295,8 +322394,12 @@ superats	supera	VB:SUP:PF
 superande	supera	VB:PREPC
 superandes	supera	VB:PREPC:GEN
 summar	summa	VB:PRS
+summas	summa	VB:PRS:PF
 summade	summa	VB:PRT
 summades	summa	VB:PRT:PF
+summa	summa	VB:IMP
+summa	summa	VB:INF
+summas	summa	VB:INF:PF
 summat	summa	VB:SUP
 summats	summa	VB:SUP:PF
 summande	summa	VB:PREPC
@@ -322747,7 +322850,9 @@ skidrat	skidra	VB:SUP
 skidrats	skidra	VB:SUP:PF
 skidrande	skidra	VB:PREPC
 skidrandes	skidra	VB:PREPC:GEN
+skidas	skida	VB:PRS:PF
 skidades	skida	VB:PRT:PF
+skidas	skida	VB:INF:PF
 skidats	skida	VB:SUP:PF
 skidande	skida	VB:PREPC
 skidandes	skida	VB:PREPC:GEN
@@ -322771,8 +322876,12 @@ skattefifflandes	skattefiffla	VB:PREPC:GEN
 skattande	skatta	VB:PREPC
 skattandes	skatta	VB:PREPC:GEN
 skatar	skata	VB:PRS
+skatas	skata	VB:PRS:PF
 skatade	skata	VB:PRT
 skatades	skata	VB:PRT:PF
+skata	skata	VB:IMP
+skata	skata	VB:INF
+skatas	skata	VB:INF:PF
 skatat	skata	VB:SUP
 skatats	skata	VB:SUP:PF
 skatande	skata	VB:PREPC
@@ -323359,7 +323468,9 @@ quissat	quissa	VB:SUP
 quissats	quissa	VB:SUP:PF
 quissande	quissa	VB:PREPC
 quissandes	quissa	VB:PREPC:GEN
+pärlas	pärla	VB:PRS:PF
 pärlades	pärla	VB:PRT:PF
+pärlas	pärla	VB:INF:PF
 pärlats	pärla	VB:SUP:PF
 pärlande	pärla	VB:PREPC
 pärlandes	pärla	VB:PREPC:GEN
@@ -323695,7 +323806,9 @@ plaskas	plaska	VB:INF:PF
 plaskats	plaska	VB:SUP:PF
 plaskande	plaska	VB:PREPC
 plaskandes	plaska	VB:PREPC:GEN
+plankas	planka	VB:PRS:PF
 plankades	planka	VB:PRT:PF
+plankas	planka	VB:INF:PF
 plankats	planka	VB:SUP:PF
 plankande	planka	VB:PREPC
 plankandes	planka	VB:PREPC:GEN
@@ -323986,7 +324099,9 @@ nätkommunicerat	nätkommunicera	VB:SUP
 nätkommunicerats	nätkommunicera	VB:SUP:PF
 nätkommunicerande	nätkommunicera	VB:PREPC
 nätkommunicerandes	nätkommunicera	VB:PREPC:GEN
+nyttas	nytta	VB:PRS:PF
 nyttades	nytta	VB:PRT:PF
+nyttas	nytta	VB:INF:PF
 nyttats	nytta	VB:SUP:PF
 nyttande	nytta	VB:PREPC
 nyttandes	nytta	VB:PREPC:GEN
@@ -324072,8 +324187,12 @@ mörknandes	mörkna	VB:PREPC:GEN
 mönstrande	mönstra	VB:PREPC
 mönstrandes	mönstra	VB:PREPC:GEN
 mässar	mässa	VB:PRS
+mässas	mässa	VB:PRS:PF
 mässade	mässa	VB:PRT
 mässades	mässa	VB:PRT:PF
+mässa	mässa	VB:IMP
+mässa	mässa	VB:INF
+mässas	mässa	VB:INF:PF
 mässat	mässa	VB:SUP
 mässats	mässa	VB:SUP:PF
 mässande	mässa	VB:PREPC
@@ -324450,7 +324569,9 @@ långduschat	långduscha	VB:SUP
 långduschats	långduscha	VB:SUP:PF
 långduschande	långduscha	VB:PREPC
 långduschandes	långduscha	VB:PREPC:GEN
+lågas	låga	VB:PRS:PF
 lågades	låga	VB:PRT:PF
+lågas	låga	VB:INF:PF
 lågats	låga	VB:SUP:PF
 lågande	låga	VB:PREPC
 lågandes	låga	VB:PREPC:GEN
@@ -324494,8 +324615,12 @@ lurendrejats	lurendreja	VB:SUP:PF
 lurendrejande	lurendreja	VB:PREPC
 lurendrejandes	lurendreja	VB:PREPC:GEN
 luntar	lunta	VB:PRS
+luntas	lunta	VB:PRS:PF
 luntade	lunta	VB:PRT
 luntades	lunta	VB:PRT:PF
+lunta	lunta	VB:IMP
+lunta	lunta	VB:INF
+luntas	lunta	VB:INF:PF
 luntat	lunta	VB:SUP
 luntats	lunta	VB:SUP:PF
 luntande	lunta	VB:PREPC
@@ -325503,7 +325628,9 @@ inhöstande	inhösta	VB:PREPC
 inhöstandes	inhösta	VB:PREPC:GEN
 inblandande	inblanda	VB:PREPC
 inblandandes	inblanda	VB:PREPC:GEN
+immas	imma	VB:PRS:PF
 immades	imma	VB:PRT:PF
+immas	imma	VB:INF:PF
 immats	imma	VB:SUP:PF
 immandes	imma	VB:PREPC:GEN
 illvrålar	illvråla	VB:PRS
@@ -325766,8 +325893,12 @@ gångats	gånga	VB:SUP:PF
 gångande	gånga	VB:PREPC
 gångandes	gånga	VB:PREPC:GEN
 gympar	gympa	VB:PRS
+gympas	gympa	VB:PRS:PF
 gympade	gympa	VB:PRT
 gympades	gympa	VB:PRT:PF
+gympa	gympa	VB:IMP
+gympa	gympa	VB:INF
+gympas	gympa	VB:INF:PF
 gympat	gympa	VB:SUP
 gympats	gympa	VB:SUP:PF
 gympande	gympa	VB:PREPC
@@ -325779,7 +325910,9 @@ guppats	guppa	VB:SUP:PF
 guppande	guppa	VB:PREPC
 guppandes	guppa	VB:PREPC:GEN
 grötandes	gröta	VB:PREPC:GEN
+grönskas	grönska	VB:PRS:PF
 grönskades	grönska	VB:PRT:PF
+grönskas	grönska	VB:INF:PF
 grönskats	grönska	VB:SUP:PF
 grönskande	grönska	VB:PREPC
 grönskandes	grönska	VB:PREPC:GEN
@@ -326177,8 +326310,12 @@ framhärdas	framhärda	VB:INF:PF
 framhärdats	framhärda	VB:SUP:PF
 framhärdandes	framhärda	VB:PREPC:GEN
 fradgar	fradga	VB:PRS
+fradgas	fradga	VB:PRS:PF
 fradgade	fradga	VB:PRT
 fradgades	fradga	VB:PRT:PF
+fradga	fradga	VB:IMP
+fradga	fradga	VB:INF
+fradgas	fradga	VB:INF:PF
 fradgat	fradga	VB:SUP
 fradgats	fradga	VB:SUP:PF
 fradgande	fradga	VB:PREPC
@@ -326292,7 +326429,9 @@ fetnat	fetna	VB:SUP
 fetnats	fetna	VB:SUP:PF
 fetnande	fetna	VB:PREPC
 fetnandes	fetna	VB:PREPC:GEN
+fetmas	fetma	VB:PRS:PF
 fetmades	fetma	VB:PRT:PF
+fetmas	fetma	VB:INF:PF
 fetmats	fetma	VB:SUP:PF
 fetmandes	fetma	VB:PREPC:GEN
 festandes	festa	VB:PREPC:GEN
@@ -326382,7 +326521,9 @@ eldvaktat	eldvakta	VB:SUP
 eldvaktats	eldvakta	VB:SUP:PF
 eldvaktande	eldvakta	VB:PREPC
 eldvaktandes	eldvakta	VB:PREPC:GEN
+ekas	eka	VB:PRS:PF
 ekades	eka	VB:PRT:PF
+ekas	eka	VB:INF:PF
 ekats	eka	VB:SUP:PF
 ekande	eka	VB:PREPC
 ekandes	eka	VB:PREPC:GEN
@@ -326427,8 +326568,12 @@ duvnats	duvna	VB:SUP:PF
 duvnande	duvna	VB:PREPC
 duvnandes	duvna	VB:PREPC:GEN
 duvar	duva	VB:PRS
+duvas	duva	VB:PRS:PF
 duvade	duva	VB:PRT
 duvades	duva	VB:PRT:PF
+duva	duva	VB:IMP
+duva	duva	VB:INF
+duvas	duva	VB:INF:PF
 duvat	duva	VB:SUP
 duvats	duva	VB:SUP:PF
 duvande	duva	VB:PREPC
@@ -326854,7 +326999,9 @@ bugats	buga	VB:SUP:PF
 bugande	buga	VB:PREPC
 bugandes	buga	VB:PREPC:GEN
 buandes	bua	VB:PREPC:GEN
+brådskas	brådska	VB:PRS:PF
 brådskades	brådska	VB:PRT:PF
+brådskas	brådska	VB:INF:PF
 brådskats	brådska	VB:SUP:PF
 brådskande	brådska	VB:PREPC
 brådskandes	brådska	VB:PREPC:GEN
@@ -327250,7 +327397,9 @@ tragglat	traggla	VB:PPC:NEU
 tragglats	traggla	VB:PPC:NEU:GEN
 tragglade	traggla	VB:PPC:PLU
 tragglades	traggla	VB:PPC:PLU:GEN
+tofflas	toffla	VB:PRS:PF
 tofflades	toffla	VB:PRT:PF
+tofflas	toffla	VB:INF:PF
 tofflats	toffla	VB:SUP:PF
 tofflande	toffla	VB:PREPC
 tofflandes	toffla	VB:PREPC:GEN
@@ -327499,7 +327648,9 @@ skyfflads	skyffla	VB:PPC:UTR:GEN
 skvallrandes	skvallra	VB:PREPC:GEN
 skvallrad	skvallra	VB:PPC:UTR
 skvallrads	skvallra	VB:PPC:UTR:GEN
+skrynklas	skrynkla	VB:PRS:PF
 skrynklades	skrynkla	VB:PRT:PF
+skrynklas	skrynkla	VB:INF:PF
 skrynklats	skrynkla	VB:SUP:PF
 skrynklande	skrynkla	VB:PREPC
 skrynklandes	skrynkla	VB:PREPC:GEN
@@ -328246,7 +328397,9 @@ blästrat	blästra	VB:PPC:NEU
 blästrats	blästra	VB:PPC:NEU:GEN
 blästrade	blästra	VB:PPC:PLU
 blästrades	blästra	VB:PPC:PLU:GEN
+bläddras	bläddra	VB:PRS:PF
 bläddrades	bläddra	VB:PRT:PF
+bläddras	bläddra	VB:INF:PF
 bläddrats	bläddra	VB:SUP:PF
 bläddrande	bläddra	VB:PREPC
 bläddrandes	bläddra	VB:PREPC:GEN
@@ -328882,6 +329035,8 @@ ynkar	ynka	VB:PRS
 ynkas	ynka	VB:PRS:PF
 ynkade	ynka	VB:PRT
 ynkades	ynka	VB:PRT:PF
+ynka	ynka	VB:IMP
+ynka	ynka	VB:INF
 ynkas	ynka	VB:INF:PF
 ynkat	ynka	VB:SUP
 ynkats	ynka	VB:SUP:PF
@@ -328952,8 +329107,12 @@ växelverkats	växelverka	VB:PPC:NEU:GEN
 växelverkade	växelverka	VB:PPC:PLU
 växelverkades	växelverka	VB:PPC:PLU:GEN
 vätskar	vätska	VB:PRS
+vätskas	vätska	VB:PRS:PF
 vätskade	vätska	VB:PRT
 vätskades	vätska	VB:PRT:PF
+vätska	vätska	VB:IMP
+vätska	vätska	VB:INF
+vätskas	vätska	VB:INF:PF
 vätskat	vätska	VB:SUP
 vätskats	vätska	VB:SUP:PF
 vätskande	vätska	VB:PREPC
@@ -329424,8 +329583,12 @@ vindsurfads	vindsurfa	VB:PPC:UTR:GEN
 vindsurfats	vindsurfa	VB:PPC:NEU:GEN
 vindsurfades	vindsurfa	VB:PPC:PLU:GEN
 vindar	vinda	VB:PRS
+vindas	vinda	VB:PRS:PF
 vindade	vinda	VB:PRT
 vindades	vinda	VB:PRT:PF
+vinda	vinda	VB:IMP
+vinda	vinda	VB:INF
+vindas	vinda	VB:INF:PF
 vindat	vinda	VB:SUP
 vindats	vinda	VB:SUP:PF
 vindande	vinda	VB:PREPC
@@ -331007,8 +331170,12 @@ tältandes	tälta	VB:PREPC:GEN
 tältad	tälta	VB:PPC:UTR
 tältads	tälta	VB:PPC:UTR:GEN
 tårtar	tårta	VB:PRS
+tårtas	tårta	VB:PRS:PF
 tårtade	tårta	VB:PRT
 tårtades	tårta	VB:PRT:PF
+tårta	tårta	VB:IMP
+tårta	tårta	VB:INF
+tårtas	tårta	VB:INF:PF
 tårtat	tårta	VB:SUP
 tårtats	tårta	VB:SUP:PF
 tårtande	tårta	VB:PREPC
@@ -331029,7 +331196,9 @@ tågluffad	tågluffa	VB:PPC:UTR
 tågluffads	tågluffa	VB:PPC:UTR:GEN
 tågluffats	tågluffa	VB:PPC:NEU:GEN
 tågluffades	tågluffa	VB:PPC:PLU:GEN
+tågas	tåga	VB:PRS:PF
 tågades	tåga	VB:PRT:PF
+tågas	tåga	VB:INF:PF
 tågats	tåga	VB:SUP:PF
 tågandes	tåga	VB:PREPC:GEN
 tågad	tåga	VB:PPC:UTR
@@ -331207,8 +331376,12 @@ turistandes	turista	VB:PREPC:GEN
 turistad	turista	VB:PPC:UTR
 turistads	turista	VB:PPC:UTR:GEN
 tunnar	tunna	VB:PRS
+tunnas	tunna	VB:PRS:PF
 tunnade	tunna	VB:PRT
 tunnades	tunna	VB:PRT:PF
+tunna	tunna	VB:IMP
+tunna	tunna	VB:INF
+tunnas	tunna	VB:INF:PF
 tunnat	tunna	VB:SUP
 tunnats	tunna	VB:SUP:PF
 tunnande	tunna	VB:PREPC
@@ -331343,7 +331516,9 @@ tröttad	trötta	VB:PPC:UTR
 tröttads	trötta	VB:PPC:UTR:GEN
 tröstandes	trösta	VB:PREPC:GEN
 tröstads	trösta	VB:PPC:UTR:GEN
+tröskas	tröska	VB:PRS:PF
 tröskades	tröska	VB:PRT:PF
+tröskas	tröska	VB:INF:PF
 tröskats	tröska	VB:SUP:PF
 tröskande	tröska	VB:PREPC
 tröskandes	tröska	VB:PREPC:GEN
@@ -331558,8 +331733,12 @@ travande	trava	VB:PREPC
 travandes	trava	VB:PREPC:GEN
 travads	trava	VB:PPC:UTR:GEN
 trattar	tratta	VB:PRS
+trattas	tratta	VB:PRS:PF
 trattade	tratta	VB:PRT
 trattades	tratta	VB:PRT:PF
+tratta	tratta	VB:IMP
+tratta	tratta	VB:INF
+trattas	tratta	VB:INF:PF
 trattat	tratta	VB:SUP
 trattats	tratta	VB:SUP:PF
 trattande	tratta	VB:PREPC
@@ -331572,7 +331751,9 @@ trattade	tratta	VB:PPC:PLU
 trattades	tratta	VB:PPC:PLU:GEN
 traskandes	traska	VB:PREPC:GEN
 traskads	traska	VB:PPC:UTR:GEN
+trasas	trasa	VB:PRS:PF
 trasades	trasa	VB:PRT:PF
+trasas	trasa	VB:INF:PF
 trasats	trasa	VB:SUP:PF
 trasande	trasa	VB:PREPC
 trasandes	trasa	VB:PREPC:GEN
@@ -331601,7 +331782,9 @@ tramsads	tramsa	VB:PPC:UTR:GEN
 tramsats	tramsa	VB:PPC:NEU:GEN
 tramsades	tramsa	VB:PPC:PLU:GEN
 trampads	trampa	VB:PPC:UTR:GEN
+trallas	tralla	VB:PRS:PF
 trallades	tralla	VB:PRT:PF
+trallas	tralla	VB:INF:PF
 trallats	tralla	VB:SUP:PF
 trallande	tralla	VB:PREPC
 trallandes	tralla	VB:PREPC:GEN
@@ -331682,8 +331865,12 @@ totalkvaddats	totalkvadda	VB:PPC:NEU:GEN
 totalkvaddade	totalkvadda	VB:PPC:PLU
 totalkvaddades	totalkvadda	VB:PPC:PLU:GEN
 torvar	torva	VB:PRS
+torvas	torva	VB:PRS:PF
 torvade	torva	VB:PRT
 torvades	torva	VB:PRT:PF
+torva	torva	VB:IMP
+torva	torva	VB:INF
+torvas	torva	VB:INF:PF
 torvat	torva	VB:SUP
 torvats	torva	VB:SUP:PF
 torvande	torva	VB:PREPC
@@ -332280,7 +332467,9 @@ tillagads	tillaga	VB:PPC:UTR:GEN
 tidsbegränsande	tidsbegränsa	VB:PREPC
 tidsbegränsandes	tidsbegränsa	VB:PREPC:GEN
 tidsbegränsads	tidsbegränsa	VB:PPC:UTR:GEN
+tickas	ticka	VB:PRS:PF
 tickades	ticka	VB:PRT:PF
+tickas	ticka	VB:INF:PF
 tickats	ticka	VB:SUP:PF
 tickandes	ticka	VB:PREPC:GEN
 tickad	ticka	VB:PPC:UTR
@@ -332294,8 +332483,12 @@ testande	testa	VB:PREPC
 testandes	testa	VB:PREPC:GEN
 testads	testa	VB:PPC:UTR:GEN
 tentar	tenta	VB:PRS
+tentas	tenta	VB:PRS:PF
 tentade	tenta	VB:PRT
 tentades	tenta	VB:PRT:PF
+tenta	tenta	VB:IMP
+tenta	tenta	VB:INF
+tentas	tenta	VB:INF:PF
 tentat	tenta	VB:SUP
 tentats	tenta	VB:SUP:PF
 tentande	tenta	VB:PREPC
@@ -332326,8 +332519,12 @@ tempades	tempa	VB:PPC:PLU:GEN
 tejpandes	tejpa	VB:PREPC:GEN
 tejpads	tejpa	VB:PPC:UTR:GEN
 taxar	taxa	VB:PRS
+taxas	taxa	VB:PRS:PF
 taxade	taxa	VB:PRT
 taxades	taxa	VB:PRT:PF
+taxa	taxa	VB:IMP
+taxa	taxa	VB:INF
+taxas	taxa	VB:INF:PF
 taxat	taxa	VB:SUP
 taxats	taxa	VB:SUP:PF
 taxande	taxa	VB:PREPC
@@ -332539,8 +332736,12 @@ sårande	såra	VB:PREPC
 sårandes	såra	VB:PREPC:GEN
 sårads	såra	VB:PPC:UTR:GEN
 såpar	såpa	VB:PRS
+såpas	såpa	VB:PRS:PF
 såpade	såpa	VB:PRT
 såpades	såpa	VB:PRT:PF
+såpa	såpa	VB:IMP
+såpa	såpa	VB:INF
+såpas	såpa	VB:INF:PF
 såpat	såpa	VB:SUP
 såpats	såpa	VB:SUP:PF
 såpande	såpa	VB:PREPC
@@ -332558,8 +332759,12 @@ sågande	såga	VB:PREPC
 sågandes	såga	VB:PREPC:GEN
 sågads	såga	VB:PPC:UTR:GEN
 syrar	syra	VB:PRS
+syras	syra	VB:PRS:PF
 syrade	syra	VB:PRT
 syrades	syra	VB:PRT:PF
+syra	syra	VB:IMP
+syra	syra	VB:INF
+syras	syra	VB:INF:PF
 syrat	syra	VB:SUP
 syrats	syra	VB:SUP:PF
 syrande	syra	VB:PREPC
@@ -332594,7 +332799,9 @@ syndads	synda	VB:PPC:UTR:GEN
 synande	syna	VB:PREPC
 synandes	syna	VB:PREPC:GEN
 synads	syna	VB:PPC:UTR:GEN
+syltas	sylta	VB:PRS:PF
 syltades	sylta	VB:PRT:PF
+syltas	sylta	VB:INF:PF
 syltats	sylta	VB:SUP:PF
 syltande	sylta	VB:PREPC
 syltandes	sylta	VB:PREPC:GEN
@@ -332750,7 +332957,9 @@ svallad	svalla	VB:PPC:UTR
 svallads	svalla	VB:PPC:UTR:GEN
 svallats	svalla	VB:PPC:NEU:GEN
 svallades	svalla	VB:PPC:PLU:GEN
+svalkas	svalka	VB:PRS:PF
 svalkades	svalka	VB:PRT:PF
+svalkas	svalka	VB:INF:PF
 svalkats	svalka	VB:SUP:PF
 svalkande	svalka	VB:PREPC
 svalkandes	svalka	VB:PREPC:GEN
@@ -332893,7 +333102,9 @@ stökads	stöka	VB:PPC:UTR:GEN
 stävjande	stävja	VB:PREPC
 stävjandes	stävja	VB:PREPC:GEN
 stävjads	stävja	VB:PPC:UTR:GEN
+stävas	stäva	VB:PRS:PF
 stävades	stäva	VB:PRT:PF
+stävas	stäva	VB:INF:PF
 stävats	stäva	VB:SUP:PF
 stävande	stäva	VB:PREPC
 stävandes	stäva	VB:PREPC:GEN
@@ -332907,7 +333118,9 @@ städads	städa	VB:PPC:UTR:GEN
 ståtandes	ståta	VB:PREPC:GEN
 ståtad	ståta	VB:PPC:UTR
 ståtads	ståta	VB:PPC:UTR:GEN
+stånkas	stånka	VB:PRS:PF
 stånkades	stånka	VB:PRT:PF
+stånkas	stånka	VB:INF:PF
 stånkats	stånka	VB:SUP:PF
 stånkandes	stånka	VB:PREPC:GEN
 stånkad	stånka	VB:PPC:UTR
@@ -332963,7 +333176,9 @@ styvades	styva	VB:PPC:PLU:GEN
 stympande	stympa	VB:PREPC
 stympandes	stympa	VB:PREPC:GEN
 stympads	stympa	VB:PPC:UTR:GEN
+styltas	stylta	VB:PRS:PF
 styltades	stylta	VB:PRT:PF
+styltas	stylta	VB:INF:PF
 styltats	stylta	VB:SUP:PF
 styltande	stylta	VB:PREPC
 styltandes	stylta	VB:PREPC:GEN
@@ -333383,7 +333598,9 @@ spångat	spånga	VB:PPC:NEU
 spångats	spånga	VB:PPC:NEU:GEN
 spångade	spånga	VB:PPC:PLU
 spångades	spånga	VB:PPC:PLU:GEN
+spånas	spåna	VB:PRS:PF
 spånades	spåna	VB:PRT:PF
+spånas	spåna	VB:INF:PF
 spånats	spåna	VB:SUP:PF
 spånande	spåna	VB:PREPC
 spånandes	spåna	VB:PREPC:GEN
@@ -333624,7 +333841,9 @@ spisande	spisa	VB:PREPC
 spisandes	spisa	VB:PREPC:GEN
 spisad	spisa	VB:PPC:UTR
 spisads	spisa	VB:PPC:UTR:GEN
+spiras	spira	VB:PRS:PF
 spirades	spira	VB:PRT:PF
+spiras	spira	VB:INF:PF
 spirats	spira	VB:SUP:PF
 spirandes	spira	VB:PREPC:GEN
 spirad	spira	VB:PPC:UTR
@@ -333883,7 +334102,9 @@ snävat	snäva	VB:PPC:NEU
 snävats	snäva	VB:PPC:NEU:GEN
 snävade	snäva	VB:PPC:PLU
 snävades	snäva	VB:PPC:PLU:GEN
+snärtas	snärta	VB:PRS:PF
 snärtades	snärta	VB:PRT:PF
+snärtas	snärta	VB:INF:PF
 snärtats	snärta	VB:SUP:PF
 snärtandes	snärta	VB:PREPC:GEN
 snärtad	snärta	VB:PPC:UTR
@@ -334094,8 +334315,12 @@ snarkandes	snarka	VB:PREPC:GEN
 snarkad	snarka	VB:PPC:UTR
 snarkads	snarka	VB:PPC:UTR:GEN
 snarar	snara	VB:PRS
+snaras	snara	VB:PRS:PF
 snarade	snara	VB:PRT
 snarades	snara	VB:PRT:PF
+snara	snara	VB:IMP
+snara	snara	VB:INF
+snaras	snara	VB:INF:PF
 snarat	snara	VB:SUP
 snarats	snara	VB:SUP:PF
 snarande	snara	VB:PREPC
@@ -334151,7 +334376,9 @@ snabbtecknat	snabbteckna	VB:PPC:NEU
 snabbtecknats	snabbteckna	VB:PPC:NEU:GEN
 snabbtecknade	snabbteckna	VB:PPC:PLU
 snabbtecknades	snabbteckna	VB:PPC:PLU:GEN
+smärtas	smärta	VB:PRS:PF
 smärtades	smärta	VB:PRT:PF
+smärtas	smärta	VB:INF:PF
 smärtats	smärta	VB:SUP:PF
 smärtande	smärta	VB:PREPC
 smärtandes	smärta	VB:PREPC:GEN
@@ -334391,8 +334618,12 @@ slätads	släta	VB:PPC:UTR:GEN
 släpandes	släpa	VB:PREPC:GEN
 släpads	släpa	VB:PPC:UTR:GEN
 släggar	slägga	VB:PRS
+släggas	slägga	VB:PRS:PF
 släggade	slägga	VB:PRT
 släggades	slägga	VB:PRT:PF
+slägga	slägga	VB:IMP
+slägga	slägga	VB:INF
+släggas	slägga	VB:INF:PF
 släggat	slägga	VB:SUP
 släggats	slägga	VB:SUP:PF
 släggande	slägga	VB:PREPC
@@ -334647,8 +334878,12 @@ slankats	slanka	VB:PPC:NEU:GEN
 slankade	slanka	VB:PPC:PLU
 slankades	slanka	VB:PPC:PLU:GEN
 slamsar	slamsa	VB:PRS
+slamsas	slamsa	VB:PRS:PF
 slamsade	slamsa	VB:PRT
 slamsades	slamsa	VB:PRT:PF
+slamsa	slamsa	VB:IMP
+slamsa	slamsa	VB:INF
+slamsas	slamsa	VB:INF:PF
 slamsat	slamsa	VB:SUP
 slamsats	slamsa	VB:SUP:PF
 slamsande	slamsa	VB:PREPC
@@ -334796,7 +335031,9 @@ skölpat	skölpa	VB:PPC:NEU
 skölpats	skölpa	VB:PPC:NEU:GEN
 skölpade	skölpa	VB:PPC:PLU
 skölpades	skölpa	VB:PPC:PLU:GEN
+skärvas	skärva	VB:PRS:PF
 skärvades	skärva	VB:PRT:PF
+skärvas	skärva	VB:INF:PF
 skärvats	skärva	VB:SUP:PF
 skärvande	skärva	VB:PREPC
 skärvandes	skärva	VB:PREPC:GEN
@@ -334890,8 +335127,12 @@ skäftats	skäfta	VB:PPC:NEU:GEN
 skäftade	skäfta	VB:PPC:PLU
 skäftades	skäfta	VB:PPC:PLU:GEN
 skårar	skåra	VB:PRS
+skåras	skåra	VB:PRS:PF
 skårade	skåra	VB:PRT
 skårades	skåra	VB:PRT:PF
+skåra	skåra	VB:IMP
+skåra	skåra	VB:INF
+skåras	skåra	VB:INF:PF
 skårat	skåra	VB:SUP
 skårats	skåra	VB:SUP:PF
 skårande	skåra	VB:PREPC
@@ -335149,8 +335390,12 @@ skräddats	skrädda	VB:PPC:NEU:GEN
 skräddade	skrädda	VB:PPC:PLU
 skräddades	skrädda	VB:PPC:PLU:GEN
 skråmar	skråma	VB:PRS
+skråmas	skråma	VB:PRS:PF
 skråmade	skråma	VB:PRT
 skråmades	skråma	VB:PRT:PF
+skråma	skråma	VB:IMP
+skråma	skråma	VB:INF
+skråmas	skråma	VB:INF:PF
 skråmat	skråma	VB:SUP
 skråmats	skråma	VB:SUP:PF
 skråmande	skråma	VB:PREPC
@@ -335227,8 +335472,12 @@ skotats	skota	VB:PPC:NEU:GEN
 skotade	skota	VB:PPC:PLU
 skotades	skota	VB:PPC:PLU:GEN
 skopar	skopa	VB:PRS
+skopas	skopa	VB:PRS:PF
 skopade	skopa	VB:PRT
 skopades	skopa	VB:PRT:PF
+skopa	skopa	VB:IMP
+skopa	skopa	VB:INF
+skopas	skopa	VB:INF:PF
 skopat	skopa	VB:SUP
 skopats	skopa	VB:SUP:PF
 skopande	skopa	VB:PREPC
@@ -335275,7 +335524,9 @@ skiftads	skifta	VB:PPC:UTR:GEN
 skeppande	skeppa	VB:PREPC
 skeppandes	skeppa	VB:PREPC:GEN
 skeppads	skeppa	VB:PPC:UTR:GEN
+skenas	skena	VB:PRS:PF
 skenades	skena	VB:PRT:PF
+skenas	skena	VB:INF:PF
 skenats	skena	VB:SUP:PF
 skenandes	skena	VB:PREPC:GEN
 skenad	skena	VB:PPC:UTR
@@ -335848,8 +336099,12 @@ rövknullats	rövknulla	VB:PPC:NEU:GEN
 rövknullade	rövknulla	VB:PPC:PLU
 rövknullades	rövknulla	VB:PPC:PLU:GEN
 rötar	röta	VB:PRS
+rötas	röta	VB:PRS:PF
 rötade	röta	VB:PRT
 rötades	röta	VB:PRT:PF
+röta	röta	VB:IMP
+röta	röta	VB:INF
+rötas	röta	VB:INF:PF
 rötat	röta	VB:SUP
 rötats	röta	VB:SUP:PF
 rötande	röta	VB:PREPC
@@ -335904,7 +336159,9 @@ rätande	räta	VB:PREPC
 rätandes	räta	VB:PREPC:GEN
 rätad	räta	VB:PPC:UTR
 rätads	räta	VB:PPC:UTR:GEN
+rämnas	rämna	VB:PRS:PF
 rämnades	rämna	VB:PRT:PF
+rämnas	rämna	VB:INF:PF
 rämnats	rämna	VB:SUP:PF
 rämnandes	rämna	VB:PREPC:GEN
 rämnads	rämna	VB:PPC:UTR:GEN
@@ -336265,8 +336522,12 @@ randande	randa	VB:PREPC
 randandes	randa	VB:PREPC:GEN
 randads	randa	VB:PPC:UTR:GEN
 ramsar	ramsa	VB:PRS
+ramsas	ramsa	VB:PRS:PF
 ramsade	ramsa	VB:PRT
 ramsades	ramsa	VB:PRT:PF
+ramsa	ramsa	VB:IMP
+ramsa	ramsa	VB:INF
+ramsas	ramsa	VB:INF:PF
 ramsat	ramsa	VB:SUP
 ramsats	ramsa	VB:SUP:PF
 ramsande	ramsa	VB:PREPC
@@ -336436,7 +336697,9 @@ punktsvetsat	punktsvetsa	VB:PPC:NEU
 punktsvetsats	punktsvetsa	VB:PPC:NEU:GEN
 punktsvetsade	punktsvetsa	VB:PPC:PLU
 punktsvetsades	punktsvetsa	VB:PPC:PLU:GEN
+pumpas	pumpa	VB:PRS:PF
 pumpades	pumpa	VB:PRT:PF
+pumpas	pumpa	VB:INF:PF
 pumpats	pumpa	VB:SUP:PF
 pumpande	pumpa	VB:PREPC
 pumpandes	pumpa	VB:PREPC:GEN
@@ -336816,8 +337079,12 @@ orenads	orena	VB:PPC:UTR:GEN
 orenats	orena	VB:PPC:NEU:GEN
 orenades	orena	VB:PPC:PLU:GEN
 oredar	oreda	VB:PRS
+oredas	oreda	VB:PRS:PF
 oredade	oreda	VB:PRT
 oredades	oreda	VB:PRT:PF
+oreda	oreda	VB:IMP
+oreda	oreda	VB:INF
+oredas	oreda	VB:INF:PF
 oredat	oreda	VB:SUP
 oredats	oreda	VB:SUP:PF
 oredande	oreda	VB:PREPC
@@ -337961,7 +338228,9 @@ mältat	mälta	VB:PPC:NEU
 mältats	mälta	VB:PPC:NEU:GEN
 mältade	mälta	VB:PPC:PLU
 mältades	mälta	VB:PPC:PLU:GEN
+måttas	måtta	VB:PRS:PF
 måttades	måtta	VB:PRT:PF
+måttas	måtta	VB:INF:PF
 måttats	måtta	VB:SUP:PF
 måttande	måtta	VB:PREPC
 måttandes	måtta	VB:PREPC:GEN
@@ -338173,7 +338442,9 @@ malmat	malma	VB:PPC:NEU
 malmats	malma	VB:PPC:NEU:GEN
 malmade	malma	VB:PPC:PLU
 malmades	malma	VB:PPC:PLU:GEN
+makas	maka	VB:PRS:PF
 makades	maka	VB:PRT:PF
+makas	maka	VB:INF:PF
 makats	maka	VB:SUP:PF
 makande	maka	VB:PREPC
 makandes	maka	VB:PREPC:GEN
@@ -338349,8 +338620,12 @@ lånande	låna	VB:PREPC
 lånandes	låna	VB:PREPC:GEN
 lånads	låna	VB:PPC:UTR:GEN
 lyrar	lyra	VB:PRS
+lyras	lyra	VB:PRS:PF
 lyrade	lyra	VB:PRT
 lyrades	lyra	VB:PRT:PF
+lyra	lyra	VB:IMP
+lyra	lyra	VB:INF
+lyras	lyra	VB:INF:PF
 lyrat	lyra	VB:SUP
 lyrats	lyra	VB:SUP:PF
 lyrande	lyra	VB:PREPC
@@ -338364,7 +338639,9 @@ lyrades	lyra	VB:PPC:PLU:GEN
 lynchande	lyncha	VB:PREPC
 lynchandes	lyncha	VB:PREPC:GEN
 lynchads	lyncha	VB:PPC:UTR:GEN
+lyktas	lykta	VB:PRS:PF
 lyktades	lykta	VB:PRT:PF
+lyktas	lykta	VB:INF:PF
 lyktats	lykta	VB:SUP:PF
 lyktande	lykta	VB:PREPC
 lyktandes	lykta	VB:PREPC:GEN
@@ -338821,8 +339098,12 @@ kullkastande	kullkasta	VB:PREPC
 kullkastandes	kullkasta	VB:PREPC:GEN
 kullkastads	kullkasta	VB:PPC:UTR:GEN
 kullar	kulla	VB:PRS
+kullas	kulla	VB:PRS:PF
 kullade	kulla	VB:PRT
 kullades	kulla	VB:PRT:PF
+kulla	kulla	VB:IMP
+kulla	kulla	VB:INF
+kullas	kulla	VB:INF:PF
 kullat	kulla	VB:SUP
 kullats	kulla	VB:SUP:PF
 kullande	kulla	VB:PREPC
@@ -338906,7 +339187,9 @@ krockad	krocka	VB:PPC:UTR
 krockads	krocka	VB:PPC:UTR:GEN
 krockats	krocka	VB:PPC:NEU:GEN
 krockades	krocka	VB:PPC:PLU:GEN
+kritas	krita	VB:PRS:PF
 kritades	krita	VB:PRT:PF
+kritas	krita	VB:INF:PF
 kritats	krita	VB:SUP:PF
 kritande	krita	VB:PREPC
 kritandes	krita	VB:PREPC:GEN
@@ -339049,8 +339332,12 @@ korande	kora	VB:PREPC
 korandes	kora	VB:PREPC:GEN
 korads	kora	VB:PPC:UTR:GEN
 koppar	koppa	VB:PRS
+koppas	koppa	VB:PRS:PF
 koppade	koppa	VB:PRT
 koppades	koppa	VB:PRT:PF
+koppa	koppa	VB:IMP
+koppa	koppa	VB:INF
+koppas	koppa	VB:INF:PF
 koppat	koppa	VB:SUP
 koppats	koppa	VB:SUP:PF
 koppande	koppa	VB:PREPC
@@ -339174,7 +339461,9 @@ kolkat	kolka	VB:PPC:NEU
 kolkats	kolka	VB:PPC:NEU:GEN
 kolkade	kolka	VB:PPC:PLU
 kolkades	kolka	VB:PPC:PLU:GEN
+kolas	kola	VB:PRS:PF
 kolades	kola	VB:PRT:PF
+kolas	kola	VB:INF:PF
 kolats	kola	VB:SUP:PF
 kolande	kola	VB:PREPC
 kolandes	kola	VB:PREPC:GEN
@@ -340043,8 +340332,12 @@ hävdande	hävda	VB:PREPC
 hävdandes	hävda	VB:PREPC:GEN
 hävdads	hävda	VB:PPC:UTR:GEN
 hässjar	hässja	VB:PRS
+hässjas	hässja	VB:PRS:PF
 hässjade	hässja	VB:PRT
 hässjades	hässja	VB:PRT:PF
+hässja	hässja	VB:IMP
+hässja	hässja	VB:INF
+hässjas	hässja	VB:INF:PF
 hässjat	hässja	VB:SUP
 hässjats	hässja	VB:SUP:PF
 hässjande	hässja	VB:PREPC
@@ -340135,8 +340428,12 @@ hårdtränades	hårdträna	VB:PPC:PLU:GEN
 hånandes	håna	VB:PREPC:GEN
 hånads	håna	VB:PPC:UTR:GEN
 hålar	håla	VB:PRS
+hålas	håla	VB:PRS:PF
 hålade	håla	VB:PRT
 hålades	håla	VB:PRT:PF
+håla	håla	VB:IMP
+håla	håla	VB:INF
+hålas	håla	VB:INF:PF
 hålat	håla	VB:SUP
 hålats	håla	VB:SUP:PF
 hålande	håla	VB:PREPC
@@ -340547,7 +340844,9 @@ gärdad	gärda	VB:PPC:UTR
 gärdads	gärda	VB:PPC:UTR:GEN
 gärdats	gärda	VB:PPC:NEU:GEN
 gärdades	gärda	VB:PPC:PLU:GEN
+gängas	gänga	VB:PRS:PF
 gängades	gänga	VB:PRT:PF
+gängas	gänga	VB:INF:PF
 gängats	gänga	VB:SUP:PF
 gängande	gänga	VB:PREPC
 gängandes	gänga	VB:PREPC:GEN
@@ -340618,7 +340917,9 @@ gröpat	gröpa	VB:PPC:NEU
 gröpats	gröpa	VB:PPC:NEU:GEN
 gröpade	gröpa	VB:PPC:PLU
 gröpades	gröpa	VB:PPC:PLU:GEN
+gräftas	gräfta	VB:PRS:PF
 gräftades	gräfta	VB:PRT:PF
+gräftas	gräfta	VB:INF:PF
 gräftats	gräfta	VB:SUP:PF
 gräftande	gräfta	VB:PREPC
 gräftandes	gräfta	VB:PREPC:GEN
@@ -342101,8 +342402,12 @@ fönats	föna	VB:PPC:NEU:GEN
 fönade	föna	VB:PPC:PLU
 fönades	föna	VB:PPC:PLU:GEN
 färjar	färja	VB:PRS
+färjas	färja	VB:PRS:PF
 färjade	färja	VB:PRT
 färjades	färja	VB:PRT:PF
+färja	färja	VB:IMP
+färja	färja	VB:INF
+färjas	färja	VB:INF:PF
 färjat	färja	VB:SUP
 färjats	färja	VB:SUP:PF
 färjande	färja	VB:PREPC
@@ -342128,8 +342433,12 @@ fägnads	fägna	VB:PPC:UTR:GEN
 fägnats	fägna	VB:PPC:NEU:GEN
 fägnades	fägna	VB:PPC:PLU:GEN
 fårar	fåra	VB:PRS
+fåras	fåra	VB:PRS:PF
 fårade	fåra	VB:PRT
 fårades	fåra	VB:PRT:PF
+fåra	fåra	VB:IMP
+fåra	fåra	VB:INF
+fåras	fåra	VB:INF:PF
 fårat	fåra	VB:SUP
 fårats	fåra	VB:SUP:PF
 fårande	fåra	VB:PREPC
@@ -342144,8 +342453,12 @@ fångande	fånga	VB:PREPC
 fångandes	fånga	VB:PREPC:GEN
 fångads	fånga	VB:PPC:UTR:GEN
 fållar	fålla	VB:PRS
+fållas	fålla	VB:PRS:PF
 fållade	fålla	VB:PRT
 fållades	fålla	VB:PRT:PF
+fålla	fålla	VB:IMP
+fålla	fålla	VB:INF
+fållas	fålla	VB:INF:PF
 fållat	fålla	VB:SUP
 fållats	fålla	VB:SUP:PF
 fållande	fålla	VB:PREPC
@@ -342429,8 +342742,12 @@ flyttads	flytta	VB:PPC:UTR:GEN
 flyktandes	flykta	VB:PREPC:GEN
 flyktads	flykta	VB:PPC:UTR:GEN
 flottar	flotta	VB:PRS
+flottas	flotta	VB:PRS:PF
 flottade	flotta	VB:PRT
 flottades	flotta	VB:PRT:PF
+flotta	flotta	VB:IMP
+flotta	flotta	VB:INF
+flottas	flotta	VB:INF:PF
 flottat	flotta	VB:SUP
 flottats	flotta	VB:SUP:PF
 flottande	flotta	VB:PREPC
@@ -342482,8 +342799,12 @@ finslipads	finslipa	VB:PPC:UTR:GEN
 finputsandes	finputsa	VB:PREPC:GEN
 finputsads	finputsa	VB:PPC:UTR:GEN
 finkar	finka	VB:PRS
+finkas	finka	VB:PRS:PF
 finkade	finka	VB:PRT
 finkades	finka	VB:PRT:PF
+finka	finka	VB:IMP
+finka	finka	VB:INF
+finkas	finka	VB:INF:PF
 finkat	finka	VB:SUP
 finkats	finka	VB:SUP:PF
 finkande	finka	VB:PREPC
@@ -343025,8 +343346,12 @@ dagtecknats	dagteckna	VB:PPC:NEU:GEN
 dagtecknade	dagteckna	VB:PPC:PLU
 dagtecknades	dagteckna	VB:PPC:PLU:GEN
 daddar	dadda	VB:PRS
+daddas	dadda	VB:PRS:PF
 daddade	dadda	VB:PRT
 daddades	dadda	VB:PRT:PF
+dadda	dadda	VB:IMP
+dadda	dadda	VB:INF
+daddas	dadda	VB:INF:PF
 daddat	dadda	VB:SUP
 daddats	dadda	VB:SUP:PF
 daddande	dadda	VB:PREPC
@@ -343144,8 +343469,12 @@ buskats	buska	VB:PPC:NEU:GEN
 buskade	buska	VB:PPC:PLU
 buskades	buska	VB:PPC:PLU:GEN
 burkar	burka	VB:PRS
+burkas	burka	VB:PRS:PF
 burkade	burka	VB:PRT
 burkades	burka	VB:PRT:PF
+burka	burka	VB:IMP
+burka	burka	VB:INF
+burkas	burka	VB:INF:PF
 burkat	burka	VB:SUP
 burkats	burka	VB:SUP:PF
 burkande	burka	VB:PREPC
@@ -344044,7 +344373,9 @@ beprisades	beprisa	VB:PPC:PLU:GEN
 benådande	benåda	VB:PREPC
 benådandes	benåda	VB:PREPC:GEN
 benådads	benåda	VB:PPC:UTR:GEN
+benas	bena	VB:PRS:PF
 benades	bena	VB:PRT:PF
+benas	bena	VB:INF:PF
 benats	bena	VB:SUP:PF
 benande	bena	VB:PREPC
 benandes	bena	VB:PREPC:GEN
@@ -347546,7 +347877,9 @@ trumpetat	trumpeta	VB:PPC:NEU
 trumpetats	trumpeta	VB:PPC:NEU:GEN
 trumpetade	trumpeta	VB:PPC:PLU
 trumpetades	trumpeta	VB:PPC:PLU:GEN
+trummas	trumma	VB:PRS:PF
 trummades	trumma	VB:PRT:PF
+trummas	trumma	VB:INF:PF
 trummats	trumma	VB:SUP:PF
 trummande	trumma	VB:PREPC
 trummandes	trumma	VB:PREPC:GEN
@@ -352652,8 +352985,12 @@ planterande	plantera	VB:PREPC
 planterandes	plantera	VB:PREPC:GEN
 planterads	plantera	VB:PPC:UTR:GEN
 plantar	planta	VB:PRS
+plantas	planta	VB:PRS:PF
 plantade	planta	VB:PRT
 plantades	planta	VB:PRT:PF
+planta	planta	VB:IMP
+planta	planta	VB:INF
+plantas	planta	VB:INF:PF
 plantat	planta	VB:SUP
 plantats	planta	VB:SUP:PF
 plantande	planta	VB:PREPC
@@ -354192,8 +354529,12 @@ noterande	notera	VB:PREPC
 noterandes	notera	VB:PREPC:GEN
 noterads	notera	VB:PPC:UTR:GEN
 notar	nota	VB:PRS
+notas	nota	VB:PRS:PF
 notade	nota	VB:PRT
 notades	nota	VB:PRT:PF
+nota	nota	VB:IMP
+nota	nota	VB:INF
+notas	nota	VB:INF:PF
 notat	nota	VB:SUP
 notats	nota	VB:SUP:PF
 notande	nota	VB:PREPC
@@ -354230,8 +354571,12 @@ nonchalerande	nonchalera	VB:PREPC
 nonchalerandes	nonchalera	VB:PREPC:GEN
 nonchalerads	nonchalera	VB:PPC:UTR:GEN
 nollar	nolla	VB:PRS
+nollas	nolla	VB:PRS:PF
 nollade	nolla	VB:PRT
 nollades	nolla	VB:PRT:PF
+nolla	nolla	VB:IMP
+nolla	nolla	VB:INF
+nollas	nolla	VB:INF:PF
 nollat	nolla	VB:SUP
 nollats	nolla	VB:SUP:PF
 nollande	nolla	VB:PREPC
@@ -354295,8 +354640,12 @@ niellerades	niellera	VB:PPC:PLU:GEN
 nickad	nicka	VB:PPC:UTR
 nickads	nicka	VB:PPC:UTR:GEN
 niar	nia	VB:PRS
+nias	nia	VB:PRS:PF
 niade	nia	VB:PRT
 niades	nia	VB:PRT:PF
+nia	nia	VB:IMP
+nia	nia	VB:INF
+nias	nia	VB:INF:PF
 niat	nia	VB:SUP
 niats	nia	VB:SUP:PF
 niande	nia	VB:PREPC
@@ -354660,7 +355009,9 @@ mystifierad	mystifiera	VB:PPC:UTR
 mystifierads	mystifiera	VB:PPC:UTR:GEN
 mystifierats	mystifiera	VB:PPC:NEU:GEN
 mystifierades	mystifiera	VB:PPC:PLU:GEN
+myllas	mylla	VB:PRS:PF
 myllades	mylla	VB:PRT:PF
+myllas	mylla	VB:INF:PF
 myllats	mylla	VB:SUP:PF
 myllande	mylla	VB:PREPC
 myllandes	mylla	VB:PREPC:GEN
@@ -354701,8 +355052,12 @@ muljerads	muljera	VB:PPC:UTR:GEN
 muljerats	muljera	VB:PPC:NEU:GEN
 muljerades	muljera	VB:PPC:PLU:GEN
 mular	mula	VB:PRS
+mulas	mula	VB:PRS:PF
 mulade	mula	VB:PRT
 mulades	mula	VB:PRT:PF
+mula	mula	VB:IMP
+mula	mula	VB:INF
+mulas	mula	VB:INF:PF
 mulat	mula	VB:SUP
 mulats	mula	VB:SUP:PF
 mulande	mula	VB:PREPC
@@ -355614,8 +355969,12 @@ luffats	luffa	VB:PPC:NEU:GEN
 luffade	luffa	VB:PPC:PLU
 luffades	luffa	VB:PPC:PLU:GEN
 loppar	loppa	VB:PRS
+loppas	loppa	VB:PRS:PF
 loppade	loppa	VB:PRT
 loppades	loppa	VB:PRT:PF
+loppa	loppa	VB:IMP
+loppa	loppa	VB:INF
+loppas	loppa	VB:INF:PF
 loppat	loppa	VB:SUP
 loppats	loppa	VB:SUP:PF
 loppande	loppa	VB:PREPC
@@ -355703,7 +356062,9 @@ lisserad	lissera	VB:PPC:UTR
 lisserads	lissera	VB:PPC:UTR:GEN
 lisserats	lissera	VB:PPC:NEU:GEN
 lisserades	lissera	VB:PPC:PLU:GEN
+liras	lira	VB:PRS:PF
 lirades	lira	VB:PRT:PF
+liras	lira	VB:INF:PF
 lirats	lira	VB:SUP:PF
 lirande	lira	VB:PREPC
 lirandes	lira	VB:PREPC:GEN
@@ -356866,8 +357227,12 @@ kojsats	kojsa	VB:PPC:NEU:GEN
 kojsade	kojsa	VB:PPC:PLU
 kojsades	kojsa	VB:PPC:PLU:GEN
 kojar	koja	VB:PRS
+kojas	koja	VB:PRS:PF
 kojade	koja	VB:PRT
 kojades	koja	VB:PRT:PF
+koja	koja	VB:IMP
+koja	koja	VB:INF
+kojas	koja	VB:INF:PF
 kojat	koja	VB:SUP
 kojats	koja	VB:SUP:PF
 kojande	koja	VB:PREPC
@@ -357018,8 +357383,12 @@ knivats	kniva	VB:PPC:NEU:GEN
 knivade	kniva	VB:PPC:PLU
 knivades	kniva	VB:PPC:PLU:GEN
 klyftar	klyfta	VB:PRS
+klyftas	klyfta	VB:PRS:PF
 klyftade	klyfta	VB:PRT
 klyftades	klyfta	VB:PRT:PF
+klyfta	klyfta	VB:IMP
+klyfta	klyfta	VB:INF
+klyftas	klyfta	VB:INF:PF
 klyftat	klyfta	VB:SUP
 klyftats	klyfta	VB:SUP:PF
 klyftande	klyfta	VB:PREPC
@@ -357142,8 +357511,12 @@ kauteriserads	kauterisera	VB:PPC:UTR:GEN
 kauteriserats	kauterisera	VB:PPC:NEU:GEN
 kauteriserades	kauterisera	VB:PPC:PLU:GEN
 kattar	katta	VB:PRS
+kattas	katta	VB:PRS:PF
 kattade	katta	VB:PRT
 kattades	katta	VB:PRT:PF
+katta	katta	VB:IMP
+katta	katta	VB:INF
+kattas	katta	VB:INF:PF
 kattat	katta	VB:SUP
 kattats	katta	VB:SUP:PF
 kattande	katta	VB:PREPC
@@ -358865,8 +359238,12 @@ hanterads	hantera	VB:PPC:UTR:GEN
 handlad	handla	VB:PPC:UTR
 handlads	handla	VB:PPC:UTR:GEN
 handbojar	handboja	VB:PRS
+handbojas	handboja	VB:PRS:PF
 handbojade	handboja	VB:PRT
 handbojades	handboja	VB:PRT:PF
+handboja	handboja	VB:IMP
+handboja	handboja	VB:INF
+handbojas	handboja	VB:INF:PF
 handbojat	handboja	VB:SUP
 handbojats	handboja	VB:SUP:PF
 handbojande	handboja	VB:PREPC
@@ -359286,7 +359663,9 @@ goffrerad	goffrera	VB:PPC:UTR
 goffrerads	goffrera	VB:PPC:UTR:GEN
 goffrerats	goffrera	VB:PPC:NEU:GEN
 goffrerades	goffrera	VB:PPC:PLU:GEN
+gnistas	gnista	VB:PRS:PF
 gnistades	gnista	VB:PRT:PF
+gnistas	gnista	VB:INF:PF
 gnistats	gnista	VB:SUP:PF
 gnistande	gnista	VB:PREPC
 gnistandes	gnista	VB:PREPC:GEN
@@ -360759,8 +361138,12 @@ fluorerads	fluorera	VB:PPC:UTR:GEN
 fluidiserandes	fluidisera	VB:PREPC:GEN
 fluidiserads	fluidisera	VB:PPC:UTR:GEN
 flossar	flossa	VB:PRS
+flossas	flossa	VB:PRS:PF
 flossade	flossa	VB:PRT
 flossades	flossa	VB:PRT:PF
+flossa	flossa	VB:IMP
+flossa	flossa	VB:INF
+flossas	flossa	VB:INF:PF
 flossat	flossa	VB:SUP
 flossats	flossa	VB:SUP:PF
 flossande	flossa	VB:PREPC
@@ -360814,8 +361197,12 @@ flankerads	flankera	VB:PPC:UTR:GEN
 flamberandes	flambera	VB:PREPC:GEN
 flamberads	flambera	VB:PPC:UTR:GEN
 flagar	flaga	VB:PRS
+flagas	flaga	VB:PRS:PF
 flagade	flaga	VB:PRT
 flagades	flaga	VB:PRT:PF
+flaga	flaga	VB:IMP
+flaga	flaga	VB:INF
+flagas	flaga	VB:INF:PF
 flagat	flaga	VB:SUP
 flagats	flaga	VB:SUP:PF
 flagande	flaga	VB:PREPC
@@ -363459,8 +363846,12 @@ bättrad	bättra	VB:PPC:UTR
 bättrads	bättra	VB:PPC:UTR:GEN
 bänkads	bänka	VB:PPC:UTR:GEN
 bältar	bälta	VB:PRS
+bältas	bälta	VB:PRS:PF
 bältade	bälta	VB:PRT
 bältades	bälta	VB:PRT:PF
+bälta	bälta	VB:IMP
+bälta	bälta	VB:INF
+bältas	bälta	VB:INF:PF
 bältat	bälta	VB:SUP
 bältats	bälta	VB:SUP:PF
 bältande	bälta	VB:PREPC
@@ -363575,7 +363966,9 @@ brädfodrat	brädfodra	VB:PPC:NEU
 brädfodrats	brädfodra	VB:PPC:NEU:GEN
 brädfodrade	brädfodra	VB:PPC:PLU
 brädfodrades	brädfodra	VB:PPC:PLU:GEN
+brädas	bräda	VB:PRS:PF
 brädades	bräda	VB:PRT:PF
+brädas	bräda	VB:INF:PF
 brädats	bräda	VB:SUP:PF
 brädande	bräda	VB:PREPC
 brädandes	bräda	VB:PREPC:GEN
@@ -366214,6 +366607,7 @@ vederbörande	vederböra	VB:PREPC
 vederbörandes	vederböra	VB:PREPC:GEN
 nådes	nåde	VB:PRS:KONJ:PF
 lär	lär	VB:PRS
+lyster	lyster	VB:PRS
 lyss	lyss	VB:PRS:PF
 lyss	lyss	VB:IMP
 lyss	lyss	VB:INF
@@ -382124,6 +382518,7 @@ sjörårna	sjörå	NN:BF:PLU:NOM:UTR
 sjöråna	sjörå	NN:BF:PLU:NOM:UTR
 sjörårnas	sjörå	NN:BF:PLU:GEN:UTR
 sjörånas	sjörå	NN:BF:PLU:GEN:UTR
+rår	rå	NN:OF:PLU:NOM:UTR
 rån	rå	NN:OF:PLU:NOM:UTR
 rårs	rå	NN:OF:PLU:GEN:UTR
 råns	rå	NN:OF:PLU:GEN:UTR
@@ -383924,7 +384319,12 @@ rubel	rubel	NN:OF:PLU:NOM:NEU
 rubler	rubel	NN:OF:PLU:NOM:UTR
 rubels	rubel	NN:OF:PLU:GEN:NEU
 rublers	rubel	NN:OF:PLU:GEN:UTR
+ro	ro	NN:OF:SIN:NOM:UTR
+ro	ro	NN:OF:SIN:NOM:NEU
+ros	ro	NN:OF:SIN:GEN:UTR
+ros	ro	NN:OF:SIN:GEN:NEU
 ron	ro	NN:OF:PLU:NOM:UTR
+ror	ro	NN:OF:PLU:NOM:UTR
 rons	ro	NN:OF:PLU:GEN:UTR
 rors	ro	NN:OF:PLU:GEN:UTR
 rona	ro	NN:BF:PLU:NOM:UTR
@@ -388735,6 +389135,8 @@ xinas	xi	NN:BF:PLU:GEN:NEU
 xiens	xi	NN:BF:PLU:GEN:UTR
 roet	ro	NN:BF:SIN:NOM:NEU
 roets	ro	NN:BF:SIN:GEN:NEU
+ro	ro	NN:OF:PLU:NOM:NEU
+ros	ro	NN:OF:PLU:GEN:NEU
 rona	ro	NN:BF:PLU:NOM:NEU
 roen	ro	NN:BF:PLU:NOM:UTR
 ronas	ro	NN:BF:PLU:GEN:NEU
@@ -389840,7 +390242,13 @@ iota	iota	NN:OF:PLU:NOM:NEU
 iotan	iota	NN:OF:PLU:NOM:UTR
 iotas	iota	NN:OF:PLU:GEN:NEU
 iotans	iota	NN:OF:PLU:GEN:UTR
+hurra	hurra	NN:OF:SIN:NOM:UTR
+hurra	hurra	NN:OF:SIN:NOM:NEU
+hurras	hurra	NN:OF:SIN:GEN:UTR
+hurras	hurra	NN:OF:SIN:GEN:NEU
+hurra	hurra	NN:OF:PLU:NOM:NEU
 hurran	hurra	NN:OF:PLU:NOM:UTR
+hurras	hurra	NN:OF:PLU:GEN:NEU
 hurrans	hurra	NN:OF:PLU:GEN:UTR
 hekto	hekto	NN:OF:PLU:NOM:NEU
 hekton	hekto	NN:OF:PLU:NOM:UTR
@@ -389885,11 +390293,14 @@ häraden	härad	NN:OF:PLU:NOM:UTR
 härads	härad	NN:OF:PLU:GEN:NEU
 häraders	härad	NN:OF:PLU:GEN:UTR
 häradens	härad	NN:OF:PLU:GEN:UTR
+överhuvud	överhuvud	NN:OF:SIN:NOM:UTR
+överhuvud	överhuvud	NN:OF:SIN:NOM:NEU
 överhuvuds	överhuvud	NN:OF:SIN:GEN:UTR
 överhuvuds	överhuvud	NN:OF:SIN:GEN:NEU
 överhuvudet	överhuvud	NN:BF:SIN:NOM:NEU
 överhuvudets	överhuvud	NN:BF:SIN:GEN:NEU
 överhuvuden	överhuvud	NN:OF:PLU:NOM:UTR
+överhuvud	överhuvud	NN:OF:PLU:NOM:NEU
 överhuvudens	överhuvud	NN:OF:PLU:GEN:UTR
 överhuvuds	överhuvud	NN:OF:PLU:GEN:NEU
 yxhuvud	yxhuvud	NN:OF:SIN:NOM:UTR
@@ -395260,6 +395671,8 @@ trekvart	trekvart	NN:OF:SIN:NOM:UTR
 trekvart	trekvart	NN:OF:SIN:NOM:NEU
 topspin	topspin	NN:OF:SIN:NOM:UTR
 topspin	topspin	NN:OF:SIN:NOM:NEU
+tedags	tedags	NN:OF:SIN:NOM:UTR
+tedags	tedags	NN:OF:SIN:NOM:NEU
 tangenten	tangenten	NN:OF:SIN:NOM:UTR
 tangenten	tangenten	NN:OF:SIN:NOM:NEU
 tandagnisslan	tandagnisslan	NN:OF:SIN:NOM:UTR
@@ -395272,6 +395685,10 @@ sängdags	sängdags	NN:OF:SIN:NOM:UTR
 sängdags	sängdags	NN:OF:SIN:NOM:NEU
 stängdags	stängdags	NN:OF:SIN:NOM:UTR
 stängdags	stängdags	NN:OF:SIN:NOM:NEU
+styrbord	styrbord	NN:OF:SIN:NOM:UTR
+styrbord	styrbord	NN:OF:SIN:NOM:NEU
+sovdags	sovdags	NN:OF:SIN:NOM:UTR
+sovdags	sovdags	NN:OF:SIN:NOM:NEU
 solochvår	solochvår	NN:OF:SIN:NOM:UTR
 solochvår	solochvår	NN:OF:SIN:NOM:NEU
 sol-och-vår	sol-och-vår	NN:OF:SIN:NOM:UTR
@@ -395298,6 +395715,8 @@ otid	otid	NN:OF:SIN:NOM:UTR
 otid	otid	NN:OF:SIN:NOM:NEU
 numro	numro	NN:OF:SIN:NOM:UTR
 numro	numro	NN:OF:SIN:NOM:NEU
+norr	norr	NN:OF:SIN:NOM:UTR
+norr	norr	NN:OF:SIN:NOM:NEU
 nordanskog	nordanskog	NN:OF:SIN:NOM:UTR
 nordanskog	nordanskog	NN:OF:SIN:NOM:NEU
 noll	noll	NN:OF:SIN:NOM:UTR
@@ -395316,10 +395735,18 @@ mullah	mullah	NN:OF:SIN:NOM:UTR
 mullah	mullah	NN:OF:SIN:NOM:NEU
 misskredit	misskredit	NN:OF:SIN:NOM:UTR
 misskredit	misskredit	NN:OF:SIN:NOM:NEU
+middagsdags	middagsdags	NN:OF:SIN:NOM:UTR
+middagsdags	middagsdags	NN:OF:SIN:NOM:NEU
 meze	meze	NN:OF:SIN:NOM:UTR
 meze	meze	NN:OF:SIN:NOM:NEU
+matdags	matdags	NN:OF:SIN:NOM:UTR
+matdags	matdags	NN:OF:SIN:NOM:NEU
 mannamån	mannamån	NN:OF:SIN:NOM:UTR
 mannamån	mannamån	NN:OF:SIN:NOM:NEU
+läggdags	läggdags	NN:OF:SIN:NOM:UTR
+läggdags	läggdags	NN:OF:SIN:NOM:NEU
+lunchdags	lunchdags	NN:OF:SIN:NOM:UTR
+lunchdags	lunchdags	NN:OF:SIN:NOM:NEU
 lues	lues	NN:OF:SIN:NOM:UTR
 lues	lues	NN:OF:SIN:NOM:NEU
 lovart	lovart	NN:OF:SIN:NOM:UTR
@@ -395370,6 +395797,8 @@ fyrsprång	fyrsprång	NN:OF:SIN:NOM:UTR
 fyrsprång	fyrsprång	NN:OF:SIN:NOM:NEU
 fyrskaft	fyrskaft	NN:OF:SIN:NOM:UTR
 fyrskaft	fyrskaft	NN:OF:SIN:NOM:NEU
+frukostdags	frukostdags	NN:OF:SIN:NOM:UTR
+frukostdags	frukostdags	NN:OF:SIN:NOM:NEU
 finaldags	finaldags	NN:OF:SIN:NOM:UTR
 finaldags	finaldags	NN:OF:SIN:NOM:NEU
 fikadags	fikadags	NN:OF:SIN:NOM:UTR
@@ -395398,6 +395827,8 @@ deklarationsdags	deklarationsdags	NN:OF:SIN:NOM:UTR
 deklarationsdags	deklarationsdags	NN:OF:SIN:NOM:NEU
 dato	dato	NN:OF:SIN:NOM:UTR
 dato	dato	NN:OF:SIN:NOM:NEU
+dags	dags	NN:OF:SIN:NOM:UTR
+dags	dags	NN:OF:SIN:NOM:NEU
 dagens	dagens	NN:OF:SIN:NOM:UTR
 dagens	dagens	NN:OF:SIN:NOM:NEU
 complet	complet	NN:OF:SIN:NOM:UTR
@@ -395408,6 +395839,8 @@ banko	banko	NN:OF:SIN:NOM:UTR
 banko	banko	NN:OF:SIN:NOM:NEU
 banco	banco	NN:OF:SIN:NOM:UTR
 banco	banco	NN:OF:SIN:NOM:NEU
+babord	babord	NN:OF:SIN:NOM:UTR
+babord	babord	NN:OF:SIN:NOM:NEU
 avsalu	avsalu	NN:OF:SIN:NOM:UTR
 avsalu	avsalu	NN:OF:SIN:NOM:NEU
 auto-PEEP	auto-PEEP	NN:OF:SIN:NOM:UTR
@@ -395472,6 +395905,8 @@ nödvärn	nödvärn	NN:OF:SIN:NOM:UTR
 nödvärn	nödvärn	NN:OF:SIN:NOM:NEU
 noa	noa	NN:OF:SIN:NOM:UTR
 noa	noa	NN:OF:SIN:NOM:NEU
+nedan	nedan	NN:OF:SIN:NOM:UTR
+nedan	nedan	NN:OF:SIN:NOM:NEU
 muck	muck	NN:OF:SIN:NOM:UTR
 muck	muck	NN:OF:SIN:NOM:NEU
 marienglas	marienglas	NN:OF:SIN:NOM:UTR
@@ -395720,6 +396155,7 @@ wafersen	wafer	NN:BF:PLU:NOM:UTR
 wafersarna	wafer	NN:BF:PLU:NOM:UTR
 wafersens	wafer	NN:BF:PLU:GEN:UTR
 wafersarnas	wafer	NN:BF:PLU:GEN:UTR
+ultra	ultra	NN:OF:SIN:NOM:UTR
 ultras	ultra	NN:OF:SIN:GEN:UTR
 ultran	ultra	NN:BF:SIN:NOM:UTR
 ultrans	ultra	NN:BF:SIN:GEN:UTR
@@ -396200,6 +396636,7 @@ script-girlsen	script-girl	NN:BF:PLU:NOM:UTR
 script-girlsarna	script-girl	NN:BF:PLU:NOM:UTR
 script-girlsens	script-girl	NN:BF:PLU:GEN:UTR
 script-girlsarnas	script-girl	NN:BF:PLU:GEN:UTR
+hit	hit	NN:OF:SIN:NOM:UTR
 hits	hit	NN:OF:SIN:GEN:UTR
 hiten	hit	NN:BF:SIN:NOM:UTR
 hitens	hit	NN:BF:SIN:GEN:UTR
@@ -396733,12 +397170,15 @@ ort	ort	NN:OF:PLU:NOM:NEU
 orts	ort	NN:OF:PLU:GEN:NEU
 orten	ort	NN:BF:PLU:NOM:NEU
 ortens	ort	NN:BF:PLU:GEN:NEU
+ont	ont	NN:OF:SIN:NOM:UTR
+ont	ont	NN:OF:SIN:NOM:NEU
 onts	ont	NN:OF:SIN:GEN:UTR
 onts	ont	NN:OF:SIN:GEN:NEU
 onten	ont	NN:BF:SIN:NOM:UTR
 ontet	ont	NN:BF:SIN:NOM:NEU
 ontens	ont	NN:BF:SIN:GEN:UTR
 ontets	ont	NN:BF:SIN:GEN:NEU
+ont	ont	NN:OF:PLU:NOM:NEU
 onts	ont	NN:OF:PLU:GEN:NEU
 onten	ont	NN:BF:PLU:NOM:NEU
 ontens	ont	NN:BF:PLU:GEN:NEU
@@ -416891,8 +417331,12 @@ litteraturkritikerna	litteraturkritiker	NN:BF:PLU:NOM:UTR
 litteraturkritikernas	litteraturkritiker	NN:BF:PLU:GEN:UTR
 lire	lire	NN:OF:PLU:NOM:UTR
 lires	lire	NN:OF:PLU:GEN:UTR
+leva	leva	NN:OF:SIN:NOM:UTR
+levas	leva	NN:OF:SIN:GEN:UTR
 levan	leva	NN:BF:SIN:NOM:UTR
 levans	leva	NN:BF:SIN:GEN:UTR
+leva	leva	NN:OF:PLU:NOM:UTR
+levas	leva	NN:OF:PLU:GEN:UTR
 levana	leva	NN:BF:PLU:NOM:UTR
 levanas	leva	NN:BF:PLU:GEN:UTR
 lesothier	lesothier	NN:OF:SIN:NOM:UTR
@@ -421215,9 +421659,11 @@ nätverksperspektiv	nätverksperspektiv	NN:OF:PLU:NOM:NEU
 nätverksperspektivs	nätverksperspektiv	NN:OF:PLU:GEN:NEU
 nätverksperspektiven	nätverksperspektiv	NN:BF:PLU:NOM:NEU
 nätverksperspektivens	nätverksperspektiv	NN:BF:PLU:GEN:NEU
+näst	näst	NN:OF:SIN:NOM:NEU
 nästs	näst	NN:OF:SIN:GEN:NEU
 nästet	näst	NN:BF:SIN:NOM:NEU
 nästets	näst	NN:BF:SIN:GEN:NEU
+näst	näst	NN:OF:PLU:NOM:NEU
 nästs	näst	NN:OF:PLU:GEN:NEU
 nästen	näst	NN:BF:PLU:NOM:NEU
 nästens	näst	NN:BF:PLU:GEN:NEU
@@ -496842,6 +497288,7 @@ rasdiskrimineranden	rasdiskriminerande	NN:OF:PLU:NOM:NEU
 rasdiskriminerandens	rasdiskriminerande	NN:OF:PLU:GEN:NEU
 rasdiskriminerandena	rasdiskriminerande	NN:BF:PLU:NOM:NEU
 rasdiskriminerandenas	rasdiskriminerande	NN:BF:PLU:GEN:NEU
+rasande	rasande	NN:OF:SIN:NOM:NEU
 rasandes	rasande	NN:OF:SIN:GEN:NEU
 rasandet	rasande	NN:BF:SIN:NOM:NEU
 rasandets	rasande	NN:BF:SIN:GEN:NEU
@@ -502988,6 +503435,7 @@ naglanden	naglande	NN:OF:PLU:NOM:NEU
 naglandens	naglande	NN:OF:PLU:GEN:NEU
 naglandena	naglande	NN:BF:PLU:NOM:NEU
 naglandenas	naglande	NN:BF:PLU:GEN:NEU
+naggande	naggande	NN:OF:SIN:NOM:NEU
 naggandes	naggande	NN:OF:SIN:GEN:NEU
 naggandet	naggande	NN:BF:SIN:NOM:NEU
 naggandets	naggande	NN:BF:SIN:GEN:NEU
@@ -506476,6 +506924,7 @@ legeranden	legerande	NN:OF:PLU:NOM:NEU
 legerandens	legerande	NN:OF:PLU:GEN:NEU
 legerandena	legerande	NN:BF:PLU:NOM:NEU
 legerandenas	legerande	NN:BF:PLU:GEN:NEU
+legato	legato	NN:OF:SIN:NOM:NEU
 legatos	legato	NN:OF:SIN:GEN:NEU
 legatot	legato	NN:BF:SIN:NOM:NEU
 legatots	legato	NN:BF:SIN:GEN:NEU
@@ -516824,6 +517273,7 @@ genomkorsanden	genomkorsande	NN:OF:PLU:NOM:NEU
 genomkorsandens	genomkorsande	NN:OF:PLU:GEN:NEU
 genomkorsandena	genomkorsande	NN:BF:PLU:NOM:NEU
 genomkorsandenas	genomkorsande	NN:BF:PLU:GEN:NEU
+genomgående	genomgående	NN:OF:SIN:NOM:NEU
 genomgåendes	genomgående	NN:OF:SIN:GEN:NEU
 genomgåendet	genomgående	NN:BF:SIN:NOM:NEU
 genomgåendets	genomgående	NN:BF:SIN:GEN:NEU
@@ -520161,6 +520611,7 @@ furneranden	furnerande	NN:OF:PLU:NOM:NEU
 furnerandens	furnerande	NN:OF:PLU:GEN:NEU
 furnerandena	furnerande	NN:BF:PLU:NOM:NEU
 furnerandenas	furnerande	NN:BF:PLU:GEN:NEU
+furioso	furioso	NN:OF:SIN:NOM:NEU
 furiosos	furioso	NN:OF:SIN:GEN:NEU
 furiosot	furioso	NN:BF:SIN:NOM:NEU
 furiosots	furioso	NN:BF:SIN:GEN:NEU
@@ -521183,6 +521634,7 @@ fortgåenden	fortgående	NN:OF:PLU:NOM:NEU
 fortgåendens	fortgående	NN:OF:PLU:GEN:NEU
 fortgåendena	fortgående	NN:BF:PLU:NOM:NEU
 fortgåendenas	fortgående	NN:BF:PLU:GEN:NEU
+fortfarande	fortfarande	NN:OF:SIN:NOM:NEU
 fortfarandes	fortfarande	NN:OF:SIN:GEN:NEU
 fortfarandet	fortfarande	NN:BF:SIN:NOM:NEU
 fortfarandets	fortfarande	NN:BF:SIN:GEN:NEU
@@ -527166,6 +527618,7 @@ bruttovärden	bruttovärde	NN:OF:PLU:NOM:NEU
 bruttovärdens	bruttovärde	NN:OF:PLU:GEN:NEU
 bruttovärdena	bruttovärde	NN:BF:PLU:NOM:NEU
 bruttovärdenas	bruttovärde	NN:BF:PLU:GEN:NEU
+brutto	brutto	NN:OF:SIN:NOM:NEU
 bruttos	brutto	NN:OF:SIN:GEN:NEU
 bruttot	brutto	NN:BF:SIN:NOM:NEU
 bruttots	brutto	NN:BF:SIN:GEN:NEU
@@ -533172,6 +533625,7 @@ andemeddelanden	andemeddelande	NN:OF:PLU:NOM:NEU
 andemeddelandens	andemeddelande	NN:OF:PLU:GEN:NEU
 andemeddelandena	andemeddelande	NN:BF:PLU:NOM:NEU
 andemeddelandenas	andemeddelande	NN:BF:PLU:GEN:NEU
+andante	andante	NN:OF:SIN:NOM:NEU
 andantes	andante	NN:OF:SIN:GEN:NEU
 andantet	andante	NN:BF:SIN:NOM:NEU
 andantets	andante	NN:BF:SIN:GEN:NEU
@@ -533830,6 +534284,8 @@ tvärträn	tvärträ	NN:OF:PLU:NOM:NEU
 tvärträns	tvärträ	NN:OF:PLU:GEN:NEU
 tvärträna	tvärträ	NN:BF:PLU:NOM:NEU
 tvärtränas	tvärträ	NN:BF:PLU:GEN:NEU
+trä	trä	NN:OF:SIN:NOM:NEU
+träs	trä	NN:OF:SIN:GEN:NEU
 träet	trä	NN:BF:SIN:NOM:NEU
 trät	trä	NN:BF:SIN:NOM:NEU
 träets	trä	NN:BF:SIN:GEN:NEU
@@ -538689,6 +539145,8 @@ förmyndarstyren	förmyndarstyre	NN:OF:PLU:NOM:NEU
 förmyndarstyrens	förmyndarstyre	NN:OF:PLU:GEN:NEU
 förmyndarstyrena	förmyndarstyre	NN:BF:PLU:NOM:NEU
 förmyndarstyrenas	förmyndarstyre	NN:BF:PLU:GEN:NEU
+förklä	förklä	NN:OF:SIN:NOM:NEU
+förkläs	förklä	NN:OF:SIN:GEN:NEU
 förklät	förklä	NN:BF:SIN:NOM:NEU
 förkläts	förklä	NN:BF:SIN:GEN:NEU
 förklän	förklä	NN:OF:PLU:NOM:NEU
@@ -540465,6 +540923,7 @@ bomullsfröen	bomullsfrö	NN:BF:PLU:NOM:NEU
 bomullsfröna	bomullsfrö	NN:BF:PLU:NOM:NEU
 bomullsfröens	bomullsfrö	NN:BF:PLU:GEN:NEU
 bomullsfrönas	bomullsfrö	NN:BF:PLU:GEN:NEU
+bo	bo	NN:OF:SIN:NOM:NEU
 bos	bo	NN:OF:SIN:GEN:NEU
 bot	bo	NN:BF:SIN:NOM:NEU
 boet	bo	NN:BF:SIN:NOM:NEU
@@ -638747,6 +639206,7 @@ tolfter	tolft	NN:OF:PLU:NOM:UTR
 tolfters	tolft	NN:OF:PLU:GEN:UTR
 tolfterna	tolft	NN:BF:PLU:NOM:UTR
 tolfternas	tolft	NN:BF:PLU:GEN:UTR
+tappt	tappt	NN:OF:SIN:NOM:UTR
 tappts	tappt	NN:OF:SIN:GEN:UTR
 tappten	tappt	NN:BF:SIN:NOM:UTR
 tapptens	tappt	NN:BF:SIN:GEN:UTR
@@ -650530,6 +650990,7 @@ gummihartser	gummiharts	NN:OF:PLU:NOM:NEU
 gummihartsers	gummiharts	NN:OF:PLU:GEN:NEU
 gummihartserna	gummiharts	NN:BF:PLU:NOM:NEU
 gummihartsernas	gummiharts	NN:BF:PLU:GEN:NEU
+gott	gott	NN:OF:SIN:NOM:NEU
 gotts	gott	NN:OF:SIN:GEN:NEU
 gottet	gott	NN:BF:SIN:NOM:NEU
 gottets	gott	NN:BF:SIN:GEN:NEU
@@ -749844,6 +750305,7 @@ totoar	toto	NN:OF:PLU:NOM:UTR
 totoars	toto	NN:OF:PLU:GEN:UTR
 totoarna	toto	NN:BF:PLU:NOM:UTR
 totoarnas	toto	NN:BF:PLU:GEN:UTR
+sås	så	NN:OF:SIN:GEN:UTR
 sån	så	NN:BF:SIN:NOM:UTR
 såns	så	NN:BF:SIN:GEN:UTR
 såar	så	NN:OF:PLU:NOM:UTR
@@ -749914,6 +750376,8 @@ snedslåar	snedslå	NN:OF:PLU:NOM:UTR
 snedslåars	snedslå	NN:OF:PLU:GEN:UTR
 snedslåarna	snedslå	NN:BF:PLU:NOM:UTR
 snedslåarnas	snedslå	NN:BF:PLU:GEN:UTR
+slå	slå	NN:OF:SIN:NOM:UTR
+slås	slå	NN:OF:SIN:GEN:UTR
 slån	slå	NN:BF:SIN:NOM:UTR
 slåns	slå	NN:BF:SIN:GEN:UTR
 slåar	slå	NN:OF:PLU:NOM:UTR
@@ -750986,6 +751450,7 @@ antepenultimor	antepenultima	NN:OF:PLU:NOM:UTR
 antepenultimors	antepenultima	NN:OF:PLU:GEN:UTR
 antepenultimorna	antepenultima	NN:BF:PLU:NOM:UTR
 antepenultimornas	antepenultima	NN:BF:PLU:GEN:UTR
+ådra	ådra	NN:OF:SIN:NOM:UTR
 ådras	ådra	NN:OF:SIN:GEN:UTR
 ådran	ådra	NN:BF:SIN:NOM:UTR
 ådrans	ådra	NN:BF:SIN:GEN:UTR
@@ -751025,6 +751490,8 @@ snultror	snultra	NN:OF:PLU:NOM:UTR
 snultrors	snultra	NN:OF:PLU:GEN:UTR
 snultrorna	snultra	NN:BF:PLU:NOM:UTR
 snultrornas	snultra	NN:BF:PLU:GEN:UTR
+räffla	räffla	NN:OF:SIN:NOM:UTR
+räfflas	räffla	NN:OF:SIN:GEN:UTR
 räfflan	räffla	NN:BF:SIN:NOM:UTR
 räfflans	räffla	NN:BF:SIN:GEN:UTR
 räfflor	räffla	NN:OF:PLU:NOM:UTR
@@ -751047,6 +751514,7 @@ kringlor	kringla	NN:OF:PLU:NOM:UTR
 kringlors	kringla	NN:OF:PLU:GEN:UTR
 kringlorna	kringla	NN:BF:PLU:NOM:UTR
 kringlornas	kringla	NN:BF:PLU:GEN:UTR
+knottra	knottra	NN:OF:SIN:NOM:UTR
 knottras	knottra	NN:OF:SIN:GEN:UTR
 knottran	knottra	NN:BF:SIN:NOM:UTR
 knottrans	knottra	NN:BF:SIN:GEN:UTR
@@ -754038,6 +754506,8 @@ sköldpaddssoppor	sköldpaddssoppa	NN:OF:PLU:NOM:UTR
 sköldpaddssoppors	sköldpaddssoppa	NN:OF:PLU:GEN:UTR
 sköldpaddssopporna	sköldpaddssoppa	NN:BF:PLU:NOM:UTR
 sköldpaddssoppornas	sköldpaddssoppa	NN:BF:PLU:GEN:UTR
+skärra	skärra	NN:OF:SIN:NOM:UTR
+skärras	skärra	NN:OF:SIN:GEN:UTR
 skärran	skärra	NN:BF:SIN:NOM:UTR
 skärrans	skärra	NN:BF:SIN:GEN:UTR
 skärror	skärra	NN:OF:PLU:NOM:UTR
@@ -767604,6 +768074,8 @@ hörnsoffor	hörnsoffa	NN:OF:PLU:NOM:UTR
 hörnsoffors	hörnsoffa	NN:OF:PLU:GEN:UTR
 hörnsofforna	hörnsoffa	NN:BF:PLU:NOM:UTR
 hörnsoffornas	hörnsoffa	NN:BF:PLU:GEN:UTR
+hölja	hölja	NN:OF:SIN:NOM:UTR
+höljas	hölja	NN:OF:SIN:GEN:UTR
 höljan	hölja	NN:BF:SIN:NOM:UTR
 höljans	hölja	NN:BF:SIN:GEN:UTR
 höljor	hölja	NN:OF:PLU:NOM:UTR
@@ -772011,6 +772483,8 @@ anslagssummornas	anslagssumma	NN:BF:PLU:GEN:UTR
 ödekyrkors	ödekyrka	NN:OF:PLU:GEN:UTR
 ödekyrkorna	ödekyrka	NN:BF:PLU:NOM:UTR
 ödekyrkornas	ödekyrka	NN:BF:PLU:GEN:UTR
+äga	äga	NN:OF:SIN:NOM:UTR
+ägas	äga	NN:OF:SIN:GEN:UTR
 ägan	äga	NN:BF:SIN:NOM:UTR
 ägans	äga	NN:BF:SIN:GEN:UTR
 ägor	äga	NN:OF:PLU:NOM:UTR
@@ -772968,6 +773442,7 @@ småbildskameror	småbildskamera	NN:OF:PLU:NOM:UTR
 småbildskamerors	småbildskamera	NN:OF:PLU:GEN:UTR
 småbildskamerorna	småbildskamera	NN:BF:PLU:NOM:UTR
 småbildskamerornas	småbildskamera	NN:BF:PLU:GEN:UTR
+skumpa	skumpa	NN:OF:SIN:NOM:UTR
 skumpas	skumpa	NN:OF:SIN:GEN:UTR
 skumpan	skumpa	NN:BF:SIN:NOM:UTR
 skumpans	skumpa	NN:BF:SIN:GEN:UTR
@@ -773063,6 +773538,7 @@ röllikor	röllika	NN:OF:PLU:NOM:UTR
 röllikors	röllika	NN:OF:PLU:GEN:UTR
 röllikorna	röllika	NN:BF:PLU:NOM:UTR
 röllikornas	röllika	NN:BF:PLU:GEN:UTR
+rygga	rygga	NN:OF:SIN:NOM:UTR
 ryggas	rygga	NN:OF:SIN:GEN:UTR
 ryggan	rygga	NN:BF:SIN:NOM:UTR
 ryggans	rygga	NN:BF:SIN:GEN:UTR
@@ -773130,6 +773606,8 @@ prostator	prostata	NN:OF:PLU:NOM:UTR
 prostators	prostata	NN:OF:PLU:GEN:UTR
 prostatorna	prostata	NN:BF:PLU:NOM:UTR
 prostatornas	prostata	NN:BF:PLU:GEN:UTR
+prata	prata	NN:OF:SIN:NOM:UTR
+pratas	prata	NN:OF:SIN:GEN:UTR
 pratan	prata	NN:BF:SIN:NOM:UTR
 pratans	prata	NN:BF:SIN:GEN:UTR
 prator	prata	NN:OF:PLU:NOM:UTR
@@ -773428,6 +773906,8 @@ lumor	luma	NN:OF:PLU:NOM:UTR
 lumors	luma	NN:OF:PLU:GEN:UTR
 lumorna	luma	NN:BF:PLU:NOM:UTR
 lumornas	luma	NN:BF:PLU:GEN:UTR
+logga	logga	NN:OF:SIN:NOM:UTR
+loggas	logga	NN:OF:SIN:GEN:UTR
 loggan	logga	NN:BF:SIN:NOM:UTR
 loggans	logga	NN:BF:SIN:GEN:UTR
 loggor	logga	NN:OF:PLU:NOM:UTR
@@ -773526,6 +774006,7 @@ kokakolor	kokakola	NN:OF:PLU:NOM:UTR
 kokakolors	kokakola	NN:OF:PLU:GEN:UTR
 kokakolorna	kokakola	NN:BF:PLU:NOM:UTR
 kokakolornas	kokakola	NN:BF:PLU:GEN:UTR
+kippa	kippa	NN:OF:SIN:NOM:UTR
 kippas	kippa	NN:OF:SIN:GEN:UTR
 kippan	kippa	NN:BF:SIN:NOM:UTR
 kippans	kippa	NN:BF:SIN:GEN:UTR
@@ -773783,6 +774264,8 @@ dominor	domina	NN:OF:PLU:NOM:UTR
 dominors	domina	NN:OF:PLU:GEN:UTR
 dominorna	domina	NN:BF:PLU:NOM:UTR
 dominornas	domina	NN:BF:PLU:GEN:UTR
+dia	dia	NN:OF:SIN:NOM:UTR
+dias	dia	NN:OF:SIN:GEN:UTR
 dian	dia	NN:BF:SIN:NOM:UTR
 dians	dia	NN:BF:SIN:GEN:UTR
 dior	dia	NN:OF:PLU:NOM:UTR
@@ -775026,6 +775509,8 @@ allmännyttor	allmännytta	NN:OF:PLU:NOM:UTR
 allmännyttors	allmännytta	NN:OF:PLU:GEN:UTR
 allmännyttorna	allmännytta	NN:BF:PLU:NOM:UTR
 allmännyttornas	allmännytta	NN:BF:PLU:GEN:UTR
+överleva	överleva	NN:OF:SIN:NOM:UTR
+överlevas	överleva	NN:OF:SIN:GEN:UTR
 överlevan	överleva	NN:BF:SIN:NOM:UTR
 överlevans	överleva	NN:BF:SIN:GEN:UTR
 överlevor	överleva	NN:OF:PLU:NOM:UTR
@@ -775120,6 +775605,7 @@ allmännyttornas	allmännytta	NN:BF:PLU:GEN:UTR
 änkors	änka	NN:OF:PLU:GEN:UTR
 änkorna	änka	NN:BF:PLU:NOM:UTR
 änkornas	änka	NN:BF:PLU:GEN:UTR
+ända	ända	NN:OF:SIN:NOM:UTR
 ändas	ända	NN:OF:SIN:GEN:UTR
 ändan	ända	NN:BF:SIN:NOM:UTR
 ändans	ända	NN:BF:SIN:GEN:UTR
@@ -775143,6 +775629,7 @@ allmännyttornas	allmännytta	NN:BF:PLU:GEN:UTR
 äggvitegivors	äggvitegiva	NN:OF:PLU:GEN:UTR
 äggvitegivorna	äggvitegiva	NN:BF:PLU:NOM:UTR
 äggvitegivornas	äggvitegiva	NN:BF:PLU:GEN:UTR
+åska	åska	NN:OF:SIN:NOM:UTR
 åskas	åska	NN:OF:SIN:GEN:UTR
 åskan	åska	NN:BF:SIN:NOM:UTR
 åskans	åska	NN:BF:SIN:GEN:UTR
@@ -775182,6 +775669,7 @@ allmännyttornas	allmännytta	NN:BF:PLU:GEN:UTR
 ångbåtsrännors	ångbåtsränna	NN:OF:PLU:GEN:UTR
 ångbåtsrännorna	ångbåtsränna	NN:BF:PLU:NOM:UTR
 ångbåtsrännornas	ångbåtsränna	NN:BF:PLU:GEN:UTR
+ånga	ånga	NN:OF:SIN:NOM:UTR
 ångas	ånga	NN:OF:SIN:GEN:UTR
 ångan	ånga	NN:BF:SIN:NOM:UTR
 ångans	ånga	NN:BF:SIN:GEN:UTR
@@ -775301,6 +775789,8 @@ vänsterkurvor	vänsterkurva	NN:OF:PLU:NOM:UTR
 vänsterkurvors	vänsterkurva	NN:OF:PLU:GEN:UTR
 vänsterkurvorna	vänsterkurva	NN:BF:PLU:NOM:UTR
 vänsterkurvornas	vänsterkurva	NN:BF:PLU:GEN:UTR
+välta	välta	NN:OF:SIN:NOM:UTR
+vältas	välta	NN:OF:SIN:GEN:UTR
 vältan	välta	NN:BF:SIN:NOM:UTR
 vältans	välta	NN:BF:SIN:GEN:UTR
 vältor	välta	NN:OF:PLU:NOM:UTR
@@ -775383,6 +775873,7 @@ vivor	viva	NN:OF:PLU:NOM:UTR
 vivors	viva	NN:OF:PLU:GEN:UTR
 vivorna	viva	NN:BF:PLU:NOM:UTR
 vivornas	viva	NN:BF:PLU:GEN:UTR
+vittra	vittra	NN:OF:SIN:NOM:UTR
 vittras	vittra	NN:OF:SIN:GEN:UTR
 vittran	vittra	NN:BF:SIN:NOM:UTR
 vittrans	vittra	NN:BF:SIN:GEN:UTR
@@ -775398,6 +775889,8 @@ vitbetor	vitbeta	NN:OF:PLU:NOM:UTR
 vitbetors	vitbeta	NN:OF:PLU:GEN:UTR
 vitbetorna	vitbeta	NN:BF:PLU:NOM:UTR
 vitbetornas	vitbeta	NN:BF:PLU:GEN:UTR
+viska	viska	NN:OF:SIN:NOM:UTR
+viskas	viska	NN:OF:SIN:GEN:UTR
 viskan	viska	NN:BF:SIN:NOM:UTR
 viskans	viska	NN:BF:SIN:GEN:UTR
 viskor	viska	NN:OF:PLU:NOM:UTR
@@ -775412,6 +775905,8 @@ vischor	vischa	NN:OF:PLU:NOM:UTR
 vischors	vischa	NN:OF:PLU:GEN:UTR
 vischorna	vischa	NN:BF:PLU:NOM:UTR
 vischornas	vischa	NN:BF:PLU:GEN:UTR
+vira	vira	NN:OF:SIN:NOM:UTR
+viras	vira	NN:OF:SIN:GEN:UTR
 viran	vira	NN:BF:SIN:NOM:UTR
 virans	vira	NN:BF:SIN:GEN:UTR
 viror	vira	NN:OF:PLU:NOM:UTR
@@ -775442,6 +775937,7 @@ vindeltrappor	vindeltrappa	NN:OF:PLU:NOM:UTR
 vindeltrappors	vindeltrappa	NN:OF:PLU:GEN:UTR
 vindeltrapporna	vindeltrappa	NN:BF:PLU:NOM:UTR
 vindeltrappornas	vindeltrappa	NN:BF:PLU:GEN:UTR
+vina	vina	NN:OF:SIN:NOM:UTR
 vinas	vina	NN:OF:SIN:GEN:UTR
 vinan	vina	NN:BF:SIN:NOM:UTR
 vinans	vina	NN:BF:SIN:GEN:UTR
@@ -775497,6 +775993,7 @@ verbenor	verbena	NN:OF:PLU:NOM:UTR
 verbenors	verbena	NN:OF:PLU:GEN:UTR
 verbenorna	verbena	NN:BF:PLU:NOM:UTR
 verbenornas	verbena	NN:BF:PLU:GEN:UTR
+vela	vela	NN:OF:SIN:NOM:UTR
 velas	vela	NN:OF:SIN:GEN:UTR
 velan	vela	NN:BF:SIN:NOM:UTR
 velans	vela	NN:BF:SIN:GEN:UTR
@@ -775568,6 +776065,7 @@ valurnor	valurna	NN:OF:PLU:NOM:UTR
 valurnors	valurna	NN:OF:PLU:GEN:UTR
 valurnorna	valurna	NN:BF:PLU:NOM:UTR
 valurnornas	valurna	NN:BF:PLU:GEN:UTR
+vaka	vaka	NN:OF:SIN:NOM:UTR
 vakas	vaka	NN:OF:SIN:GEN:UTR
 vakan	vaka	NN:BF:SIN:NOM:UTR
 vakans	vaka	NN:BF:SIN:GEN:UTR
@@ -775575,6 +776073,7 @@ vakor	vaka	NN:OF:PLU:NOM:UTR
 vakors	vaka	NN:OF:PLU:GEN:UTR
 vakorna	vaka	NN:BF:PLU:NOM:UTR
 vakornas	vaka	NN:BF:PLU:GEN:UTR
+vaja	vaja	NN:OF:SIN:NOM:UTR
 vajas	vaja	NN:OF:SIN:GEN:UTR
 vajan	vaja	NN:BF:SIN:NOM:UTR
 vajans	vaja	NN:BF:SIN:GEN:UTR
@@ -775754,6 +776253,8 @@ tågor	tåga	NN:OF:PLU:NOM:UTR
 tågors	tåga	NN:OF:PLU:GEN:UTR
 tågorna	tåga	NN:BF:PLU:NOM:UTR
 tågornas	tåga	NN:BF:PLU:GEN:UTR
+tyda	tyda	NN:OF:SIN:NOM:UTR
+tydas	tyda	NN:OF:SIN:GEN:UTR
 tydan	tyda	NN:BF:SIN:NOM:UTR
 tydans	tyda	NN:BF:SIN:GEN:UTR
 tydor	tyda	NN:OF:PLU:NOM:UTR
@@ -775768,6 +776269,7 @@ tvättbrädor	tvättbräda	NN:OF:PLU:NOM:UTR
 tvättbrädors	tvättbräda	NN:OF:PLU:GEN:UTR
 tvättbrädorna	tvättbräda	NN:BF:PLU:NOM:UTR
 tvättbrädornas	tvättbräda	NN:BF:PLU:GEN:UTR
+tvaga	tvaga	NN:OF:SIN:NOM:UTR
 tvagas	tvaga	NN:OF:SIN:GEN:UTR
 tvagan	tvaga	NN:BF:SIN:NOM:UTR
 tvagans	tvaga	NN:BF:SIN:GEN:UTR
@@ -775855,6 +776357,8 @@ trygor	tryga	NN:OF:PLU:NOM:UTR
 trygors	tryga	NN:OF:PLU:GEN:UTR
 trygorna	tryga	NN:BF:PLU:NOM:UTR
 trygornas	tryga	NN:BF:PLU:GEN:UTR
+truga	truga	NN:OF:SIN:NOM:UTR
+trugas	truga	NN:OF:SIN:GEN:UTR
 trugan	truga	NN:BF:SIN:NOM:UTR
 trugans	truga	NN:BF:SIN:GEN:UTR
 trugor	truga	NN:OF:PLU:NOM:UTR
@@ -775909,6 +776413,7 @@ trindyxor	trindyxa	NN:OF:PLU:NOM:UTR
 trindyxors	trindyxa	NN:OF:PLU:GEN:UTR
 trindyxorna	trindyxa	NN:BF:PLU:NOM:UTR
 trindyxornas	trindyxa	NN:BF:PLU:GEN:UTR
+trilla	trilla	NN:OF:SIN:NOM:UTR
 trillas	trilla	NN:OF:SIN:GEN:UTR
 trillan	trilla	NN:BF:SIN:NOM:UTR
 trillans	trilla	NN:BF:SIN:GEN:UTR
@@ -775924,6 +776429,8 @@ trampdynor	trampdyna	NN:OF:PLU:NOM:UTR
 trampdynors	trampdyna	NN:OF:PLU:GEN:UTR
 trampdynorna	trampdyna	NN:BF:PLU:NOM:UTR
 trampdynornas	trampdyna	NN:BF:PLU:GEN:UTR
+trampa	trampa	NN:OF:SIN:NOM:UTR
+trampas	trampa	NN:OF:SIN:GEN:UTR
 trampan	trampa	NN:BF:SIN:NOM:UTR
 trampans	trampa	NN:BF:SIN:GEN:UTR
 trampor	trampa	NN:OF:PLU:NOM:UTR
@@ -776046,6 +776553,8 @@ titor	tita	NN:OF:PLU:NOM:UTR
 titors	tita	NN:OF:PLU:GEN:UTR
 titorna	tita	NN:BF:PLU:NOM:UTR
 titornas	tita	NN:BF:PLU:GEN:UTR
+tina	tina	NN:OF:SIN:NOM:UTR
+tinas	tina	NN:OF:SIN:GEN:UTR
 tinan	tina	NN:BF:SIN:NOM:UTR
 tinans	tina	NN:BF:SIN:GEN:UTR
 tinor	tina	NN:OF:PLU:NOM:UTR
@@ -776324,6 +776833,8 @@ surfbrädor	surfbräda	NN:OF:PLU:NOM:UTR
 surfbrädors	surfbräda	NN:OF:PLU:GEN:UTR
 surfbrädorna	surfbräda	NN:BF:PLU:NOM:UTR
 surfbrädornas	surfbräda	NN:BF:PLU:GEN:UTR
+sura	sura	NN:OF:SIN:NOM:UTR
+suras	sura	NN:OF:SIN:GEN:UTR
 suran	sura	NN:BF:SIN:NOM:UTR
 surans	sura	NN:BF:SIN:GEN:UTR
 suror	sura	NN:OF:PLU:NOM:UTR
@@ -776378,6 +776889,8 @@ stultor	stulta	NN:OF:PLU:NOM:UTR
 stultors	stulta	NN:OF:PLU:GEN:UTR
 stultorna	stulta	NN:BF:PLU:NOM:UTR
 stultornas	stulta	NN:BF:PLU:GEN:UTR
+sträva	sträva	NN:OF:SIN:NOM:UTR
+strävas	sträva	NN:OF:SIN:GEN:UTR
 strävan	sträva	NN:BF:SIN:NOM:UTR
 strävans	sträva	NN:BF:SIN:GEN:UTR
 strävor	sträva	NN:OF:PLU:NOM:UTR
@@ -776724,6 +777237,8 @@ snöripor	snöripa	NN:OF:PLU:NOM:UTR
 snöripors	snöripa	NN:OF:PLU:GEN:UTR
 snöriporna	snöripa	NN:BF:PLU:NOM:UTR
 snöripornas	snöripa	NN:BF:PLU:GEN:UTR
+snäsa	snäsa	NN:OF:SIN:NOM:UTR
+snäsas	snäsa	NN:OF:SIN:GEN:UTR
 snäsan	snäsa	NN:BF:SIN:NOM:UTR
 snäsans	snäsa	NN:BF:SIN:GEN:UTR
 snäsor	snäsa	NN:OF:PLU:NOM:UTR
@@ -776798,6 +777313,7 @@ smältor	smälta	NN:OF:PLU:NOM:UTR
 smältors	smälta	NN:OF:PLU:GEN:UTR
 smältorna	smälta	NN:BF:PLU:NOM:UTR
 smältornas	smälta	NN:BF:PLU:GEN:UTR
+smälla	smälla	NN:OF:SIN:NOM:UTR
 smällas	smälla	NN:OF:SIN:GEN:UTR
 smällan	smälla	NN:BF:SIN:NOM:UTR
 smällans	smälla	NN:BF:SIN:GEN:UTR
@@ -776837,6 +777353,7 @@ smittkoppor	smittkoppa	NN:OF:PLU:NOM:UTR
 smittkoppors	smittkoppa	NN:OF:PLU:GEN:UTR
 smittkopporna	smittkoppa	NN:BF:PLU:NOM:UTR
 smittkoppornas	smittkoppa	NN:BF:PLU:GEN:UTR
+smita	smita	NN:OF:SIN:NOM:UTR
 smitas	smita	NN:OF:SIN:GEN:UTR
 smitan	smita	NN:BF:SIN:NOM:UTR
 smitans	smita	NN:BF:SIN:GEN:UTR
@@ -776844,6 +777361,7 @@ smitor	smita	NN:OF:PLU:NOM:UTR
 smitors	smita	NN:OF:PLU:GEN:UTR
 smitorna	smita	NN:BF:PLU:NOM:UTR
 smitornas	smita	NN:BF:PLU:GEN:UTR
+smeka	smeka	NN:OF:SIN:NOM:UTR
 smekas	smeka	NN:OF:SIN:GEN:UTR
 smekan	smeka	NN:BF:SIN:NOM:UTR
 smekans	smeka	NN:BF:SIN:GEN:UTR
@@ -776907,12 +777425,15 @@ slusstrappor	slusstrappa	NN:OF:PLU:NOM:UTR
 slusstrappors	slusstrappa	NN:OF:PLU:GEN:UTR
 slusstrapporna	slusstrappa	NN:BF:PLU:NOM:UTR
 slusstrappornas	slusstrappa	NN:BF:PLU:GEN:UTR
+slunga	slunga	NN:OF:SIN:NOM:UTR
+slungas	slunga	NN:OF:SIN:GEN:UTR
 slungan	slunga	NN:BF:SIN:NOM:UTR
 slungans	slunga	NN:BF:SIN:GEN:UTR
 slungor	slunga	NN:OF:PLU:NOM:UTR
 slungors	slunga	NN:OF:PLU:GEN:UTR
 slungorna	slunga	NN:BF:PLU:NOM:UTR
 slungornas	slunga	NN:BF:PLU:GEN:UTR
+slira	slira	NN:OF:SIN:NOM:UTR
 sliras	slira	NN:OF:SIN:GEN:UTR
 sliran	slira	NN:BF:SIN:NOM:UTR
 slirans	slira	NN:BF:SIN:GEN:UTR
@@ -776928,6 +777449,8 @@ slippastor	slippasta	NN:OF:PLU:NOM:UTR
 slippastors	slippasta	NN:OF:PLU:GEN:UTR
 slippastorna	slippasta	NN:BF:PLU:NOM:UTR
 slippastornas	slippasta	NN:BF:PLU:GEN:UTR
+slarva	slarva	NN:OF:SIN:NOM:UTR
+slarvas	slarva	NN:OF:SIN:GEN:UTR
 slarvan	slarva	NN:BF:SIN:NOM:UTR
 slarvans	slarva	NN:BF:SIN:GEN:UTR
 slarvor	slarva	NN:OF:PLU:NOM:UTR
@@ -776966,6 +777489,8 @@ slagor	slaga	NN:OF:PLU:NOM:UTR
 slagors	slaga	NN:OF:PLU:GEN:UTR
 slagorna	slaga	NN:BF:PLU:NOM:UTR
 slagornas	slaga	NN:BF:PLU:GEN:UTR
+slafsa	slafsa	NN:OF:SIN:NOM:UTR
+slafsas	slafsa	NN:OF:SIN:GEN:UTR
 slafsan	slafsa	NN:BF:SIN:NOM:UTR
 slafsans	slafsa	NN:BF:SIN:GEN:UTR
 slafsor	slafsa	NN:OF:PLU:NOM:UTR
@@ -777020,6 +777545,8 @@ skäggvårtor	skäggvårta	NN:OF:PLU:NOM:UTR
 skäggvårtors	skäggvårta	NN:OF:PLU:GEN:UTR
 skäggvårtorna	skäggvårta	NN:BF:PLU:NOM:UTR
 skäggvårtornas	skäggvårta	NN:BF:PLU:GEN:UTR
+skvätta	skvätta	NN:OF:SIN:NOM:UTR
+skvättas	skvätta	NN:OF:SIN:GEN:UTR
 skvättan	skvätta	NN:BF:SIN:NOM:UTR
 skvättans	skvätta	NN:BF:SIN:GEN:UTR
 skvättor	skvätta	NN:OF:PLU:NOM:UTR
@@ -777066,6 +777593,8 @@ skrymslor	skrymsla	NN:OF:PLU:NOM:UTR
 skrymslors	skrymsla	NN:OF:PLU:GEN:UTR
 skrymslorna	skrymsla	NN:BF:PLU:NOM:UTR
 skrymslornas	skrymsla	NN:BF:PLU:GEN:UTR
+skrubba	skrubba	NN:OF:SIN:NOM:UTR
+skrubbas	skrubba	NN:OF:SIN:GEN:UTR
 skrubban	skrubba	NN:BF:SIN:NOM:UTR
 skrubbans	skrubba	NN:BF:SIN:GEN:UTR
 skrubbor	skrubba	NN:OF:PLU:NOM:UTR
@@ -777708,6 +778237,8 @@ ramlösor	ramlösa	NN:OF:PLU:NOM:UTR
 ramlösors	ramlösa	NN:OF:PLU:GEN:UTR
 ramlösorna	ramlösa	NN:BF:PLU:NOM:UTR
 ramlösornas	ramlösa	NN:BF:PLU:GEN:UTR
+raka	raka	NN:OF:SIN:NOM:UTR
+rakas	raka	NN:OF:SIN:GEN:UTR
 rakan	raka	NN:BF:SIN:NOM:UTR
 rakans	raka	NN:BF:SIN:GEN:UTR
 rakor	raka	NN:OF:PLU:NOM:UTR
@@ -777754,6 +778285,7 @@ raddor	radda	NN:OF:PLU:NOM:UTR
 raddors	radda	NN:OF:PLU:GEN:UTR
 raddorna	radda	NN:BF:PLU:NOM:UTR
 raddornas	radda	NN:BF:PLU:GEN:UTR
+racka	racka	NN:OF:SIN:NOM:UTR
 rackas	racka	NN:OF:SIN:GEN:UTR
 rackan	racka	NN:BF:SIN:NOM:UTR
 rackans	racka	NN:BF:SIN:GEN:UTR
@@ -777785,6 +778317,7 @@ pyrolor	pyrola	NN:OF:PLU:NOM:UTR
 pyrolors	pyrola	NN:OF:PLU:GEN:UTR
 pyrolorna	pyrola	NN:BF:PLU:NOM:UTR
 pyrolornas	pyrola	NN:BF:PLU:GEN:UTR
+puta	puta	NN:OF:SIN:NOM:UTR
 putas	puta	NN:OF:SIN:GEN:UTR
 putan	puta	NN:BF:SIN:NOM:UTR
 putans	puta	NN:BF:SIN:GEN:UTR
@@ -777864,6 +778397,8 @@ pressyltor	pressylta	NN:OF:PLU:NOM:UTR
 pressyltors	pressylta	NN:OF:PLU:GEN:UTR
 pressyltorna	pressylta	NN:BF:PLU:NOM:UTR
 pressyltornas	pressylta	NN:BF:PLU:GEN:UTR
+pracka	pracka	NN:OF:SIN:NOM:UTR
+prackas	pracka	NN:OF:SIN:GEN:UTR
 prackan	pracka	NN:BF:SIN:NOM:UTR
 prackans	pracka	NN:BF:SIN:GEN:UTR
 prackor	pracka	NN:OF:PLU:NOM:UTR
@@ -777950,6 +778485,7 @@ plogtiltor	plogtilta	NN:OF:PLU:NOM:UTR
 plogtiltors	plogtilta	NN:OF:PLU:GEN:UTR
 plogtiltorna	plogtilta	NN:BF:PLU:NOM:UTR
 plogtiltornas	plogtilta	NN:BF:PLU:GEN:UTR
+plita	plita	NN:OF:SIN:NOM:UTR
 plitas	plita	NN:OF:SIN:GEN:UTR
 plitan	plita	NN:BF:SIN:NOM:UTR
 plitans	plita	NN:BF:SIN:GEN:UTR
@@ -778165,6 +778701,7 @@ ordgåtor	ordgåta	NN:OF:PLU:NOM:UTR
 ordgåtors	ordgåta	NN:OF:PLU:GEN:UTR
 ordgåtorna	ordgåta	NN:BF:PLU:NOM:UTR
 ordgåtornas	ordgåta	NN:BF:PLU:GEN:UTR
+ockra	ockra	NN:OF:SIN:NOM:UTR
 ockras	ockra	NN:OF:SIN:GEN:UTR
 ockran	ockra	NN:BF:SIN:NOM:UTR
 ockrans	ockra	NN:BF:SIN:GEN:UTR
@@ -778788,6 +779325,8 @@ löpmaskor	löpmaska	NN:OF:PLU:NOM:UTR
 löpmaskors	löpmaska	NN:OF:PLU:GEN:UTR
 löpmaskorna	löpmaska	NN:BF:PLU:NOM:UTR
 löpmaskornas	löpmaska	NN:BF:PLU:GEN:UTR
+löpa	löpa	NN:OF:SIN:NOM:UTR
+löpas	löpa	NN:OF:SIN:GEN:UTR
 löpan	löpa	NN:BF:SIN:NOM:UTR
 löpans	löpa	NN:BF:SIN:GEN:UTR
 löpor	löpa	NN:OF:PLU:NOM:UTR
@@ -778818,6 +779357,8 @@ löddror	löddra	NN:OF:PLU:NOM:UTR
 löddrors	löddra	NN:OF:PLU:GEN:UTR
 löddrorna	löddra	NN:BF:PLU:NOM:UTR
 löddrornas	löddra	NN:BF:PLU:GEN:UTR
+länsa	länsa	NN:OF:SIN:NOM:UTR
+länsas	länsa	NN:OF:SIN:GEN:UTR
 länsan	länsa	NN:BF:SIN:NOM:UTR
 länsans	länsa	NN:BF:SIN:GEN:UTR
 länsor	länsa	NN:OF:PLU:NOM:UTR
@@ -778880,6 +779421,8 @@ luftmaskor	luftmaska	NN:OF:PLU:NOM:UTR
 luftmaskors	luftmaska	NN:OF:PLU:GEN:UTR
 luftmaskorna	luftmaska	NN:BF:PLU:NOM:UTR
 luftmaskornas	luftmaska	NN:BF:PLU:GEN:UTR
+lotta	lotta	NN:OF:SIN:NOM:UTR
+lottas	lotta	NN:OF:SIN:GEN:UTR
 lottan	lotta	NN:BF:SIN:NOM:UTR
 lottans	lotta	NN:BF:SIN:GEN:UTR
 lottor	lotta	NN:OF:PLU:NOM:UTR
@@ -779050,6 +779593,7 @@ lattor	latta	NN:OF:PLU:NOM:UTR
 lattors	latta	NN:OF:PLU:GEN:UTR
 lattorna	latta	NN:BF:PLU:NOM:UTR
 lattornas	latta	NN:BF:PLU:GEN:UTR
+larva	larva	NN:OF:SIN:NOM:UTR
 larvas	larva	NN:OF:SIN:GEN:UTR
 larvan	larva	NN:BF:SIN:NOM:UTR
 larvans	larva	NN:BF:SIN:GEN:UTR
@@ -779453,6 +779997,7 @@ klittor	klitta	NN:OF:PLU:NOM:UTR
 klittors	klitta	NN:OF:PLU:GEN:UTR
 klittorna	klitta	NN:BF:PLU:NOM:UTR
 klittornas	klitta	NN:BF:PLU:GEN:UTR
+klinka	klinka	NN:OF:SIN:NOM:UTR
 klinkas	klinka	NN:OF:SIN:GEN:UTR
 klinkan	klinka	NN:BF:SIN:NOM:UTR
 klinkans	klinka	NN:BF:SIN:GEN:UTR
@@ -779476,6 +780021,8 @@ klappbrädor	klappbräda	NN:OF:PLU:NOM:UTR
 klappbrädors	klappbräda	NN:OF:PLU:GEN:UTR
 klappbrädorna	klappbräda	NN:BF:PLU:NOM:UTR
 klappbrädornas	klappbräda	NN:BF:PLU:GEN:UTR
+klappa	klappa	NN:OF:SIN:NOM:UTR
+klappas	klappa	NN:OF:SIN:GEN:UTR
 klappan	klappa	NN:BF:SIN:NOM:UTR
 klappans	klappa	NN:BF:SIN:GEN:UTR
 klappor	klappa	NN:OF:PLU:NOM:UTR
@@ -779506,6 +780053,8 @@ kindkotor	kindkota	NN:OF:PLU:NOM:UTR
 kindkotors	kindkota	NN:OF:PLU:GEN:UTR
 kindkotorna	kindkota	NN:BF:PLU:NOM:UTR
 kindkotornas	kindkota	NN:BF:PLU:GEN:UTR
+kicka	kicka	NN:OF:SIN:NOM:UTR
+kickas	kicka	NN:OF:SIN:GEN:UTR
 kickan	kicka	NN:BF:SIN:NOM:UTR
 kickans	kicka	NN:BF:SIN:GEN:UTR
 kickor	kicka	NN:OF:PLU:NOM:UTR
@@ -779574,6 +780123,8 @@ kanelbullor	kanelbulla	NN:OF:PLU:NOM:UTR
 kanelbullors	kanelbulla	NN:OF:PLU:GEN:UTR
 kanelbullorna	kanelbulla	NN:BF:PLU:NOM:UTR
 kanelbullornas	kanelbulla	NN:BF:PLU:GEN:UTR
+kana	kana	NN:OF:SIN:NOM:UTR
+kanas	kana	NN:OF:SIN:GEN:UTR
 kanan	kana	NN:BF:SIN:NOM:UTR
 kanans	kana	NN:BF:SIN:GEN:UTR
 kanor	kana	NN:OF:PLU:NOM:UTR
@@ -779844,24 +780395,32 @@ hängrännor	hängränna	NN:OF:PLU:NOM:UTR
 hängrännors	hängränna	NN:OF:PLU:GEN:UTR
 hängrännorna	hängränna	NN:BF:PLU:NOM:UTR
 hängrännornas	hängränna	NN:BF:PLU:GEN:UTR
+hälla	hälla	NN:OF:SIN:NOM:UTR
+hällas	hälla	NN:OF:SIN:GEN:UTR
 hällan	hälla	NN:BF:SIN:NOM:UTR
 hällans	hälla	NN:BF:SIN:GEN:UTR
 hällor	hälla	NN:OF:PLU:NOM:UTR
 hällors	hälla	NN:OF:PLU:GEN:UTR
 hällorna	hälla	NN:BF:PLU:NOM:UTR
 hällornas	hälla	NN:BF:PLU:GEN:UTR
+häkta	häkta	NN:OF:SIN:NOM:UTR
+häktas	häkta	NN:OF:SIN:GEN:UTR
 häktan	häkta	NN:BF:SIN:NOM:UTR
 häktans	häkta	NN:BF:SIN:GEN:UTR
 häktor	häkta	NN:OF:PLU:NOM:UTR
 häktors	häkta	NN:OF:PLU:GEN:UTR
 häktorna	häkta	NN:BF:PLU:NOM:UTR
 häktornas	häkta	NN:BF:PLU:GEN:UTR
+häfta	häfta	NN:OF:SIN:NOM:UTR
+häftas	häfta	NN:OF:SIN:GEN:UTR
 häftan	häfta	NN:BF:SIN:NOM:UTR
 häftans	häfta	NN:BF:SIN:GEN:UTR
 häftor	häfta	NN:OF:PLU:NOM:UTR
 häftors	häfta	NN:OF:PLU:GEN:UTR
 häftorna	häfta	NN:BF:PLU:NOM:UTR
 häftornas	häfta	NN:BF:PLU:GEN:UTR
+häckla	häckla	NN:OF:SIN:NOM:UTR
+häcklas	häckla	NN:OF:SIN:GEN:UTR
 häcklan	häckla	NN:BF:SIN:NOM:UTR
 häcklans	häckla	NN:BF:SIN:GEN:UTR
 häcklor	häckla	NN:OF:PLU:NOM:UTR
@@ -780580,6 +781139,8 @@ frövitor	frövita	NN:OF:PLU:NOM:UTR
 frövitors	frövita	NN:OF:PLU:GEN:UTR
 frövitorna	frövita	NN:BF:PLU:NOM:UTR
 frövitornas	frövita	NN:BF:PLU:GEN:UTR
+fräta	fräta	NN:OF:SIN:NOM:UTR
+frätas	fräta	NN:OF:SIN:GEN:UTR
 frätan	fräta	NN:BF:SIN:NOM:UTR
 frätans	fräta	NN:BF:SIN:GEN:UTR
 frätor	fräta	NN:OF:PLU:NOM:UTR
@@ -780686,6 +781247,8 @@ flintor	flinta	NN:OF:PLU:NOM:UTR
 flintors	flinta	NN:OF:PLU:GEN:UTR
 flintorna	flinta	NN:BF:PLU:NOM:UTR
 flintornas	flinta	NN:BF:PLU:GEN:UTR
+flamsa	flamsa	NN:OF:SIN:NOM:UTR
+flamsas	flamsa	NN:OF:SIN:GEN:UTR
 flamsan	flamsa	NN:BF:SIN:NOM:UTR
 flamsans	flamsa	NN:BF:SIN:GEN:UTR
 flamsor	flamsa	NN:OF:PLU:NOM:UTR
@@ -780700,6 +781263,8 @@ fjällripor	fjällripa	NN:OF:PLU:NOM:UTR
 fjällripors	fjällripa	NN:OF:PLU:GEN:UTR
 fjällriporna	fjällripa	NN:BF:PLU:NOM:UTR
 fjällripornas	fjällripa	NN:BF:PLU:GEN:UTR
+fjälla	fjälla	NN:OF:SIN:NOM:UTR
+fjällas	fjälla	NN:OF:SIN:GEN:UTR
 fjällan	fjälla	NN:BF:SIN:NOM:UTR
 fjällans	fjälla	NN:BF:SIN:GEN:UTR
 fjällor	fjälla	NN:OF:PLU:NOM:UTR
@@ -780926,6 +781491,8 @@ dopaminblåsor	dopaminblåsa	NN:OF:PLU:NOM:UTR
 dopaminblåsors	dopaminblåsa	NN:OF:PLU:GEN:UTR
 dopaminblåsorna	dopaminblåsa	NN:BF:PLU:NOM:UTR
 dopaminblåsornas	dopaminblåsa	NN:BF:PLU:GEN:UTR
+dona	dona	NN:OF:SIN:NOM:UTR
+donas	dona	NN:OF:SIN:GEN:UTR
 donan	dona	NN:BF:SIN:NOM:UTR
 donans	dona	NN:BF:SIN:GEN:UTR
 donor	dona	NN:OF:PLU:NOM:UTR
@@ -781183,6 +781750,8 @@ bröstkotor	bröstkota	NN:OF:PLU:NOM:UTR
 bröstkotors	bröstkota	NN:OF:PLU:GEN:UTR
 bröstkotorna	bröstkota	NN:BF:PLU:NOM:UTR
 bröstkotornas	bröstkota	NN:BF:PLU:GEN:UTR
+brösta	brösta	NN:OF:SIN:NOM:UTR
+bröstas	brösta	NN:OF:SIN:GEN:UTR
 bröstan	brösta	NN:BF:SIN:NOM:UTR
 bröstans	brösta	NN:BF:SIN:GEN:UTR
 bröstor	brösta	NN:OF:PLU:NOM:UTR
@@ -781213,6 +781782,8 @@ brännblåsor	brännblåsa	NN:OF:PLU:NOM:UTR
 brännblåsors	brännblåsa	NN:OF:PLU:GEN:UTR
 brännblåsorna	brännblåsa	NN:BF:PLU:NOM:UTR
 brännblåsornas	brännblåsa	NN:BF:PLU:GEN:UTR
+bråka	bråka	NN:OF:SIN:NOM:UTR
+bråkas	bråka	NN:OF:SIN:GEN:UTR
 bråkan	bråka	NN:BF:SIN:NOM:UTR
 bråkans	bråka	NN:BF:SIN:GEN:UTR
 bråkor	bråka	NN:OF:PLU:NOM:UTR
@@ -781479,6 +782050,8 @@ blekingsekor	blekingseka	NN:OF:PLU:NOM:UTR
 blekingsekors	blekingseka	NN:OF:PLU:GEN:UTR
 blekingsekorna	blekingseka	NN:BF:PLU:NOM:UTR
 blekingsekornas	blekingseka	NN:BF:PLU:GEN:UTR
+blaska	blaska	NN:OF:SIN:NOM:UTR
+blaskas	blaska	NN:OF:SIN:GEN:UTR
 blaskan	blaska	NN:BF:SIN:NOM:UTR
 blaskans	blaska	NN:BF:SIN:GEN:UTR
 blaskor	blaska	NN:OF:PLU:NOM:UTR
@@ -781661,6 +782234,8 @@ benskenor	benskena	NN:OF:PLU:NOM:UTR
 benskenors	benskena	NN:OF:PLU:GEN:UTR
 benskenorna	benskena	NN:BF:PLU:NOM:UTR
 benskenornas	benskena	NN:BF:PLU:GEN:UTR
+backa	backa	NN:OF:SIN:NOM:UTR
+backas	backa	NN:OF:SIN:GEN:UTR
 backan	backa	NN:BF:SIN:NOM:UTR
 backans	backa	NN:BF:SIN:GEN:UTR
 backor	backa	NN:OF:PLU:NOM:UTR
@@ -783916,6 +784491,8 @@ fiskguano	fiskguano	NN:OF:SIN:NOM:UTR
 fiskguano	fiskguano	NN:OF:SIN:NOM:NEU
 fiskguanos	fiskguano	NN:OF:SIN:GEN:UTR
 fiskguanos	fiskguano	NN:OF:SIN:GEN:NEU
+fikas	fika	NN:OF:SIN:GEN:UTR
+fikas	fika	NN:OF:SIN:GEN:NEU
 Fia	Fia	NN:OF:SIN:NOM:UTR
 Fia	Fia	NN:OF:SIN:NOM:NEU
 Fias	Fia	NN:OF:SIN:GEN:UTR
@@ -785524,6 +786101,8 @@ allfaderns	allfader	NN:BF:SIN:GEN:UTR
 ödlearvsmassas	ödlearvsmassa	NN:OF:SIN:GEN:UTR
 ödlearvsmassan	ödlearvsmassa	NN:BF:SIN:NOM:UTR
 ödlearvsmassans	ödlearvsmassa	NN:BF:SIN:GEN:UTR
+ära	ära	NN:OF:SIN:NOM:UTR
+äras	ära	NN:OF:SIN:GEN:UTR
 äran	ära	NN:BF:SIN:NOM:UTR
 ärans	ära	NN:BF:SIN:GEN:UTR
 äggröra	äggröra	NN:OF:SIN:NOM:UTR
@@ -786326,6 +786905,8 @@ gutniska	gutniska	NN:OF:SIN:NOM:UTR
 gutniskas	gutniska	NN:OF:SIN:GEN:UTR
 gutniskan	gutniska	NN:BF:SIN:NOM:UTR
 gutniskans	gutniska	NN:BF:SIN:GEN:UTR
+greja	greja	NN:OF:SIN:NOM:UTR
+grejas	greja	NN:OF:SIN:GEN:UTR
 grejan	greja	NN:BF:SIN:NOM:UTR
 grejans	greja	NN:BF:SIN:GEN:UTR
 gotiska	gotiska	NN:OF:SIN:NOM:UTR
@@ -786404,7 +786985,9 @@ fiskrommens	fiskrom	NN:BF:SIN:GEN:UTR
 överklagans	överklagan	NN:OF:SIN:GEN:UTR
 överklagan	överklagan	NN:BF:SIN:NOM:UTR
 överklagans	överklagan	NN:BF:SIN:GEN:UTR
+östan	östan	NN:OF:SIN:NOM:UTR
 östans	östan	NN:OF:SIN:GEN:UTR
+östan	östan	NN:BF:SIN:NOM:UTR
 östans	östan	NN:BF:SIN:GEN:UTR
 önskan	önskan	NN:OF:SIN:NOM:UTR
 önskans	önskan	NN:OF:SIN:GEN:UTR
@@ -787318,6 +787901,7 @@ asbestlungans	asbestlunga	NN:BF:SIN:GEN:UTR
 överklassprägels	överklassprägel	NN:OF:SIN:GEN:UTR
 överklassprägeln	överklassprägel	NN:BF:SIN:NOM:UTR
 överklassprägelns	överklassprägel	NN:BF:SIN:GEN:UTR
+öster	öster	NN:OF:SIN:NOM:UTR
 östers	öster	NN:OF:SIN:GEN:UTR
 östern	öster	NN:BF:SIN:NOM:UTR
 österns	öster	NN:BF:SIN:GEN:UTR
@@ -787357,6 +787941,8 @@ asbestlungans	asbestlunga	NN:BF:SIN:GEN:UTR
 ängsgröes	ängsgröe	NN:OF:SIN:GEN:UTR
 ängsgröen	ängsgröe	NN:BF:SIN:NOM:UTR
 ängsgröens	ängsgröe	NN:BF:SIN:GEN:UTR
+älta	älta	NN:OF:SIN:NOM:UTR
+ältas	älta	NN:OF:SIN:GEN:UTR
 ältan	älta	NN:BF:SIN:NOM:UTR
 ältans	älta	NN:BF:SIN:GEN:UTR
 äggstockscancer	äggstockscancer	NN:OF:SIN:NOM:UTR
@@ -787367,6 +787953,8 @@ asbestlungans	asbestlunga	NN:BF:SIN:GEN:UTR
 ägglådas	ägglåda	NN:OF:SIN:GEN:UTR
 ägglådan	ägglåda	NN:BF:SIN:NOM:UTR
 ägglådans	ägglåda	NN:BF:SIN:GEN:UTR
+åtrå	åtrå	NN:OF:SIN:NOM:UTR
+åtrås	åtrå	NN:OF:SIN:GEN:UTR
 åtrån	åtrå	NN:BF:SIN:NOM:UTR
 åtråns	åtrå	NN:BF:SIN:GEN:UTR
 återupplevelse	återupplevelse	NN:OF:SIN:NOM:UTR
@@ -787433,6 +788021,7 @@ vätsketillförsel	vätsketillförsel	NN:OF:SIN:NOM:UTR
 vätsketillförsels	vätsketillförsel	NN:OF:SIN:GEN:UTR
 vätsketillförseln	vätsketillförsel	NN:BF:SIN:NOM:UTR
 vätsketillförselns	vätsketillförsel	NN:BF:SIN:GEN:UTR
+väster	väster	NN:OF:SIN:NOM:UTR
 västers	väster	NN:OF:SIN:GEN:UTR
 västern	väster	NN:BF:SIN:NOM:UTR
 västerns	väster	NN:BF:SIN:GEN:UTR
@@ -787448,6 +788037,8 @@ värmeekvator	värmeekvator	NN:OF:SIN:NOM:UTR
 värmeekvators	värmeekvator	NN:OF:SIN:GEN:UTR
 värmeekvatorn	värmeekvator	NN:BF:SIN:NOM:UTR
 värmeekvatorns	värmeekvator	NN:BF:SIN:GEN:UTR
+värma	värma	NN:OF:SIN:NOM:UTR
+värmas	värma	NN:OF:SIN:GEN:UTR
 värman	värma	NN:BF:SIN:NOM:UTR
 värmans	värma	NN:BF:SIN:GEN:UTR
 världsberömmelse	världsberömmelse	NN:OF:SIN:NOM:UTR
@@ -787752,6 +788343,7 @@ treklöver	treklöver	NN:OF:SIN:NOM:UTR
 treklövers	treklöver	NN:OF:SIN:GEN:UTR
 treklövern	treklöver	NN:BF:SIN:NOM:UTR
 treklöverns	treklöver	NN:BF:SIN:GEN:UTR
+tredska	tredska	NN:OF:SIN:NOM:UTR
 tredskas	tredska	NN:OF:SIN:GEN:UTR
 tredskan	tredska	NN:BF:SIN:NOM:UTR
 tredskans	tredska	NN:BF:SIN:GEN:UTR
@@ -787903,6 +788495,8 @@ sörpa	sörpa	NN:OF:SIN:NOM:UTR
 sörpas	sörpa	NN:OF:SIN:GEN:UTR
 sörpan	sörpa	NN:BF:SIN:NOM:UTR
 sörpans	sörpa	NN:BF:SIN:GEN:UTR
+sörja	sörja	NN:OF:SIN:NOM:UTR
+sörjas	sörja	NN:OF:SIN:GEN:UTR
 sörjan	sörja	NN:BF:SIN:NOM:UTR
 sörjans	sörja	NN:BF:SIN:GEN:UTR
 särprägel	särprägel	NN:OF:SIN:NOM:UTR
@@ -788098,6 +788692,8 @@ snöhalka	snöhalka	NN:OF:SIN:NOM:UTR
 snöhalkas	snöhalka	NN:OF:SIN:GEN:UTR
 snöhalkan	snöhalka	NN:BF:SIN:NOM:UTR
 snöhalkans	snöhalka	NN:BF:SIN:GEN:UTR
+snärja	snärja	NN:OF:SIN:NOM:UTR
+snärjas	snärja	NN:OF:SIN:GEN:UTR
 snärjan	snärja	NN:BF:SIN:NOM:UTR
 snärjans	snärja	NN:BF:SIN:GEN:UTR
 snäckmärgel	snäckmärgel	NN:OF:SIN:NOM:UTR
@@ -788443,6 +789039,8 @@ rättfärdiggörelse	rättfärdiggörelse	NN:OF:SIN:NOM:UTR
 rättfärdiggörelses	rättfärdiggörelse	NN:OF:SIN:GEN:UTR
 rättfärdiggörelsen	rättfärdiggörelse	NN:BF:SIN:NOM:UTR
 rättfärdiggörelsens	rättfärdiggörelse	NN:BF:SIN:GEN:UTR
+räta	räta	NN:OF:SIN:NOM:UTR
+rätas	räta	NN:OF:SIN:GEN:UTR
 rätan	räta	NN:BF:SIN:NOM:UTR
 rätans	räta	NN:BF:SIN:GEN:UTR
 rädsel	rädsel	NN:OF:SIN:NOM:UTR
@@ -788564,6 +789162,7 @@ pärlemo	pärlemo	NN:OF:SIN:NOM:UTR
 pärlemos	pärlemo	NN:OF:SIN:GEN:UTR
 pärlemon	pärlemo	NN:BF:SIN:NOM:UTR
 pärlemons	pärlemo	NN:BF:SIN:GEN:UTR
+pusta	pusta	NN:OF:SIN:NOM:UTR
 pustas	pusta	NN:OF:SIN:GEN:UTR
 pustan	pusta	NN:BF:SIN:NOM:UTR
 pustans	pusta	NN:BF:SIN:GEN:UTR
@@ -788811,6 +789410,7 @@ nare	nare	NN:OF:SIN:NOM:UTR
 nares	nare	NN:OF:SIN:GEN:UTR
 naren	nare	NN:BF:SIN:NOM:UTR
 narens	nare	NN:BF:SIN:GEN:UTR
+nappa	nappa	NN:OF:SIN:NOM:UTR
 nappas	nappa	NN:OF:SIN:GEN:UTR
 nappan	nappa	NN:BF:SIN:NOM:UTR
 nappans	nappa	NN:BF:SIN:GEN:UTR
@@ -788871,6 +789471,8 @@ modersglädje	modersglädje	NN:OF:SIN:NOM:UTR
 modersglädjes	modersglädje	NN:OF:SIN:GEN:UTR
 modersglädjen	modersglädje	NN:BF:SIN:NOM:UTR
 modersglädjens	modersglädje	NN:BF:SIN:GEN:UTR
+modellera	modellera	NN:OF:SIN:NOM:UTR
+modelleras	modellera	NN:OF:SIN:GEN:UTR
 modelleran	modellera	NN:BF:SIN:NOM:UTR
 modellerans	modellera	NN:BF:SIN:GEN:UTR
 mocka	mocka	NN:OF:SIN:NOM:UTR
@@ -788985,6 +789587,8 @@ manchester	manchester	NN:OF:SIN:NOM:UTR
 manchesters	manchester	NN:OF:SIN:GEN:UTR
 manchestern	manchester	NN:BF:SIN:NOM:UTR
 manchesterns	manchester	NN:BF:SIN:GEN:UTR
+mana	mana	NN:OF:SIN:NOM:UTR
+manas	mana	NN:OF:SIN:GEN:UTR
 manan	mana	NN:BF:SIN:NOM:UTR
 manans	mana	NN:BF:SIN:GEN:UTR
 malaga	malaga	NN:OF:SIN:NOM:UTR
@@ -792390,6 +792994,7 @@ påsktrafik	påsktrafik	NN:OF:SIN:NOM:UTR
 påsktrafiks	påsktrafik	NN:OF:SIN:GEN:UTR
 påsktrafiken	påsktrafik	NN:BF:SIN:NOM:UTR
 påsktrafikens	påsktrafik	NN:BF:SIN:GEN:UTR
+pyton	pyton	NN:OF:SIN:NOM:UTR
 pytons	pyton	NN:OF:SIN:GEN:UTR
 pytonen	pyton	NN:BF:SIN:NOM:UTR
 pytonens	pyton	NN:BF:SIN:GEN:UTR
@@ -792984,12 +793589,15 @@ normalpotential	normalpotential	NN:OF:SIN:NOM:UTR
 normalpotentials	normalpotential	NN:OF:SIN:GEN:UTR
 normalpotentialen	normalpotential	NN:BF:SIN:NOM:UTR
 normalpotentialens	normalpotential	NN:BF:SIN:GEN:UTR
+nordöst	nordöst	NN:OF:SIN:NOM:UTR
 nordösts	nordöst	NN:OF:SIN:GEN:UTR
 nordösten	nordöst	NN:BF:SIN:NOM:UTR
 nordöstens	nordöst	NN:BF:SIN:GEN:UTR
+nordväst	nordväst	NN:OF:SIN:NOM:UTR
 nordvästs	nordväst	NN:OF:SIN:GEN:UTR
 nordvästen	nordväst	NN:BF:SIN:NOM:UTR
 nordvästens	nordväst	NN:BF:SIN:GEN:UTR
+nordost	nordost	NN:OF:SIN:NOM:UTR
 nordosts	nordost	NN:OF:SIN:GEN:UTR
 nordosten	nordost	NN:BF:SIN:NOM:UTR
 nordostens	nordost	NN:BF:SIN:GEN:UTR
@@ -793179,6 +793787,7 @@ molybdenglans	molybdenglans	NN:OF:SIN:NOM:UTR
 molybdenglans	molybdenglans	NN:OF:SIN:GEN:UTR
 molybdenglansen	molybdenglans	NN:BF:SIN:NOM:UTR
 molybdenglansens	molybdenglans	NN:BF:SIN:GEN:UTR
+mol	mol	NN:OF:SIN:NOM:UTR
 mols	mol	NN:OF:SIN:GEN:UTR
 molen	mol	NN:BF:SIN:NOM:UTR
 molens	mol	NN:BF:SIN:GEN:UTR
@@ -797637,7 +798246,9 @@ thais	thai	NN:OF:SIN:GEN:UTR
 tax-free	tax-free	NN:OF:SIN:NOM:UTR
 tax-frees	tax-free	NN:OF:SIN:GEN:UTR
 tafatts	tafatt	NN:OF:SIN:GEN:UTR
+sydöst	sydöst	NN:OF:SIN:NOM:UTR
 sydösts	sydöst	NN:OF:SIN:GEN:UTR
+sydost	sydost	NN:OF:SIN:NOM:UTR
 sydosts	sydost	NN:OF:SIN:GEN:UTR
 sweepstake	sweepstake	NN:OF:SIN:NOM:UTR
 sweepstakes	sweepstake	NN:OF:SIN:GEN:UTR
@@ -827101,6 +827712,7 @@ efterhängsenhet	efterhängsenhet	NN:OF:SIN:NOM:UTR
 efterhängsenhets	efterhängsenhet	NN:OF:SIN:GEN:UTR
 efterhängsenheten	efterhängsenhet	NN:BF:SIN:NOM:UTR
 efterhängsenhetens	efterhängsenhet	NN:BF:SIN:GEN:UTR
+efterhand	efterhand	NN:OF:SIN:NOM:UTR
 efterhands	efterhand	NN:OF:SIN:GEN:UTR
 efterhanden	efterhand	NN:BF:SIN:NOM:UTR
 efterhandens	efterhand	NN:BF:SIN:GEN:UTR
@@ -835533,6 +836145,8 @@ röstfiskande	röstfiskande	NN:OF:SIN:NOM:NEU
 röstfiskandes	röstfiskande	NN:OF:SIN:GEN:NEU
 röstfiskandet	röstfiskande	NN:BF:SIN:NOM:NEU
 röstfiskandets	röstfiskande	NN:BF:SIN:GEN:NEU
+röka	röka	NN:OF:SIN:NOM:NEU
+rökas	röka	NN:OF:SIN:GEN:NEU
 rökat	röka	NN:BF:SIN:NOM:NEU
 rökats	röka	NN:BF:SIN:GEN:NEU
 räknande	räknande	NN:OF:SIN:NOM:NEU
@@ -836200,6 +836814,8 @@ kullslående	kullslående	NN:OF:SIN:NOM:NEU
 kullslåendes	kullslående	NN:OF:SIN:GEN:NEU
 kullslåendet	kullslående	NN:BF:SIN:NOM:NEU
 kullslåendets	kullslående	NN:BF:SIN:GEN:NEU
+kröka	kröka	NN:OF:SIN:NOM:NEU
+krökas	kröka	NN:OF:SIN:GEN:NEU
 krökat	kröka	NN:BF:SIN:NOM:NEU
 krökats	kröka	NN:BF:SIN:GEN:NEU
 krypskytte	krypskytte	NN:OF:SIN:NOM:NEU
@@ -836483,6 +837099,7 @@ inkrusterande	inkrusterande	NN:OF:SIN:NOM:NEU
 inkrusterandes	inkrusterande	NN:OF:SIN:GEN:NEU
 inkrusterandet	inkrusterande	NN:BF:SIN:NOM:NEU
 inkrusterandets	inkrusterande	NN:BF:SIN:GEN:NEU
+inkognito	inkognito	NN:OF:SIN:NOM:NEU
 inkognitos	inkognito	NN:OF:SIN:GEN:NEU
 inkognitot	inkognito	NN:BF:SIN:NOM:NEU
 inkognitots	inkognito	NN:BF:SIN:GEN:NEU
@@ -836630,6 +837247,8 @@ hajpande	hajpande	NN:OF:SIN:NOM:NEU
 hajpandes	hajpande	NN:OF:SIN:GEN:NEU
 hajpandet	hajpande	NN:BF:SIN:NOM:NEU
 hajpandets	hajpande	NN:BF:SIN:GEN:NEU
+göra	göra	NN:OF:SIN:NOM:NEU
+göras	göra	NN:OF:SIN:GEN:NEU
 görat	göra	NN:BF:SIN:NOM:NEU
 görats	göra	NN:BF:SIN:GEN:NEU
 gultörne	gultörne	NN:OF:SIN:NOM:NEU
@@ -837814,6 +838433,8 @@ ströveriet	ströveri	NN:BF:SIN:NOM:NEU
 ströverit	ströveri	NN:BF:SIN:NOM:NEU
 ströveriets	ströveri	NN:BF:SIN:GEN:NEU
 ströverits	ströveri	NN:BF:SIN:GEN:NEU
+strö	strö	NN:OF:SIN:NOM:NEU
+strös	strö	NN:OF:SIN:GEN:NEU
 ströet	strö	NN:BF:SIN:NOM:NEU
 ströt	strö	NN:BF:SIN:NOM:NEU
 ströets	strö	NN:BF:SIN:GEN:NEU
@@ -838227,11 +838848,13 @@ hallået	hallå	NN:BF:SIN:NOM:NEU
 hallåt	hallå	NN:BF:SIN:NOM:NEU
 hallåets	hallå	NN:BF:SIN:GEN:NEU
 hallåts	hallå	NN:BF:SIN:GEN:NEU
+gry	gry	NN:OF:SIN:NOM:NEU
 grys	gry	NN:OF:SIN:GEN:NEU
 gryet	gry	NN:BF:SIN:NOM:NEU
 gryt	gry	NN:BF:SIN:NOM:NEU
 gryets	gry	NN:BF:SIN:GEN:NEU
 gryts	gry	NN:BF:SIN:GEN:NEU
+gny	gny	NN:OF:SIN:NOM:NEU
 gnys	gny	NN:OF:SIN:GEN:NEU
 gnyet	gny	NN:BF:SIN:NOM:NEU
 gnyt	gny	NN:BF:SIN:NOM:NEU
@@ -838913,6 +839536,8 @@ medeltidslatin	medeltidslatin	NN:OF:SIN:NOM:NEU
 medeltidslatins	medeltidslatin	NN:OF:SIN:GEN:NEU
 medeltidslatinet	medeltidslatin	NN:BF:SIN:NOM:NEU
 medeltidslatinets	medeltidslatin	NN:BF:SIN:GEN:NEU
+max	max	NN:OF:SIN:NOM:NEU
+max	max	NN:OF:SIN:GEN:NEU
 maxet	max	NN:BF:SIN:NOM:NEU
 maxets	max	NN:BF:SIN:GEN:NEU
 marmeladgodis	marmeladgodis	NN:OF:SIN:NOM:NEU
@@ -839035,6 +839660,7 @@ kalciumfosfat	kalciumfosfat	NN:OF:SIN:NOM:NEU
 kalciumfosfats	kalciumfosfat	NN:OF:SIN:GEN:NEU
 kalciumfosfatet	kalciumfosfat	NN:BF:SIN:NOM:NEU
 kalciumfosfatets	kalciumfosfat	NN:BF:SIN:GEN:NEU
+jätteskoj	jätteskoj	NN:OF:SIN:NOM:NEU
 jätteskojs	jätteskoj	NN:OF:SIN:GEN:NEU
 jätteskojet	jätteskoj	NN:BF:SIN:NOM:NEU
 jätteskojets	jätteskoj	NN:BF:SIN:GEN:NEU
@@ -839228,6 +839854,8 @@ butadien	butadien	NN:OF:SIN:NOM:NEU
 butadiens	butadien	NN:OF:SIN:GEN:NEU
 butadienet	butadien	NN:BF:SIN:NOM:NEU
 butadienets	butadien	NN:BF:SIN:GEN:NEU
+bry	bry	NN:OF:SIN:NOM:NEU
+brys	bry	NN:OF:SIN:GEN:NEU
 bryet	bry	NN:BF:SIN:NOM:NEU
 bryets	bry	NN:BF:SIN:GEN:NEU
 bromural	bromural	NN:OF:SIN:NOM:NEU
@@ -841735,6 +842363,7 @@ finsilver	finsilver	NN:OF:SIN:NOM:NEU
 finsilvers	finsilver	NN:OF:SIN:GEN:NEU
 finsilvret	finsilver	NN:BF:SIN:NOM:NEU
 finsilvrets	finsilver	NN:BF:SIN:GEN:NEU
+etter	etter	NN:OF:SIN:NOM:NEU
 etters	etter	NN:OF:SIN:GEN:NEU
 ettret	etter	NN:BF:SIN:NOM:NEU
 ettrets	etter	NN:BF:SIN:GEN:NEU
@@ -844614,6 +845243,7 @@ I	I	NL
 C	C	NL
 åttio	åttio	NL
 åtti	åtti	NL
+två	två	NL
 tvåhundra	tvåhundra	NL
 tusen	tusen	NL
 tu	tu	NL
@@ -844662,6 +845292,7 @@ sextiofem	sextiofem	NL
 sextinio	sextinio	NL
 sexti	sexti	NL
 sextifem	sextifem	NL
+sex	sex	NL
 noll	noll	NL
 nitton	nitton	NL
 nittonhundranio	nittonhundranio	NL
@@ -844687,10 +845318,18 @@ elva	elva	NL
 arton	arton	NL
 aderton	aderton	NL
 tvenne	tvenne	NL
+tusentals	tusentals	NL
 trenne	trenne	NL
+tjogtals	tjogtals	NL
+tiotusentals	tiotusentals	NL
+tiotals	tiotals	NL
+miljontals	miljontals	NL
+hundratals	hundratals	NL
+dussintals	dussintals	NL
 halvannan	halvannan	NL
 halvtannat	halvannan	NL
 åtta	åtta	NL
+fyra	fyra	NL
 tjugoen	tjugoen	NL
 tjugoett	tjugoen	NL
 ett	en	NL
@@ -844828,7 +845467,11 @@ trängste	trång	JJ:S:BF:M
 trångaste	trång	JJ:S:BF:M
 trängstes	trång	JJ:S:BF:M:GEN
 trångastes	trång	JJ:S:BF:M:GEN
+onds	ond	JJ:PU:GEN
 onts	ond	JJ:PN:GEN
+ondas	ond	JJ:P:GEN
+ondas	ond	JJ:BF:GEN
+ondes	ond	JJ:M:GEN
 ondares	ond	JJ:K:GEN
 värres	ond	JJ:K:GEN
 ondasts	ond	JJ:S:GEN
@@ -844838,6 +845481,10 @@ värstas	ond	JJ:S:BF:NM:GEN
 värste	ond	JJ:S:BF:M
 ondastes	ond	JJ:S:BF:M:GEN
 värstes	ond	JJ:S:BF:M:GEN
+näras	nära	JJ:PU:GEN
+näras	nära	JJ:PN:GEN
+näras	nära	JJ:P:GEN
+näras	nära	JJ:BF:GEN
 näre	nära	JJ:M
 näres	nära	JJ:M:GEN
 närmares	nära	JJ:K:GEN
@@ -844906,6 +845553,8 @@ förstbemälde	förstbemälde	JJ:M
 förbemälde	förbemälde	JJ:M
 bemälde	bemälde	JJ:M
 smärres	smärre	JJ:K:GEN
+ringare	ringare	JJ:K
+ringares	ringare	JJ:K:GEN
 inres	inre	JJ:K:GEN
 bakersta	bakersta	JJ:BF
 ungs	ung	JJ:PU:GEN
@@ -844954,6 +845603,7 @@ lägres	låg	JJ:K:GEN
 lägsts	låg	JJ:S:GEN
 lägstas	låg	JJ:S:BF:NM:GEN
 lägstes	låg	JJ:S:BF:M:GEN
+högs	hög	JJ:PU:GEN
 högts	hög	JJ:PN:GEN
 högas	hög	JJ:P:GEN
 högas	hög	JJ:BF:GEN
@@ -845043,6 +845693,9 @@ uräldste	urgammal	JJ:S:BF:M
 uräldstes	urgammal	JJ:S:BF:M:GEN
 gammals	gammal	JJ:PU:GEN
 gammalts	gammal	JJ:PN:GEN
+gamlas	gammal	JJ:P:GEN
+gamlas	gammal	JJ:BF:GEN
+gamles	gammal	JJ:M:GEN
 äldres	gammal	JJ:K:GEN
 äldsts	gammal	JJ:S:GEN
 äldstas	gammal	JJ:S:BF:NM:GEN
@@ -845065,6 +845718,10 @@ rekordfärsta	rekordfå	JJ:S:BF:NM
 rekordfärstas	rekordfå	JJ:S:BF:NM:GEN
 rekordfärste	rekordfå	JJ:S:BF:M
 rekordfärstes	rekordfå	JJ:S:BF:M:GEN
+fås	få	JJ:PU:GEN
+fås	få	JJ:PN:GEN
+fås	få	JJ:P:GEN
+fås	få	JJ:BF:GEN
 fåe	få	JJ:M
 fåes	få	JJ:M:GEN
 färres	få	JJ:K:GEN
@@ -850891,7 +851548,11 @@ kristtrognaste	kristtrogen	JJ:S:BF:NM
 kristtrognastes	kristtrogen	JJ:S:BF:NM:GEN
 kristtrognaste	kristtrogen	JJ:S:BF:M
 kristtrognastes	kristtrogen	JJ:S:BF:M:GEN
+kristens	kristen	JJ:PU:GEN
 kristets	kristen	JJ:PN:GEN
+kristnas	kristen	JJ:P:GEN
+kristnas	kristen	JJ:BF:GEN
+kristnes	kristen	JJ:M:GEN
 kristnare	kristen	JJ:K
 kristnares	kristen	JJ:K:GEN
 kristnast	kristen	JJ:S
@@ -854849,6 +855510,7 @@ slitsammaste	slitsam	JJ:S:BF:NM
 slitsammastes	slitsam	JJ:S:BF:NM:GEN
 slitsammaste	slitsam	JJ:S:BF:M
 slitsammastes	slitsam	JJ:S:BF:M:GEN
+slems	slem	JJ:PU:GEN
 slemts	slem	JJ:PN:GEN
 slemmas	slem	JJ:P:GEN
 slemmas	slem	JJ:BF:GEN
@@ -854903,6 +855565,7 @@ skyndsammares	skyndsam	JJ:K:GEN
 skyndsammasts	skyndsam	JJ:S:GEN
 skyndsammastes	skyndsam	JJ:S:BF:NM:GEN
 skyndsammastes	skyndsam	JJ:S:BF:M:GEN
+skums	skum	JJ:PU:GEN
 skumts	skum	JJ:PN:GEN
 skummas	skum	JJ:P:GEN
 skummas	skum	JJ:BF:GEN
@@ -854975,6 +855638,7 @@ rättframmaste	rättfram	JJ:S:BF:NM
 rättframmastes	rättfram	JJ:S:BF:NM:GEN
 rättframmaste	rättfram	JJ:S:BF:M
 rättframmastes	rättfram	JJ:S:BF:M:GEN
+rums	rum	JJ:PU:GEN
 rumts	rum	JJ:PN:GEN
 rummas	rum	JJ:P:GEN
 rummas	rum	JJ:BF:GEN
@@ -856697,6 +857361,7 @@ världsberömdaste	världsberömd	JJ:S:BF:NM
 världsberömdastes	världsberömd	JJ:S:BF:NM:GEN
 världsberömdaste	världsberömd	JJ:S:BF:M
 världsberömdastes	världsberömd	JJ:S:BF:M:GEN
+värds	värd	JJ:PU:GEN
 värts	värd	JJ:PN:GEN
 värdas	värd	JJ:P:GEN
 värdas	värd	JJ:BF:GEN
@@ -857041,6 +857706,7 @@ vindögdaste	vindögd	JJ:S:BF:NM
 vindögdastes	vindögd	JJ:S:BF:NM:GEN
 vindögdaste	vindögd	JJ:S:BF:M
 vindögdastes	vindögd	JJ:S:BF:M:GEN
+vinds	vind	JJ:PU:GEN
 vints	vind	JJ:PN:GEN
 vindas	vind	JJ:P:GEN
 vindas	vind	JJ:BF:GEN
@@ -858695,6 +859361,7 @@ supernöjdaste	supernöjd	JJ:S:BF:NM
 supernöjdastes	supernöjd	JJ:S:BF:NM:GEN
 supernöjdaste	supernöjd	JJ:S:BF:M
 supernöjdastes	supernöjd	JJ:S:BF:M:GEN
+sunds	sund	JJ:PU:GEN
 sunts	sund	JJ:PN:GEN
 sundas	sund	JJ:P:GEN
 sundas	sund	JJ:BF:GEN
@@ -860344,6 +861011,8 @@ pivothängdaste	pivothängd	JJ:S:BF:NM
 pivothängdastes	pivothängd	JJ:S:BF:NM:GEN
 pivothängdaste	pivothängd	JJ:S:BF:M
 pivothängdastes	pivothängd	JJ:S:BF:M:GEN
+perenn	perenn	JJ:PU
+perenns	perenn	JJ:PU:GEN
 perent	perenn	JJ:PN
 perents	perenn	JJ:PN:GEN
 perenna	perenn	JJ:P
@@ -866924,8 +867593,16 @@ helägdaste	helägd	JJ:S:BF:NM
 helägdastes	helägd	JJ:S:BF:NM:GEN
 helägdaste	helägd	JJ:S:BF:M
 helägdastes	helägd	JJ:S:BF:M:GEN
+heltidsanställd	heltidsanställd	JJ:PU
+heltidsanställds	heltidsanställd	JJ:PU:GEN
 heltidsanställt	heltidsanställd	JJ:PN
 heltidsanställts	heltidsanställd	JJ:PN:GEN
+heltidsanställda	heltidsanställd	JJ:P
+heltidsanställdas	heltidsanställd	JJ:P:GEN
+heltidsanställda	heltidsanställd	JJ:BF
+heltidsanställdas	heltidsanställd	JJ:BF:GEN
+heltidsanställde	heltidsanställd	JJ:M
+heltidsanställdes	heltidsanställd	JJ:M:GEN
 heltidsanställdare	heltidsanställd	JJ:K
 heltidsanställdares	heltidsanställd	JJ:K:GEN
 heltidsanställdast	heltidsanställd	JJ:S
@@ -867246,6 +867923,7 @@ grundlärdaste	grundlärd	JJ:S:BF:NM
 grundlärdastes	grundlärd	JJ:S:BF:NM:GEN
 grundlärdaste	grundlärd	JJ:S:BF:M
 grundlärdastes	grundlärd	JJ:S:BF:M:GEN
+grunds	grund	JJ:PU:GEN
 grunts	grund	JJ:PN:GEN
 grundas	grund	JJ:P:GEN
 grundas	grund	JJ:BF:GEN
@@ -867442,7 +868120,10 @@ förundransvärdaste	förundransvärd	JJ:S:BF:NM
 förundransvärdastes	förundransvärd	JJ:S:BF:NM:GEN
 förundransvärdaste	förundransvärd	JJ:S:BF:M
 förundransvärdastes	förundransvärd	JJ:S:BF:M:GEN
+förtroendevalds	förtroendevald	JJ:PU:GEN
 förtroendevalts	förtroendevald	JJ:PN:GEN
+förtroendevaldas	förtroendevald	JJ:P:GEN
+förtroendevaldas	förtroendevald	JJ:BF:GEN
 förtroendevaldes	förtroendevald	JJ:M:GEN
 förtroendevaldare	förtroendevald	JJ:K
 förtroendevaldares	förtroendevald	JJ:K:GEN
@@ -868169,7 +868850,11 @@ enspändaste	enspänd	JJ:S:BF:NM
 enspändastes	enspänd	JJ:S:BF:NM:GEN
 enspändaste	enspänd	JJ:S:BF:M
 enspändastes	enspänd	JJ:S:BF:M:GEN
+enskilds	enskild	JJ:PU:GEN
 enskilts	enskild	JJ:PN:GEN
+enskildas	enskild	JJ:P:GEN
+enskildas	enskild	JJ:BF:GEN
+enskildes	enskild	JJ:M:GEN
 enskildare	enskild	JJ:K
 enskildares	enskild	JJ:K:GEN
 enskildast	enskild	JJ:S
@@ -869292,8 +869977,16 @@ ansvälldaste	ansvälld	JJ:S:BF:NM
 ansvälldastes	ansvälld	JJ:S:BF:NM:GEN
 ansvälldaste	ansvälld	JJ:S:BF:M
 ansvälldastes	ansvälld	JJ:S:BF:M:GEN
+anställd	anställd	JJ:PU
+anställds	anställd	JJ:PU:GEN
 anställt	anställd	JJ:PN
 anställts	anställd	JJ:PN:GEN
+anställda	anställd	JJ:P
+anställdas	anställd	JJ:P:GEN
+anställda	anställd	JJ:BF
+anställdas	anställd	JJ:BF:GEN
+anställde	anställd	JJ:M
+anställdes	anställd	JJ:M:GEN
 anställdare	anställd	JJ:K
 anställdares	anställd	JJ:K:GEN
 anställdast	anställd	JJ:S
@@ -870129,6 +870822,8 @@ skuldfriaste	skuldfri	JJ:S:BF:NM
 skuldfriastes	skuldfri	JJ:S:BF:NM:GEN
 skuldfriaste	skuldfri	JJ:S:BF:M
 skuldfriastes	skuldfri	JJ:S:BF:M:GEN
+skrå	skrå	JJ:PU
+skrås	skrå	JJ:PU:GEN
 skrått	skrå	JJ:PN
 skråtts	skrå	JJ:PN:GEN
 skråa	skrå	JJ:P
@@ -870288,6 +870983,7 @@ räntefriaste	räntefri	JJ:S:BF:NM
 räntefriastes	räntefri	JJ:S:BF:NM:GEN
 räntefriaste	räntefri	JJ:S:BF:M
 räntefriastes	räntefri	JJ:S:BF:M:GEN
+rås	rå	JJ:PU:GEN
 råtts	rå	JJ:PN:GEN
 råas	rå	JJ:P:GEN
 råas	rå	JJ:BF:GEN
@@ -870605,10 +871301,16 @@ licensfriaste	licensfri	JJ:S:BF:NM
 licensfriastes	licensfri	JJ:S:BF:NM:GEN
 licensfriaste	licensfri	JJ:S:BF:M
 licensfriastes	licensfri	JJ:S:BF:M:GEN
+le	le	JJ:PU
+les	le	JJ:PU:GEN
+lett	le	JJ:PN
+letts	le	JJ:PN:GEN
 lea	le	JJ:P
 leas	le	JJ:P:GEN
 lea	le	JJ:BF
 leas	le	JJ:BF:GEN
+le	le	JJ:M
+les	le	JJ:M:GEN
 leare	le	JJ:K
 leares	le	JJ:K:GEN
 least	le	JJ:S
@@ -871681,6 +872383,7 @@ vägvillaste	vägvill	JJ:S:BF:NM
 vägvillastes	vägvill	JJ:S:BF:NM:GEN
 vägvillaste	vägvill	JJ:S:BF:M
 vägvillastes	vägvill	JJ:S:BF:M:GEN
+vreds	vred	JJ:PU:GEN
 vredas	vred	JJ:P:GEN
 vredas	vred	JJ:BF:GEN
 vredes	vred	JJ:M:GEN
@@ -872187,6 +872890,7 @@ livräddaste	livrädd	JJ:S:BF:NM
 livräddastes	livrädd	JJ:S:BF:NM:GEN
 livräddaste	livrädd	JJ:S:BF:M
 livräddastes	livrädd	JJ:S:BF:M:GEN
+likvids	likvid	JJ:PU:GEN
 likvidas	likvid	JJ:P:GEN
 likvidas	likvid	JJ:BF:GEN
 likvide	likvid	JJ:M
@@ -872343,6 +873047,8 @@ höggravidaste	höggravid	JJ:S:BF:NM
 höggravidastes	höggravid	JJ:S:BF:NM:GEN
 höggravidaste	höggravid	JJ:S:BF:M
 höggravidastes	höggravid	JJ:S:BF:M:GEN
+hybrid	hybrid	JJ:PU
+hybrids	hybrid	JJ:PU:GEN
 hybrida	hybrid	JJ:P
 hybridas	hybrid	JJ:P:GEN
 hybrida	hybrid	JJ:BF
@@ -872418,6 +873124,8 @@ gravidaste	gravid	JJ:S:BF:NM
 gravidastes	gravid	JJ:S:BF:NM:GEN
 gravidaste	gravid	JJ:S:BF:M
 gravidastes	gravid	JJ:S:BF:M:GEN
+grad	grad	JJ:PU
+grads	grad	JJ:PU:GEN
 grada	grad	JJ:P
 gradas	grad	JJ:P:GEN
 grada	grad	JJ:BF
@@ -872630,6 +873338,8 @@ dagvillaste	dagvill	JJ:S:BF:NM
 dagvillastes	dagvill	JJ:S:BF:NM:GEN
 dagvillaste	dagvill	JJ:S:BF:M
 dagvillastes	dagvill	JJ:S:BF:M:GEN
+baktericid	baktericid	JJ:PU
+baktericids	baktericid	JJ:PU:GEN
 baktericida	baktericid	JJ:P
 baktericidas	baktericid	JJ:P:GEN
 baktericida	baktericid	JJ:BF
@@ -872685,6 +873395,10 @@ adenoidaste	adenoid	JJ:S:BF:NM
 adenoidastes	adenoid	JJ:S:BF:NM:GEN
 adenoidaste	adenoid	JJ:S:BF:M
 adenoidastes	adenoid	JJ:S:BF:M:GEN
+knall	knall	JJ:PU
+knalls	knall	JJ:PU:GEN
+knall	knall	JJ:PN
+knalls	knall	JJ:PN:GEN
 knalla	knall	JJ:P
 knallas	knall	JJ:P:GEN
 knalla	knall	JJ:BF
@@ -875741,6 +876455,7 @@ vänkäraste	vänkär	JJ:S:BF:NM
 vänkärastes	vänkär	JJ:S:BF:NM:GEN
 vänkäraste	vänkär	JJ:S:BF:M
 vänkärastes	vänkär	JJ:S:BF:M:GEN
+väns	vän	JJ:PU:GEN
 vänts	vän	JJ:PN:GEN
 vänas	vän	JJ:P:GEN
 vänas	vän	JJ:BF:GEN
@@ -876505,6 +877220,8 @@ vokaliserbaraste	vokaliserbar	JJ:S:BF:NM
 vokaliserbarastes	vokaliserbar	JJ:S:BF:NM:GEN
 vokaliserbaraste	vokaliserbar	JJ:S:BF:M
 vokaliserbarastes	vokaliserbar	JJ:S:BF:M:GEN
+vokal	vokal	JJ:PU
+vokals	vokal	JJ:PU:GEN
 vokalt	vokal	JJ:PN
 vokalts	vokal	JJ:PN:GEN
 vokala	vokal	JJ:P
@@ -876829,6 +877546,7 @@ visiterbaraste	visiterbar	JJ:S:BF:NM
 visiterbarastes	visiterbar	JJ:S:BF:NM:GEN
 visiterbaraste	visiterbar	JJ:S:BF:M
 visiterbarastes	visiterbar	JJ:S:BF:M:GEN
+visionärs	visionär	JJ:PU:GEN
 visionärts	visionär	JJ:PN:GEN
 visionäras	visionär	JJ:P:GEN
 visionäras	visionär	JJ:BF:GEN
@@ -876899,6 +877617,8 @@ virtuosmässigaste	virtuosmässig	JJ:S:BF:NM
 virtuosmässigastes	virtuosmässig	JJ:S:BF:NM:GEN
 virtuosmässigaste	virtuosmässig	JJ:S:BF:M
 virtuosmässigastes	virtuosmässig	JJ:S:BF:M:GEN
+virtuos	virtuos	JJ:PU
+virtuos	virtuos	JJ:PU:GEN
 virtuost	virtuos	JJ:PN
 virtuosts	virtuos	JJ:PN:GEN
 virtuosa	virtuos	JJ:P
@@ -878127,6 +878847,8 @@ vegetabiliskaste	vegetabilisk	JJ:S:BF:NM
 vegetabiliskastes	vegetabilisk	JJ:S:BF:NM:GEN
 vegetabiliskaste	vegetabilisk	JJ:S:BF:M
 vegetabiliskastes	vegetabilisk	JJ:S:BF:M:GEN
+vegan	vegan	JJ:PU
+vegans	vegan	JJ:PU:GEN
 vegant	vegan	JJ:PN
 vegants	vegan	JJ:PN:GEN
 vegana	vegan	JJ:P
@@ -881236,6 +881958,8 @@ unikares	unik	JJ:K:GEN
 unikasts	unik	JJ:S:GEN
 unikastes	unik	JJ:S:BF:NM:GEN
 unikastes	unik	JJ:S:BF:M:GEN
+uniform	uniform	JJ:PU
+uniforms	uniform	JJ:PU:GEN
 uniformt	uniform	JJ:PN
 uniformts	uniform	JJ:PN:GEN
 uniforma	uniform	JJ:P
@@ -882195,6 +882919,7 @@ tävlingsmässigaste	tävlingsmässig	JJ:S:BF:NM
 tävlingsmässigastes	tävlingsmässig	JJ:S:BF:NM:GEN
 tävlingsmässigaste	tävlingsmässig	JJ:S:BF:M
 tävlingsmässigastes	tävlingsmässig	JJ:S:BF:M:GEN
+täts	tät	JJ:PU:GEN
 tätts	tät	JJ:PN:GEN
 tätas	tät	JJ:P:GEN
 tätas	tät	JJ:BF:GEN
@@ -882343,6 +883068,7 @@ tåligaste	tålig	JJ:S:BF:NM
 tåligastes	tålig	JJ:S:BF:NM:GEN
 tåligaste	tålig	JJ:S:BF:M
 tåligastes	tålig	JJ:S:BF:M:GEN
+tysks	tysk	JJ:PU:GEN
 tyskts	tysk	JJ:PN:GEN
 tyskas	tysk	JJ:P:GEN
 tyskas	tysk	JJ:BF:GEN
@@ -884832,6 +885558,8 @@ transiterbaraste	transiterbar	JJ:S:BF:NM
 transiterbarastes	transiterbar	JJ:S:BF:NM:GEN
 transiterbaraste	transiterbar	JJ:S:BF:M
 transiterbarastes	transiterbar	JJ:S:BF:M:GEN
+transgen	transgen	JJ:PU
+transgens	transgen	JJ:PU:GEN
 transgent	transgen	JJ:PN
 transgents	transgen	JJ:PN:GEN
 transgena	transgen	JJ:P
@@ -886623,6 +887351,7 @@ textkritiskaste	textkritisk	JJ:S:BF:NM
 textkritiskastes	textkritisk	JJ:S:BF:NM:GEN
 textkritiskaste	textkritisk	JJ:S:BF:M
 textkritiskastes	textkritisk	JJ:S:BF:M:GEN
+textils	textil	JJ:PU:GEN
 textilts	textil	JJ:PN:GEN
 textilas	textil	JJ:P:GEN
 textilas	textil	JJ:BF:GEN
@@ -886914,6 +887643,8 @@ terminligaste	terminlig	JJ:S:BF:NM
 terminligastes	terminlig	JJ:S:BF:NM:GEN
 terminligaste	terminlig	JJ:S:BF:M
 terminligastes	terminlig	JJ:S:BF:M:GEN
+terminal	terminal	JJ:PU
+terminals	terminal	JJ:PU:GEN
 terminalt	terminal	JJ:PN
 terminalts	terminal	JJ:PN:GEN
 terminala	terminal	JJ:P
@@ -887895,6 +888626,8 @@ tallösaste	tallös	JJ:S:BF:NM
 tallösastes	tallös	JJ:S:BF:NM:GEN
 tallösaste	tallös	JJ:S:BF:M
 tallösastes	tallös	JJ:S:BF:M:GEN
+tallrik	tallrik	JJ:PU
+tallriks	tallrik	JJ:PU:GEN
 tallrikt	tallrik	JJ:PN
 tallrikts	tallrik	JJ:PN:GEN
 tallrika	tallrik	JJ:P
@@ -888955,6 +889688,7 @@ synoptiskaste	synoptisk	JJ:S:BF:NM
 synoptiskastes	synoptisk	JJ:S:BF:NM:GEN
 synoptiskaste	synoptisk	JJ:S:BF:M
 synoptiskastes	synoptisk	JJ:S:BF:M:GEN
+synonyms	synonym	JJ:PU:GEN
 synonymts	synonym	JJ:PN:GEN
 synonymas	synonym	JJ:P:GEN
 synonymas	synonym	JJ:BF:GEN
@@ -889970,6 +890704,7 @@ svensk-ryskaste	svensk-rysk	JJ:S:BF:NM
 svensk-ryskastes	svensk-rysk	JJ:S:BF:NM:GEN
 svensk-ryskaste	svensk-rysk	JJ:S:BF:M
 svensk-ryskastes	svensk-rysk	JJ:S:BF:M:GEN
+svensks	svensk	JJ:PU:GEN
 svenskts	svensk	JJ:PN:GEN
 svenskas	svensk	JJ:P:GEN
 svenskas	svensk	JJ:BF:GEN
@@ -890157,6 +890892,7 @@ svamligaste	svamlig	JJ:S:BF:NM
 svamligastes	svamlig	JJ:S:BF:NM:GEN
 svamligaste	svamlig	JJ:S:BF:M
 svamligastes	svamlig	JJ:S:BF:M:GEN
+svals	sval	JJ:PU:GEN
 svalts	sval	JJ:PN:GEN
 svalas	sval	JJ:P:GEN
 svalas	sval	JJ:BF:GEN
@@ -890203,6 +890939,7 @@ svagares	svag	JJ:K:GEN
 svagasts	svag	JJ:S:GEN
 svagastes	svag	JJ:S:BF:NM:GEN
 svagastes	svag	JJ:S:BF:M:GEN
+suveräns	suverän	JJ:PU:GEN
 suveränts	suverän	JJ:PN:GEN
 suveränas	suverän	JJ:P:GEN
 suveränas	suverän	JJ:BF:GEN
@@ -891541,6 +892278,8 @@ stubbigaste	stubbig	JJ:S:BF:NM
 stubbigastes	stubbig	JJ:S:BF:NM:GEN
 stubbigaste	stubbig	JJ:S:BF:M
 stubbigastes	stubbig	JJ:S:BF:M:GEN
+ström	ström	JJ:PU
+ströms	ström	JJ:PU:GEN
 strömt	ström	JJ:PN
 strömts	ström	JJ:PN:GEN
 ströma	ström	JJ:P
@@ -891594,6 +892333,7 @@ strävhårigaste	strävhårig	JJ:S:BF:NM
 strävhårigastes	strävhårig	JJ:S:BF:NM:GEN
 strävhårigaste	strävhårig	JJ:S:BF:M
 strävhårigastes	strävhårig	JJ:S:BF:M:GEN
+strängs	sträng	JJ:PU:GEN
 strängts	sträng	JJ:PN:GEN
 strängas	sträng	JJ:P:GEN
 strängas	sträng	JJ:BF:GEN
@@ -892984,6 +893724,7 @@ stereotypiskaste	stereotypisk	JJ:S:BF:NM
 stereotypiskastes	stereotypisk	JJ:S:BF:NM:GEN
 stereotypiskaste	stereotypisk	JJ:S:BF:M
 stereotypiskastes	stereotypisk	JJ:S:BF:M:GEN
+stereotyps	stereotyp	JJ:PU:GEN
 stereotypts	stereotyp	JJ:PN:GEN
 stereotypas	stereotyp	JJ:P:GEN
 stereotypas	stereotyp	JJ:BF:GEN
@@ -893353,6 +894094,8 @@ statligaste	statlig	JJ:S:BF:NM
 statligastes	statlig	JJ:S:BF:NM:GEN
 statligaste	statlig	JJ:S:BF:M
 statligastes	statlig	JJ:S:BF:M:GEN
+stativ	stativ	JJ:PU
+stativs	stativ	JJ:PU:GEN
 stativt	stativ	JJ:PN
 stativts	stativ	JJ:PN:GEN
 stativa	stativ	JJ:P
@@ -894783,6 +895526,8 @@ spaljerbaraste	spaljerbar	JJ:S:BF:NM
 spaljerbarastes	spaljerbar	JJ:S:BF:NM:GEN
 spaljerbaraste	spaljerbar	JJ:S:BF:M
 spaljerbarastes	spaljerbar	JJ:S:BF:M:GEN
+spak	spak	JJ:PU
+spaks	spak	JJ:PU:GEN
 spakt	spak	JJ:PN
 spakts	spak	JJ:PN:GEN
 spaka	spak	JJ:P
@@ -895283,6 +896028,8 @@ sollösaste	sollös	JJ:S:BF:NM
 sollösastes	sollös	JJ:S:BF:NM:GEN
 sollösaste	sollös	JJ:S:BF:M
 sollösastes	sollös	JJ:S:BF:M:GEN
+solljus	solljus	JJ:PU
+solljus	solljus	JJ:PU:GEN
 solljust	solljus	JJ:PN
 solljusts	solljus	JJ:PN:GEN
 solljusa	solljus	JJ:P
@@ -896949,6 +897696,7 @@ smuligaste	smulig	JJ:S:BF:NM
 smuligastes	smulig	JJ:S:BF:NM:GEN
 smuligaste	smulig	JJ:S:BF:M
 smuligastes	smulig	JJ:S:BF:M:GEN
+smul	smul	JJ:PU
 smuls	smul	JJ:PU:GEN
 smult	smul	JJ:PN
 smults	smul	JJ:PN:GEN
@@ -898104,6 +898852,7 @@ skävigaste	skävig	JJ:S:BF:NM
 skävigastes	skävig	JJ:S:BF:NM:GEN
 skävigaste	skävig	JJ:S:BF:M
 skävigastes	skävig	JJ:S:BF:M:GEN
+skärs	skär	JJ:PU:GEN
 skärts	skär	JJ:PN:GEN
 skäras	skär	JJ:P:GEN
 skäras	skär	JJ:BF:GEN
@@ -898190,6 +898939,8 @@ skälligaste	skällig	JJ:S:BF:NM
 skälligastes	skällig	JJ:S:BF:NM:GEN
 skälligaste	skällig	JJ:S:BF:M
 skälligastes	skällig	JJ:S:BF:M:GEN
+skäll	skäll	JJ:PU
+skälls	skäll	JJ:PU:GEN
 skällt	skäll	JJ:PN
 skällts	skäll	JJ:PN:GEN
 skälla	skäll	JJ:P
@@ -900735,6 +901486,7 @@ sirapslenaste	sirapslen	JJ:S:BF:NM
 sirapslenastes	sirapslen	JJ:S:BF:NM:GEN
 sirapslenaste	sirapslen	JJ:S:BF:M
 sirapslenastes	sirapslen	JJ:S:BF:M:GEN
+sipps	sipp	JJ:PU:GEN
 sippts	sipp	JJ:PN:GEN
 sippas	sipp	JJ:P:GEN
 sippas	sipp	JJ:BF:GEN
@@ -901901,6 +902653,8 @@ senromerskaste	senromersk	JJ:S:BF:NM
 senromerskastes	senromersk	JJ:S:BF:NM:GEN
 senromerskaste	senromersk	JJ:S:BF:M
 senromerskastes	senromersk	JJ:S:BF:M:GEN
+senior	senior	JJ:PU
+seniors	senior	JJ:PU:GEN
 seniort	senior	JJ:PN
 seniorts	senior	JJ:PN:GEN
 seniora	senior	JJ:P
@@ -906236,6 +906990,7 @@ riksviktigaste	riksviktig	JJ:S:BF:NM
 riksviktigastes	riksviktig	JJ:S:BF:NM:GEN
 riksviktigaste	riksviktig	JJ:S:BF:M
 riksviktigastes	riksviktig	JJ:S:BF:M:GEN
+rikssvensks	rikssvensk	JJ:PU:GEN
 rikssvenskts	rikssvensk	JJ:PN:GEN
 rikssvenskas	rikssvensk	JJ:P:GEN
 rikssvenskas	rikssvensk	JJ:BF:GEN
@@ -906400,6 +907155,7 @@ rhenskaste	rhensk	JJ:S:BF:NM
 rhenskastes	rhensk	JJ:S:BF:NM:GEN
 rhenskaste	rhensk	JJ:S:BF:M
 rhenskastes	rhensk	JJ:S:BF:M:GEN
+revolutionärs	revolutionär	JJ:PU:GEN
 revolutionärts	revolutionär	JJ:PN:GEN
 revolutionäras	revolutionär	JJ:P:GEN
 revolutionäras	revolutionär	JJ:BF:GEN
@@ -907354,6 +908110,7 @@ renligaste	renlig	JJ:S:BF:NM
 renligastes	renlig	JJ:S:BF:NM:GEN
 renligaste	renlig	JJ:S:BF:M
 renligastes	renlig	JJ:S:BF:M:GEN
+rens	ren	JJ:PU:GEN
 rents	ren	JJ:PN:GEN
 renas	ren	JJ:P:GEN
 renas	ren	JJ:BF:GEN
@@ -908413,6 +909170,7 @@ regellösaste	regellös	JJ:S:BF:NM
 regellösastes	regellös	JJ:S:BF:NM:GEN
 regellösaste	regellös	JJ:S:BF:M
 regellösastes	regellös	JJ:S:BF:M:GEN
+regals	regal	JJ:PU:GEN
 regalts	regal	JJ:PN:GEN
 regalas	regal	JJ:P:GEN
 regalas	regal	JJ:BF:GEN
@@ -908878,6 +909636,7 @@ realiserbaraste	realiserbar	JJ:S:BF:NM
 realiserbarastes	realiserbar	JJ:S:BF:NM:GEN
 realiserbaraste	realiserbar	JJ:S:BF:M
 realiserbarastes	realiserbar	JJ:S:BF:M:GEN
+reals	real	JJ:PU:GEN
 realts	real	JJ:PN:GEN
 realas	real	JJ:P:GEN
 realas	real	JJ:BF:GEN
@@ -909136,6 +909895,7 @@ rapporterbaraste	rapporterbar	JJ:S:BF:NM
 rapporterbarastes	rapporterbar	JJ:S:BF:NM:GEN
 rapporterbaraste	rapporterbar	JJ:S:BF:M
 rapporterbarastes	rapporterbar	JJ:S:BF:M:GEN
+rapps	rapp	JJ:PU:GEN
 rappts	rapp	JJ:PN:GEN
 rappas	rapp	JJ:P:GEN
 rappas	rapp	JJ:BF:GEN
@@ -909550,6 +910310,7 @@ radikaliserbaraste	radikaliserbar	JJ:S:BF:NM
 radikaliserbarastes	radikaliserbar	JJ:S:BF:NM:GEN
 radikaliserbaraste	radikaliserbar	JJ:S:BF:M
 radikaliserbarastes	radikaliserbar	JJ:S:BF:M:GEN
+radikals	radikal	JJ:PU:GEN
 radikalts	radikal	JJ:PN:GEN
 radikalas	radikal	JJ:P:GEN
 radikalas	radikal	JJ:BF:GEN
@@ -910373,6 +911134,7 @@ publikmässigaste	publikmässig	JJ:S:BF:NM
 publikmässigastes	publikmässig	JJ:S:BF:NM:GEN
 publikmässigaste	publikmässig	JJ:S:BF:M
 publikmässigastes	publikmässig	JJ:S:BF:M:GEN
+publiks	publik	JJ:PU:GEN
 publikts	publik	JJ:PN:GEN
 publikas	publik	JJ:P:GEN
 publikas	publik	JJ:BF:GEN
@@ -911261,6 +912023,7 @@ prolongerbaraste	prolongerbar	JJ:S:BF:NM
 prolongerbarastes	prolongerbar	JJ:S:BF:NM:GEN
 prolongerbaraste	prolongerbar	JJ:S:BF:M
 prolongerbarastes	prolongerbar	JJ:S:BF:M:GEN
+proletärs	proletär	JJ:PU:GEN
 proletärts	proletär	JJ:PN:GEN
 proletäras	proletär	JJ:P:GEN
 proletäras	proletär	JJ:BF:GEN
@@ -913073,6 +913836,7 @@ positivistiskaste	positivistisk	JJ:S:BF:NM
 positivistiskastes	positivistisk	JJ:S:BF:NM:GEN
 positivistiskaste	positivistisk	JJ:S:BF:M
 positivistiskastes	positivistisk	JJ:S:BF:M:GEN
+positivs	positiv	JJ:PU:GEN
 positivts	positiv	JJ:PN:GEN
 positivas	positiv	JJ:P:GEN
 positivas	positiv	JJ:BF:GEN
@@ -913856,6 +914620,7 @@ pluralistiskaste	pluralistisk	JJ:S:BF:NM
 pluralistiskastes	pluralistisk	JJ:S:BF:NM:GEN
 pluralistiskaste	pluralistisk	JJ:S:BF:M
 pluralistiskastes	pluralistisk	JJ:S:BF:M:GEN
+plurals	plural	JJ:PU:GEN
 pluralts	plural	JJ:PN:GEN
 pluralas	plural	JJ:P:GEN
 pluralas	plural	JJ:BF:GEN
@@ -913869,6 +914634,8 @@ pluralaste	plural	JJ:S:BF:NM
 pluralastes	plural	JJ:S:BF:NM:GEN
 pluralaste	plural	JJ:S:BF:M
 pluralastes	plural	JJ:S:BF:M:GEN
+plump	plump	JJ:PU
+plumps	plump	JJ:PU:GEN
 plumpt	plump	JJ:PN
 plumpts	plump	JJ:PN:GEN
 plumpa	plump	JJ:P
@@ -914263,6 +915030,7 @@ plankonkavaste	plankonkav	JJ:S:BF:NM
 plankonkavastes	plankonkav	JJ:S:BF:NM:GEN
 plankonkavaste	plankonkav	JJ:S:BF:M
 plankonkavastes	plankonkav	JJ:S:BF:M:GEN
+plans	plan	JJ:PU:GEN
 plants	plan	JJ:PN:GEN
 planas	plan	JJ:P:GEN
 planas	plan	JJ:BF:GEN
@@ -915998,6 +916766,8 @@ partåigaste	partåig	JJ:S:BF:NM
 partåigastes	partåig	JJ:S:BF:NM:GEN
 partåigaste	partåig	JJ:S:BF:M
 partåigastes	partåig	JJ:S:BF:M:GEN
+partitiv	partitiv	JJ:PU
+partitivs	partitiv	JJ:PU:GEN
 partitivt	partitiv	JJ:PN
 partitivts	partitiv	JJ:PN:GEN
 partitiva	partitiv	JJ:P
@@ -916417,6 +917187,7 @@ parallelliserbaraste	parallelliserbar	JJ:S:BF:NM
 parallelliserbarastes	parallelliserbar	JJ:S:BF:NM:GEN
 parallelliserbaraste	parallelliserbar	JJ:S:BF:M
 parallelliserbarastes	parallelliserbar	JJ:S:BF:M:GEN
+parallells	parallell	JJ:PU:GEN
 parallellts	parallell	JJ:PN:GEN
 parallellas	parallell	JJ:P:GEN
 parallellas	parallell	JJ:BF:GEN
@@ -916868,6 +917639,8 @@ palperbaraste	palperbar	JJ:S:BF:NM
 palperbarastes	palperbar	JJ:S:BF:NM:GEN
 palperbaraste	palperbar	JJ:S:BF:M
 palperbarastes	palperbar	JJ:S:BF:M:GEN
+palliativ	palliativ	JJ:PU
+palliativs	palliativ	JJ:PU:GEN
 palliativt	palliativ	JJ:PN
 palliativts	palliativ	JJ:PN:GEN
 palliativa	palliativ	JJ:P
@@ -918293,6 +919066,7 @@ ovaluterbaraste	ovaluterbar	JJ:S:BF:NM
 ovaluterbarastes	ovaluterbar	JJ:S:BF:NM:GEN
 ovaluterbaraste	ovaluterbar	JJ:S:BF:M
 ovaluterbarastes	ovaluterbar	JJ:S:BF:M:GEN
+ovals	oval	JJ:PU:GEN
 ovalts	oval	JJ:PN:GEN
 ovalas	oval	JJ:P:GEN
 ovalas	oval	JJ:BF:GEN
@@ -938281,7 +939055,11 @@ ogudligaste	ogudlig	JJ:S:BF:NM
 ogudligastes	ogudlig	JJ:S:BF:NM:GEN
 ogudligaste	ogudlig	JJ:S:BF:M
 ogudligastes	ogudlig	JJ:S:BF:M:GEN
+ogudaktigs	ogudaktig	JJ:PU:GEN
 ogudaktigts	ogudaktig	JJ:PN:GEN
+ogudaktigas	ogudaktig	JJ:P:GEN
+ogudaktigas	ogudaktig	JJ:BF:GEN
+ogudaktiges	ogudaktig	JJ:M:GEN
 ogudaktigare	ogudaktig	JJ:K
 ogudaktigares	ogudaktig	JJ:K:GEN
 ogudaktigast	ogudaktig	JJ:S
@@ -940608,6 +941386,7 @@ offentligaste	offentlig	JJ:S:BF:NM
 offentligastes	offentlig	JJ:S:BF:NM:GEN
 offentligaste	offentlig	JJ:S:BF:M
 offentligastes	offentlig	JJ:S:BF:M:GEN
+offensivs	offensiv	JJ:PU:GEN
 offensivts	offensiv	JJ:PN:GEN
 offensivas	offensiv	JJ:P:GEN
 offensivas	offensiv	JJ:BF:GEN
@@ -946208,6 +946987,7 @@ oblancherbaraste	oblancherbar	JJ:S:BF:NM
 oblancherbarastes	oblancherbar	JJ:S:BF:NM:GEN
 oblancherbaraste	oblancherbar	JJ:S:BF:M
 oblancherbarastes	oblancherbar	JJ:S:BF:M:GEN
+objektivs	objektiv	JJ:PU:GEN
 objektivts	objektiv	JJ:PN:GEN
 objektivas	objektiv	JJ:P:GEN
 objektivas	objektiv	JJ:BF:GEN
@@ -950072,6 +950852,7 @@ nymodigaste	nymodig	JJ:S:BF:NM
 nymodigastes	nymodig	JJ:S:BF:NM:GEN
 nymodigaste	nymodig	JJ:S:BF:M
 nymodigastes	nymodig	JJ:S:BF:M:GEN
+nyliberals	nyliberal	JJ:PU:GEN
 nyliberalts	nyliberal	JJ:PN:GEN
 nyliberalas	nyliberal	JJ:P:GEN
 nyliberalas	nyliberal	JJ:BF:GEN
@@ -951834,6 +952615,7 @@ negerbaraste	negerbar	JJ:S:BF:NM
 negerbarastes	negerbar	JJ:S:BF:NM:GEN
 negerbaraste	negerbar	JJ:S:BF:M
 negerbarastes	negerbar	JJ:S:BF:M:GEN
+negativs	negativ	JJ:PU:GEN
 negativts	negativ	JJ:PN:GEN
 negativas	negativ	JJ:P:GEN
 negativas	negativ	JJ:BF:GEN
@@ -953521,6 +954303,8 @@ mutbaraste	mutbar	JJ:S:BF:NM
 mutbarastes	mutbar	JJ:S:BF:NM:GEN
 mutbaraste	mutbar	JJ:S:BF:M
 mutbarastes	mutbar	JJ:S:BF:M:GEN
+mutagen	mutagen	JJ:PU
+mutagens	mutagen	JJ:PU:GEN
 mutagent	mutagen	JJ:PN
 mutagents	mutagen	JJ:PN:GEN
 mutagena	mutagen	JJ:P
@@ -953641,6 +954425,8 @@ musikaliskaste	musikalisk	JJ:S:BF:NM
 musikaliskastes	musikalisk	JJ:S:BF:NM:GEN
 musikaliskaste	musikalisk	JJ:S:BF:M
 musikaliskastes	musikalisk	JJ:S:BF:M:GEN
+musikal	musikal	JJ:PU
+musikals	musikal	JJ:PU:GEN
 musikalt	musikal	JJ:PN
 musikalts	musikal	JJ:PN:GEN
 musikala	musikal	JJ:P
@@ -954884,6 +955670,7 @@ moldaviskaste	moldavisk	JJ:S:BF:NM
 moldaviskastes	moldavisk	JJ:S:BF:NM:GEN
 moldaviskaste	moldavisk	JJ:S:BF:M
 moldaviskastes	moldavisk	JJ:S:BF:M:GEN
+mojs	moj	JJ:PU:GEN
 mojts	moj	JJ:PN:GEN
 moja	moj	JJ:P
 mojas	moj	JJ:P:GEN
@@ -955216,6 +956003,7 @@ mobiliserbaraste	mobiliserbar	JJ:S:BF:NM
 mobiliserbarastes	mobiliserbar	JJ:S:BF:NM:GEN
 mobiliserbaraste	mobiliserbar	JJ:S:BF:M
 mobiliserbarastes	mobiliserbar	JJ:S:BF:M:GEN
+mobils	mobil	JJ:PU:GEN
 mobilts	mobil	JJ:PN:GEN
 mobilas	mobil	JJ:P:GEN
 mobilas	mobil	JJ:BF:GEN
@@ -955324,6 +956112,7 @@ mjälligaste	mjällig	JJ:S:BF:NM
 mjälligastes	mjällig	JJ:S:BF:NM:GEN
 mjälligaste	mjällig	JJ:S:BF:M
 mjälligastes	mjällig	JJ:S:BF:M:GEN
+mjälls	mjäll	JJ:PU:GEN
 mjällts	mjäll	JJ:PN:GEN
 mjällas	mjäll	JJ:P:GEN
 mjällas	mjäll	JJ:BF:GEN
@@ -955892,6 +956681,7 @@ militäriskaste	militärisk	JJ:S:BF:NM
 militäriskastes	militärisk	JJ:S:BF:NM:GEN
 militäriskaste	militärisk	JJ:S:BF:M
 militäriskastes	militärisk	JJ:S:BF:M:GEN
+militärs	militär	JJ:PU:GEN
 militärts	militär	JJ:PN:GEN
 militäras	militär	JJ:P:GEN
 militäras	militär	JJ:BF:GEN
@@ -960731,6 +961521,7 @@ lukrativares	lukrativ	JJ:K:GEN
 lukrativasts	lukrativ	JJ:S:GEN
 lukrativastes	lukrativ	JJ:S:BF:NM:GEN
 lukrativastes	lukrativ	JJ:S:BF:M:GEN
+lugns	lugn	JJ:PU:GEN
 lugnts	lugn	JJ:PN:GEN
 lugnas	lugn	JJ:P:GEN
 lugnas	lugn	JJ:BF:GEN
@@ -960941,6 +961732,7 @@ lokaliserbaraste	lokaliserbar	JJ:S:BF:NM
 lokaliserbarastes	lokaliserbar	JJ:S:BF:NM:GEN
 lokaliserbaraste	lokaliserbar	JJ:S:BF:M
 lokaliserbarastes	lokaliserbar	JJ:S:BF:M:GEN
+lokals	lokal	JJ:PU:GEN
 lokalts	lokal	JJ:PN:GEN
 lokalas	lokal	JJ:P:GEN
 lokalas	lokal	JJ:BF:GEN
@@ -961992,6 +962784,7 @@ liknämnigaste	liknämnig	JJ:S:BF:NM
 liknämnigastes	liknämnig	JJ:S:BF:NM:GEN
 liknämnigaste	liknämnig	JJ:S:BF:M
 liknämnigastes	liknämnig	JJ:S:BF:M:GEN
+liks	lik	JJ:PU:GEN
 likts	lik	JJ:PN:GEN
 likas	lik	JJ:P:GEN
 likas	lik	JJ:BF:GEN
@@ -962270,6 +963063,7 @@ liberaliserbaraste	liberaliserbar	JJ:S:BF:NM
 liberaliserbarastes	liberaliserbar	JJ:S:BF:NM:GEN
 liberaliserbaraste	liberaliserbar	JJ:S:BF:M
 liberaliserbarastes	liberaliserbar	JJ:S:BF:M:GEN
+liberals	liberal	JJ:PU:GEN
 liberalts	liberal	JJ:PN:GEN
 liberalas	liberal	JJ:P:GEN
 liberalas	liberal	JJ:BF:GEN
@@ -963700,6 +964494,7 @@ labialiserbaraste	labialiserbar	JJ:S:BF:NM
 labialiserbarastes	labialiserbar	JJ:S:BF:NM:GEN
 labialiserbaraste	labialiserbar	JJ:S:BF:M
 labialiserbarastes	labialiserbar	JJ:S:BF:M:GEN
+labials	labial	JJ:PU:GEN
 labialts	labial	JJ:PN:GEN
 labialas	labial	JJ:P:GEN
 labialas	labial	JJ:BF:GEN
@@ -966458,6 +967253,8 @@ krampaktigaste	krampaktig	JJ:S:BF:NM
 krampaktigastes	krampaktig	JJ:S:BF:NM:GEN
 krampaktigaste	krampaktig	JJ:S:BF:M
 krampaktigastes	krampaktig	JJ:S:BF:M:GEN
+kram	kram	JJ:PU
+krams	kram	JJ:PU:GEN
 kramt	kram	JJ:PN
 kramts	kram	JJ:PN:GEN
 krama	kram	JJ:P
@@ -967226,6 +968023,7 @@ koordinerbaraste	koordinerbar	JJ:S:BF:NM
 koordinerbarastes	koordinerbar	JJ:S:BF:NM:GEN
 koordinerbaraste	koordinerbar	JJ:S:BF:M
 koordinerbarastes	koordinerbar	JJ:S:BF:M:GEN
+kooperativs	kooperativ	JJ:PU:GEN
 kooperativts	kooperativ	JJ:PN:GEN
 kooperativas	kooperativ	JJ:P:GEN
 kooperativas	kooperativ	JJ:BF:GEN
@@ -969400,6 +970198,7 @@ komparerbaraste	komparerbar	JJ:S:BF:NM
 komparerbarastes	komparerbar	JJ:S:BF:NM:GEN
 komparerbaraste	komparerbar	JJ:S:BF:M
 komparerbarastes	komparerbar	JJ:S:BF:M:GEN
+komparativs	komparativ	JJ:PU:GEN
 komparativts	komparativ	JJ:PN:GEN
 komparativas	komparativ	JJ:P:GEN
 komparativas	komparativ	JJ:BF:GEN
@@ -969861,6 +970660,7 @@ kollektiviserbaraste	kollektiviserbar	JJ:S:BF:NM
 kollektiviserbarastes	kollektiviserbar	JJ:S:BF:NM:GEN
 kollektiviserbaraste	kollektiviserbar	JJ:S:BF:M
 kollektiviserbarastes	kollektiviserbar	JJ:S:BF:M:GEN
+kollektivs	kollektiv	JJ:PU:GEN
 kollektivts	kollektiv	JJ:PN:GEN
 kollektivas	kollektiv	JJ:P:GEN
 kollektivas	kollektiv	JJ:BF:GEN
@@ -970116,6 +970916,7 @@ knäsvagaste	knäsvag	JJ:S:BF:NM
 knäsvagastes	knäsvag	JJ:S:BF:NM:GEN
 knäsvagaste	knäsvag	JJ:S:BF:M
 knäsvagastes	knäsvag	JJ:S:BF:M:GEN
+knäpps	knäpp	JJ:PU:GEN
 knäppts	knäpp	JJ:PN:GEN
 knäppas	knäpp	JJ:P:GEN
 knäppas	knäpp	JJ:BF:GEN
@@ -970456,6 +971257,7 @@ knaprigaste	knaprig	JJ:S:BF:NM
 knaprigastes	knaprig	JJ:S:BF:NM:GEN
 knaprigaste	knaprig	JJ:S:BF:M
 knaprigastes	knaprig	JJ:S:BF:M:GEN
+knapps	knapp	JJ:PU:GEN
 knappts	knapp	JJ:PN:GEN
 knappas	knapp	JJ:P:GEN
 knappas	knapp	JJ:BF:GEN
@@ -972479,6 +973281,7 @@ kapitalintensivaste	kapitalintensiv	JJ:S:BF:NM
 kapitalintensivastes	kapitalintensiv	JJ:S:BF:NM:GEN
 kapitalintensivaste	kapitalintensiv	JJ:S:BF:M
 kapitalintensivastes	kapitalintensiv	JJ:S:BF:M:GEN
+kapitals	kapital	JJ:PU:GEN
 kapitalts	kapital	JJ:PN:GEN
 kapitalas	kapital	JJ:P:GEN
 kapitalas	kapital	JJ:BF:GEN
@@ -972492,6 +973295,8 @@ kapitalaste	kapital	JJ:S:BF:NM
 kapitalastes	kapital	JJ:S:BF:NM:GEN
 kapitalaste	kapital	JJ:S:BF:M
 kapitalastes	kapital	JJ:S:BF:M:GEN
+kapillär	kapillär	JJ:PU
+kapillärs	kapillär	JJ:PU:GEN
 kapillärt	kapillär	JJ:PN
 kapillärts	kapillär	JJ:PN:GEN
 kapillära	kapillär	JJ:P
@@ -972962,6 +973767,7 @@ kallsinnigaste	kallsinnig	JJ:S:BF:NM
 kallsinnigastes	kallsinnig	JJ:S:BF:NM:GEN
 kallsinnigaste	kallsinnig	JJ:S:BF:M
 kallsinnigastes	kallsinnig	JJ:S:BF:M:GEN
+kalls	kall	JJ:PU:GEN
 kallts	kall	JJ:PN:GEN
 kallas	kall	JJ:P:GEN
 kallas	kall	JJ:BF:GEN
@@ -973983,6 +974789,8 @@ juniormässigaste	juniormässig	JJ:S:BF:NM
 juniormässigastes	juniormässig	JJ:S:BF:NM:GEN
 juniormässigaste	juniormässig	JJ:S:BF:M
 juniormässigastes	juniormässig	JJ:S:BF:M:GEN
+junior	junior	JJ:PU
+juniors	junior	JJ:PU:GEN
 juniort	junior	JJ:PN
 juniorts	junior	JJ:PN:GEN
 juniora	junior	JJ:P
@@ -975635,6 +976443,7 @@ internordiskaste	internordisk	JJ:S:BF:NM
 internordiskastes	internordisk	JJ:S:BF:NM:GEN
 internordiskaste	internordisk	JJ:S:BF:M
 internordiskastes	internordisk	JJ:S:BF:M:GEN
+interns	intern	JJ:PU:GEN
 internts	intern	JJ:PN:GEN
 internas	intern	JJ:P:GEN
 internas	intern	JJ:BF:GEN
@@ -975860,7 +976669,11 @@ intelligensmässigaste	intelligensmässig	JJ:S:BF:NM
 intelligensmässigastes	intelligensmässig	JJ:S:BF:NM:GEN
 intelligensmässigaste	intelligensmässig	JJ:S:BF:M
 intelligensmässigastes	intelligensmässig	JJ:S:BF:M:GEN
+intellektuells	intellektuell	JJ:PU:GEN
 intellektuellts	intellektuell	JJ:PN:GEN
+intellektuellas	intellektuell	JJ:P:GEN
+intellektuellas	intellektuell	JJ:BF:GEN
+intellektuelles	intellektuell	JJ:M:GEN
 intellektuellare	intellektuell	JJ:K
 intellektuellares	intellektuell	JJ:K:GEN
 intellektuellast	intellektuell	JJ:S
@@ -976949,6 +977762,7 @@ initiativrikaste	initiativrik	JJ:S:BF:NM
 initiativrikastes	initiativrik	JJ:S:BF:NM:GEN
 initiativrikaste	initiativrik	JJ:S:BF:M
 initiativrikastes	initiativrik	JJ:S:BF:M:GEN
+initials	initial	JJ:PU:GEN
 initialts	initial	JJ:PN:GEN
 initialas	initial	JJ:P:GEN
 initialas	initial	JJ:BF:GEN
@@ -977636,6 +978450,7 @@ indikerbaraste	indikerbar	JJ:S:BF:NM
 indikerbarastes	indikerbar	JJ:S:BF:NM:GEN
 indikerbaraste	indikerbar	JJ:S:BF:M
 indikerbarastes	indikerbar	JJ:S:BF:M:GEN
+indikativs	indikativ	JJ:PU:GEN
 indikativts	indikativ	JJ:PN:GEN
 indikativas	indikativ	JJ:P:GEN
 indikativas	indikativ	JJ:BF:GEN
@@ -978952,6 +979767,7 @@ idealiserbaraste	idealiserbar	JJ:S:BF:NM
 idealiserbarastes	idealiserbar	JJ:S:BF:NM:GEN
 idealiserbaraste	idealiserbar	JJ:S:BF:M
 idealiserbarastes	idealiserbar	JJ:S:BF:M:GEN
+ideals	ideal	JJ:PU:GEN
 idealts	ideal	JJ:PN:GEN
 idealas	ideal	JJ:P:GEN
 idealas	ideal	JJ:BF:GEN
@@ -980892,7 +981708,11 @@ honduranskaste	honduransk	JJ:S:BF:NM
 honduranskastes	honduransk	JJ:S:BF:NM:GEN
 honduranskaste	honduransk	JJ:S:BF:M
 honduranskastes	honduransk	JJ:S:BF:M:GEN
+homosexuells	homosexuell	JJ:PU:GEN
 homosexuellts	homosexuell	JJ:PN:GEN
+homosexuellas	homosexuell	JJ:P:GEN
+homosexuellas	homosexuell	JJ:BF:GEN
+homosexuelles	homosexuell	JJ:M:GEN
 homosexuellare	homosexuell	JJ:K
 homosexuellares	homosexuell	JJ:K:GEN
 homosexuellast	homosexuell	JJ:S
@@ -980983,6 +981803,7 @@ homogenares	homogen	JJ:K:GEN
 homogenasts	homogen	JJ:S:GEN
 homogenastes	homogen	JJ:S:BF:NM:GEN
 homogenastes	homogen	JJ:S:BF:M:GEN
+homofons	homofon	JJ:PU:GEN
 homofonts	homofon	JJ:PN:GEN
 homofonas	homofon	JJ:P:GEN
 homofonas	homofon	JJ:BF:GEN
@@ -980996,6 +981817,7 @@ homofonaste	homofon	JJ:S:BF:NM
 homofonastes	homofon	JJ:S:BF:NM:GEN
 homofonaste	homofon	JJ:S:BF:M
 homofonastes	homofon	JJ:S:BF:M:GEN
+homofobs	homofob	JJ:PU:GEN
 homofobts	homofob	JJ:PN:GEN
 homofobas	homofob	JJ:P:GEN
 homofobas	homofob	JJ:BF:GEN
@@ -983113,6 +983935,7 @@ halländskaste	halländsk	JJ:S:BF:NM
 halländskastes	halländsk	JJ:S:BF:NM:GEN
 halländskaste	halländsk	JJ:S:BF:M
 halländskastes	halländsk	JJ:S:BF:M:GEN
+hallucinogens	hallucinogen	JJ:PU:GEN
 hallucinogents	hallucinogen	JJ:PN:GEN
 hallucinogenas	hallucinogen	JJ:P:GEN
 hallucinogenas	hallucinogen	JJ:BF:GEN
@@ -985227,6 +986050,7 @@ gravitetiskaste	gravitetisk	JJ:S:BF:NM
 gravitetiskastes	gravitetisk	JJ:S:BF:NM:GEN
 gravitetiskaste	gravitetisk	JJ:S:BF:M
 gravitetiskastes	gravitetisk	JJ:S:BF:M:GEN
+gravs	grav	JJ:PU:GEN
 gravts	grav	JJ:PN:GEN
 gravas	grav	JJ:P:GEN
 gravas	grav	JJ:BF:GEN
@@ -986244,6 +987068,8 @@ glasaktigaste	glasaktig	JJ:S:BF:NM
 glasaktigastes	glasaktig	JJ:S:BF:NM:GEN
 glasaktigaste	glasaktig	JJ:S:BF:M
 glasaktigastes	glasaktig	JJ:S:BF:M:GEN
+glapp	glapp	JJ:PU
+glapps	glapp	JJ:PU:GEN
 glappt	glapp	JJ:PN
 glappts	glapp	JJ:PN:GEN
 glappa	glapp	JJ:P
@@ -986549,6 +987375,8 @@ girerbaraste	girerbar	JJ:S:BF:NM
 girerbarastes	girerbar	JJ:S:BF:NM:GEN
 girerbaraste	girerbar	JJ:S:BF:M
 girerbarastes	girerbar	JJ:S:BF:M:GEN
+gin	gin	JJ:PU
+gins	gin	JJ:PU:GEN
 gint	gin	JJ:PN
 gints	gin	JJ:PN:GEN
 gina	gin	JJ:P
@@ -987320,6 +988148,7 @@ genmanipulerbaraste	genmanipulerbar	JJ:S:BF:NM
 genmanipulerbarastes	genmanipulerbar	JJ:S:BF:NM:GEN
 genmanipulerbaraste	genmanipulerbar	JJ:S:BF:M
 genmanipulerbarastes	genmanipulerbar	JJ:S:BF:M:GEN
+gens	gen	JJ:PU:GEN
 gents	gen	JJ:PN:GEN
 genas	gen	JJ:P:GEN
 genas	gen	JJ:BF:GEN
@@ -987554,6 +988383,7 @@ geminerbaraste	geminerbar	JJ:S:BF:NM
 geminerbarastes	geminerbar	JJ:S:BF:NM:GEN
 geminerbaraste	geminerbar	JJ:S:BF:M
 geminerbarastes	geminerbar	JJ:S:BF:M:GEN
+gemens	gemen	JJ:PU:GEN
 gements	gemen	JJ:PN:GEN
 gemenas	gemen	JJ:P:GEN
 gemenas	gemen	JJ:BF:GEN
@@ -991578,6 +992408,7 @@ fraktionerbaraste	fraktionerbar	JJ:S:BF:NM
 fraktionerbarastes	fraktionerbar	JJ:S:BF:NM:GEN
 fraktionerbaraste	fraktionerbar	JJ:S:BF:M
 fraktionerbarastes	fraktionerbar	JJ:S:BF:M:GEN
+fraktals	fraktal	JJ:PU:GEN
 fraktalts	fraktal	JJ:PN:GEN
 fraktalas	fraktal	JJ:P:GEN
 fraktalas	fraktal	JJ:BF:GEN
@@ -991911,6 +992742,7 @@ fossiliserbaraste	fossiliserbar	JJ:S:BF:NM
 fossiliserbarastes	fossiliserbar	JJ:S:BF:NM:GEN
 fossiliserbaraste	fossiliserbar	JJ:S:BF:M
 fossiliserbarastes	fossiliserbar	JJ:S:BF:M:GEN
+fossils	fossil	JJ:PU:GEN
 fossilts	fossil	JJ:PN:GEN
 fossilas	fossil	JJ:P:GEN
 fossilas	fossil	JJ:BF:GEN
@@ -994007,6 +994839,7 @@ finländskaste	finländsk	JJ:S:BF:NM
 finländskastes	finländsk	JJ:S:BF:NM:GEN
 finländskaste	finländsk	JJ:S:BF:M
 finländskastes	finländsk	JJ:S:BF:M:GEN
+finlandssvensks	finlandssvensk	JJ:PU:GEN
 finlandssvenskts	finlandssvensk	JJ:PN:GEN
 finlandssvenskas	finlandssvensk	JJ:P:GEN
 finlandssvenskas	finlandssvensk	JJ:BF:GEN
@@ -994196,6 +995029,8 @@ finalklaraste	finalklar	JJ:S:BF:NM
 finalklarastes	finalklar	JJ:S:BF:NM:GEN
 finalklaraste	finalklar	JJ:S:BF:M
 finalklarastes	finalklar	JJ:S:BF:M:GEN
+final	final	JJ:PU
+finals	final	JJ:PU:GEN
 finalt	final	JJ:PN
 finalts	final	JJ:PN:GEN
 finala	final	JJ:P
@@ -994975,7 +995810,12 @@ fattligaste	fattlig	JJ:S:BF:NM
 fattligastes	fattlig	JJ:S:BF:NM:GEN
 fattligaste	fattlig	JJ:S:BF:M
 fattligastes	fattlig	JJ:S:BF:M:GEN
+fattigs	fattig	JJ:PU:GEN
 fattigts	fattig	JJ:PN:GEN
+fattigas	fattig	JJ:P:GEN
+fattigas	fattig	JJ:BF:GEN
+fattige	fattig	JJ:M
+fattiges	fattig	JJ:M:GEN
 fattigares	fattig	JJ:K:GEN
 fattigasts	fattig	JJ:S:GEN
 fattigastes	fattig	JJ:S:BF:NM:GEN
@@ -997422,6 +998262,8 @@ ergonometriskaste	ergonometrisk	JJ:S:BF:NM
 ergonometriskastes	ergonometrisk	JJ:S:BF:NM:GEN
 ergonometriskaste	ergonometrisk	JJ:S:BF:M
 ergonometriskastes	ergonometrisk	JJ:S:BF:M:GEN
+ergativ	ergativ	JJ:PU
+ergativs	ergativ	JJ:PU:GEN
 ergativt	ergativ	JJ:PN
 ergativts	ergativ	JJ:PN:GEN
 ergativa	ergativ	JJ:P
@@ -1001748,6 +1002590,8 @@ dolikocefalaste	dolikocefal	JJ:S:BF:NM
 dolikocefalastes	dolikocefal	JJ:S:BF:NM:GEN
 dolikocefalaste	dolikocefal	JJ:S:BF:M
 dolikocefalastes	dolikocefal	JJ:S:BF:M:GEN
+dokumentär	dokumentär	JJ:PU
+dokumentärs	dokumentär	JJ:PU:GEN
 dokumentärt	dokumentär	JJ:PN
 dokumentärts	dokumentär	JJ:PN:GEN
 dokumentära	dokumentär	JJ:P
@@ -1002104,6 +1002948,7 @@ djupsinnigares	djupsinnig	JJ:K:GEN
 djupsinnigasts	djupsinnig	JJ:S:GEN
 djupsinnigastes	djupsinnig	JJ:S:BF:NM:GEN
 djupsinnigastes	djupsinnig	JJ:S:BF:M:GEN
+djups	djup	JJ:PU:GEN
 djupts	djup	JJ:PN:GEN
 djupas	djup	JJ:P:GEN
 djupas	djup	JJ:BF:GEN
@@ -1003308,6 +1004153,7 @@ diakritiskaste	diakritisk	JJ:S:BF:NM
 diakritiskastes	diakritisk	JJ:S:BF:NM:GEN
 diakritiskaste	diakritisk	JJ:S:BF:M
 diakritiskastes	diakritisk	JJ:S:BF:M:GEN
+diagonals	diagonal	JJ:PU:GEN
 diagonalts	diagonal	JJ:PN:GEN
 diagonalas	diagonal	JJ:P:GEN
 diagonalas	diagonal	JJ:BF:GEN
@@ -1003475,6 +1004321,8 @@ determinativaste	determinativ	JJ:S:BF:NM
 determinativastes	determinativ	JJ:S:BF:NM:GEN
 determinativaste	determinativ	JJ:S:BF:M
 determinativastes	determinativ	JJ:S:BF:M:GEN
+detektiv	detektiv	JJ:PU
+detektivs	detektiv	JJ:PU:GEN
 detektivt	detektiv	JJ:PN
 detektivts	detektiv	JJ:PN:GEN
 detektiva	detektiv	JJ:P
@@ -1004886,6 +1005734,7 @@ defilerbaraste	defilerbar	JJ:S:BF:NM
 defilerbarastes	defilerbar	JJ:S:BF:NM:GEN
 defilerbaraste	defilerbar	JJ:S:BF:M
 defilerbarastes	defilerbar	JJ:S:BF:M:GEN
+defensivs	defensiv	JJ:PU:GEN
 defensivts	defensiv	JJ:PN:GEN
 defensivas	defensiv	JJ:P:GEN
 defensivas	defensiv	JJ:BF:GEN
@@ -1005303,6 +1006152,7 @@ dansmässigaste	dansmässig	JJ:S:BF:NM
 dansmässigastes	dansmässig	JJ:S:BF:NM:GEN
 dansmässigaste	dansmässig	JJ:S:BF:M
 dansmässigastes	dansmässig	JJ:S:BF:M:GEN
+dansks	dansk	JJ:PU:GEN
 danskts	dansk	JJ:PN:GEN
 danskas	dansk	JJ:P:GEN
 danskas	dansk	JJ:BF:GEN
@@ -1006460,6 +1007310,7 @@ centraliserbaraste	centraliserbar	JJ:S:BF:NM
 centraliserbarastes	centraliserbar	JJ:S:BF:NM:GEN
 centraliserbaraste	centraliserbar	JJ:S:BF:M
 centraliserbarastes	centraliserbar	JJ:S:BF:M:GEN
+centrals	central	JJ:PU:GEN
 centralts	central	JJ:PN:GEN
 centralas	central	JJ:P:GEN
 centralas	central	JJ:BF:GEN
@@ -1009668,6 +1010519,8 @@ blackigaste	blackig	JJ:S:BF:NM
 blackigastes	blackig	JJ:S:BF:NM:GEN
 blackigaste	blackig	JJ:S:BF:M
 blackigastes	blackig	JJ:S:BF:M:GEN
+black	black	JJ:PU
+blacks	black	JJ:PU:GEN
 blackt	black	JJ:PN
 blackts	black	JJ:PN:GEN
 blacka	black	JJ:P
@@ -1010819,6 +1011672,7 @@ beskrivbaraste	beskrivbar	JJ:S:BF:NM
 beskrivbarastes	beskrivbar	JJ:S:BF:NM:GEN
 beskrivbaraste	beskrivbar	JJ:S:BF:M
 beskrivbarastes	beskrivbar	JJ:S:BF:M:GEN
+besks	besk	JJ:PU:GEN
 beskts	besk	JJ:PN:GEN
 beskas	besk	JJ:P:GEN
 beskas	besk	JJ:BF:GEN
@@ -1011765,6 +1012619,7 @@ barockmässigaste	barockmässig	JJ:S:BF:NM
 barockmässigastes	barockmässig	JJ:S:BF:NM:GEN
 barockmässigaste	barockmässig	JJ:S:BF:M
 barockmässigastes	barockmässig	JJ:S:BF:M:GEN
+barocks	barock	JJ:PU:GEN
 barockts	barock	JJ:PN:GEN
 barockas	barock	JJ:P:GEN
 barockas	barock	JJ:BF:GEN
@@ -1011866,6 +1012721,7 @@ barmhärtigares	barmhärtig	JJ:K:GEN
 barmhärtigasts	barmhärtig	JJ:S:GEN
 barmhärtigastes	barmhärtig	JJ:S:BF:NM:GEN
 barmhärtigastes	barmhärtig	JJ:S:BF:M:GEN
+bars	bar	JJ:PU:GEN
 barts	bar	JJ:PN:GEN
 baras	bar	JJ:P:GEN
 baras	bar	JJ:BF:GEN
@@ -1014385,6 +1015241,7 @@ armstarkaste	armstark	JJ:S:BF:NM
 armstarkastes	armstark	JJ:S:BF:NM:GEN
 armstarkaste	armstark	JJ:S:BF:M
 armstarkastes	armstark	JJ:S:BF:M:GEN
+arms	arm	JJ:PU:GEN
 armts	arm	JJ:PN:GEN
 armas	arm	JJ:P:GEN
 armas	arm	JJ:BF:GEN
@@ -1015493,6 +1016350,8 @@ antropiskaste	antropisk	JJ:S:BF:NM
 antropiskastes	antropisk	JJ:S:BF:NM:GEN
 antropiskaste	antropisk	JJ:S:BF:M
 antropiskastes	antropisk	JJ:S:BF:M:GEN
+antonym	antonym	JJ:PU
+antonyms	antonym	JJ:PU:GEN
 antonymt	antonym	JJ:PN
 antonymts	antonym	JJ:PN:GEN
 antonyma	antonym	JJ:P
@@ -1016504,8 +1017363,16 @@ animalaste	animal	JJ:S:BF:NM
 animalastes	animal	JJ:S:BF:NM:GEN
 animalaste	animal	JJ:S:BF:M
 animalastes	animal	JJ:S:BF:M:GEN
+anhörig	anhörig	JJ:PU
+anhörigs	anhörig	JJ:PU:GEN
 anhörigt	anhörig	JJ:PN
 anhörigts	anhörig	JJ:PN:GEN
+anhöriga	anhörig	JJ:P
+anhörigas	anhörig	JJ:P:GEN
+anhöriga	anhörig	JJ:BF
+anhörigas	anhörig	JJ:BF:GEN
+anhörige	anhörig	JJ:M
+anhöriges	anhörig	JJ:M:GEN
 anhörigare	anhörig	JJ:K
 anhörigares	anhörig	JJ:K:GEN
 anhörigast	anhörig	JJ:S
@@ -1016778,6 +1017645,7 @@ andrygaste	andryg	JJ:S:BF:NM
 andrygastes	andryg	JJ:S:BF:NM:GEN
 andrygaste	andryg	JJ:S:BF:M
 andrygastes	andryg	JJ:S:BF:M:GEN
+androgyns	androgyn	JJ:PU:GEN
 androgynts	androgyn	JJ:PN:GEN
 androgynas	androgyn	JJ:P:GEN
 androgynas	androgyn	JJ:BF:GEN
@@ -1017382,6 +1018250,7 @@ alternerbaraste	alternerbar	JJ:S:BF:NM
 alternerbarastes	alternerbar	JJ:S:BF:NM:GEN
 alternerbaraste	alternerbar	JJ:S:BF:M
 alternerbarastes	alternerbar	JJ:S:BF:M:GEN
+alternativs	alternativ	JJ:PU:GEN
 alternativts	alternativ	JJ:PN:GEN
 alternativas	alternativ	JJ:P:GEN
 alternativas	alternativ	JJ:BF:GEN
@@ -1017733,6 +1018602,7 @@ allergiskaste	allergisk	JJ:S:BF:NM
 allergiskastes	allergisk	JJ:S:BF:NM:GEN
 allergiskaste	allergisk	JJ:S:BF:M
 allergiskastes	allergisk	JJ:S:BF:M:GEN
+allergens	allergen	JJ:PU:GEN
 allergents	allergen	JJ:PN:GEN
 allergenas	allergen	JJ:P:GEN
 allergenas	allergen	JJ:BF:GEN
@@ -1018976,6 +1019846,8 @@ ackusatoriskaste	ackusatorisk	JJ:S:BF:NM
 ackusatoriskastes	ackusatorisk	JJ:S:BF:NM:GEN
 ackusatoriskaste	ackusatorisk	JJ:S:BF:M
 ackusatoriskastes	ackusatorisk	JJ:S:BF:M:GEN
+ackusativ	ackusativ	JJ:PU
+ackusativs	ackusativ	JJ:PU:GEN
 ackusativt	ackusativ	JJ:PN
 ackusativts	ackusativ	JJ:PN:GEN
 ackusativa	ackusativ	JJ:P
@@ -1019662,6 +1020534,7 @@ venerablaste	venerabel	JJ:S:BF:NM
 venerablastes	venerabel	JJ:S:BF:NM:GEN
 venerablaste	venerabel	JJ:S:BF:M
 venerablastes	venerabel	JJ:S:BF:M:GEN
+variabels	variabel	JJ:PU:GEN
 variabelts	variabel	JJ:PN:GEN
 variablas	variabel	JJ:P:GEN
 variablas	variabel	JJ:BF:GEN
@@ -1019783,6 +1020656,8 @@ trycksäkraste	trycksäker	JJ:S:BF:NM
 trycksäkrastes	trycksäker	JJ:S:BF:NM:GEN
 trycksäkraste	trycksäker	JJ:S:BF:M
 trycksäkrastes	trycksäker	JJ:S:BF:M:GEN
+trippel	trippel	JJ:PU
+trippels	trippel	JJ:PU:GEN
 trippelt	trippel	JJ:PN
 trippelts	trippel	JJ:PN:GEN
 trippla	trippel	JJ:P
@@ -1020941,6 +1021816,7 @@ muntrares	munter	JJ:K:GEN
 muntrasts	munter	JJ:S:GEN
 muntrastes	munter	JJ:S:BF:NM:GEN
 muntrastes	munter	JJ:S:BF:M:GEN
+multipels	multipel	JJ:PU:GEN
 multipelts	multipel	JJ:PN:GEN
 multiplas	multipel	JJ:P:GEN
 multiplas	multipel	JJ:BF:GEN
@@ -1021075,6 +1021951,7 @@ kyssäkraste	kyssäker	JJ:S:BF:NM
 kyssäkrastes	kyssäker	JJ:S:BF:NM:GEN
 kyssäkraste	kyssäker	JJ:S:BF:M
 kyssäkrastes	kyssäker	JJ:S:BF:M:GEN
+konvertibels	konvertibel	JJ:PU:GEN
 konvertibelts	konvertibel	JJ:PN:GEN
 konvertiblas	konvertibel	JJ:P:GEN
 konvertiblas	konvertibel	JJ:BF:GEN
@@ -1021635,6 +1022512,7 @@ dystrares	dyster	JJ:K:GEN
 dystrasts	dyster	JJ:S:GEN
 dystrastes	dyster	JJ:S:BF:NM:GEN
 dystrastes	dyster	JJ:S:BF:M:GEN
+dunkels	dunkel	JJ:PU:GEN
 dunkelts	dunkel	JJ:PN:GEN
 dunklas	dunkel	JJ:P:GEN
 dunklas	dunkel	JJ:BF:GEN
@@ -1021644,6 +1022522,7 @@ dunklares	dunkel	JJ:K:GEN
 dunklasts	dunkel	JJ:S:GEN
 dunklastes	dunkel	JJ:S:BF:NM:GEN
 dunklastes	dunkel	JJ:S:BF:M:GEN
+dubbels	dubbel	JJ:PU:GEN
 dubbelts	dubbel	JJ:PN:GEN
 dubblas	dubbel	JJ:P:GEN
 dubblas	dubbel	JJ:BF:GEN
@@ -1022898,6 +1023777,8 @@ snökläddaste	snöklädd	JJ:S:BF:NM
 snökläddastes	snöklädd	JJ:S:BF:NM:GEN
 snökläddaste	snöklädd	JJ:S:BF:M
 snökläddastes	snöklädd	JJ:S:BF:M:GEN
+skydd	skydd	JJ:PU
+skydds	skydd	JJ:PU:GEN
 skytt	skydd	JJ:PN
 skytts	skydd	JJ:PN:GEN
 skydda	skydd	JJ:P
@@ -1025270,6 +1026151,7 @@ supergladaste	superglad	JJ:S:BF:NM
 supergladastes	superglad	JJ:S:BF:NM:GEN
 supergladaste	superglad	JJ:S:BF:M
 supergladastes	superglad	JJ:S:BF:M:GEN
+strids	strid	JJ:PU:GEN
 stritts	strid	JJ:PN:GEN
 stridas	strid	JJ:P:GEN
 stridas	strid	JJ:BF:GEN
@@ -1025766,6 +1026648,8 @@ levnadsgladaste	levnadsglad	JJ:S:BF:NM
 levnadsgladastes	levnadsglad	JJ:S:BF:NM:GEN
 levnadsgladaste	levnadsglad	JJ:S:BF:M
 levnadsgladastes	levnadsglad	JJ:S:BF:M:GEN
+led	led	JJ:PU
+leds	led	JJ:PU:GEN
 lett	led	JJ:PN
 letts	led	JJ:PN:GEN
 leda	led	JJ:P
@@ -1026332,6 +1027216,7 @@ ekorrödaste	ekorröd	JJ:S:BF:NM
 ekorrödastes	ekorröd	JJ:S:BF:NM:GEN
 ekorrödaste	ekorröd	JJ:S:BF:M
 ekorrödastes	ekorröd	JJ:S:BF:M:GEN
+döds	död	JJ:PU:GEN
 dötts	död	JJ:PN:GEN
 dödas	död	JJ:P:GEN
 dödas	död	JJ:BF:GEN
@@ -1029749,6 +1030634,10 @@ svårlästaste	svårläst	JJ:S:BF:NM
 svårlästastes	svårläst	JJ:S:BF:NM:GEN
 svårlästaste	svårläst	JJ:S:BF:M
 svårlästastes	svårläst	JJ:S:BF:M:GEN
+svett	svett	JJ:PU
+svetts	svett	JJ:PU:GEN
+svett	svett	JJ:PN
+svetts	svett	JJ:PN:GEN
 svetta	svett	JJ:P
 svettas	svett	JJ:P:GEN
 svetta	svett	JJ:BF
@@ -1030474,6 +1031363,10 @@ separataste	separat	JJ:S:BF:NM
 separatastes	separat	JJ:S:BF:NM:GEN
 separataste	separat	JJ:S:BF:M
 separatastes	separat	JJ:S:BF:M:GEN
+sekret	sekret	JJ:PU
+sekrets	sekret	JJ:PU:GEN
+sekret	sekret	JJ:PN
+sekrets	sekret	JJ:PN:GEN
 sekreta	sekret	JJ:P
 sekretas	sekret	JJ:P:GEN
 sekreta	sekret	JJ:BF
@@ -1030606,6 +1031499,8 @@ saltstänktaste	saltstänkt	JJ:S:BF:NM
 saltstänktastes	saltstänkt	JJ:S:BF:NM:GEN
 saltstänktaste	saltstänkt	JJ:S:BF:M
 saltstänktastes	saltstänkt	JJ:S:BF:M:GEN
+salts	salt	JJ:PU:GEN
+salts	salt	JJ:PN:GEN
 saltas	salt	JJ:P:GEN
 saltas	salt	JJ:BF:GEN
 saltes	salt	JJ:M:GEN
@@ -1030713,6 +1031608,8 @@ rödlättares	rödlätt	JJ:K:GEN
 rödlättasts	rödlätt	JJ:S:GEN
 rödlättastes	rödlätt	JJ:S:BF:NM:GEN
 rödlättastes	rödlätt	JJ:S:BF:M:GEN
+rätts	rätt	JJ:PU:GEN
+rätts	rätt	JJ:PN:GEN
 rättas	rätt	JJ:P:GEN
 rättas	rätt	JJ:BF:GEN
 rättes	rätt	JJ:M:GEN
@@ -1030882,6 +1031779,10 @@ resistentaste	resistent	JJ:S:BF:NM
 resistentastes	resistent	JJ:S:BF:NM:GEN
 resistentaste	resistent	JJ:S:BF:M
 resistentastes	resistent	JJ:S:BF:M:GEN
+remittent	remittent	JJ:PU
+remittents	remittent	JJ:PU:GEN
+remittent	remittent	JJ:PN
+remittents	remittent	JJ:PN:GEN
 remittenta	remittent	JJ:P
 remittentas	remittent	JJ:P:GEN
 remittenta	remittent	JJ:BF
@@ -1031069,6 +1031970,10 @@ pålästaste	påläst	JJ:S:BF:NM
 pålästastes	påläst	JJ:S:BF:NM:GEN
 pålästaste	påläst	JJ:S:BF:M
 pålästastes	påläst	JJ:S:BF:M:GEN
+putt	putt	JJ:PU
+putts	putt	JJ:PU:GEN
+putt	putt	JJ:PN
+putts	putt	JJ:PN:GEN
 putta	putt	JJ:P
 puttas	putt	JJ:P:GEN
 putta	putt	JJ:BF
@@ -1031177,6 +1032082,8 @@ principfastaste	principfast	JJ:S:BF:NM
 principfastastes	principfast	JJ:S:BF:NM:GEN
 principfastaste	principfast	JJ:S:BF:M
 principfastastes	principfast	JJ:S:BF:M:GEN
+presents	present	JJ:PU:GEN
+presents	present	JJ:PN:GEN
 presentas	present	JJ:P:GEN
 presentas	present	JJ:BF:GEN
 presente	present	JJ:M
@@ -1031286,6 +1032193,8 @@ pikantaste	pikant	JJ:S:BF:NM
 pikantastes	pikant	JJ:S:BF:NM:GEN
 pikantaste	pikant	JJ:S:BF:M
 pikantastes	pikant	JJ:S:BF:M:GEN
+permanents	permanent	JJ:PU:GEN
+permanents	permanent	JJ:PN:GEN
 permanentas	permanent	JJ:P:GEN
 permanentas	permanent	JJ:BF:GEN
 permanente	permanent	JJ:M
@@ -1031499,6 +1032408,8 @@ osläcktaste	osläckt	JJ:S:BF:NM
 osläcktastes	osläckt	JJ:S:BF:NM:GEN
 osläcktaste	osläckt	JJ:S:BF:M
 osläcktastes	osläckt	JJ:S:BF:M:GEN
+orätts	orätt	JJ:PU:GEN
+orätts	orätt	JJ:PN:GEN
 orättas	orätt	JJ:P:GEN
 orättas	orätt	JJ:BF:GEN
 orätte	orätt	JJ:M
@@ -1032552,6 +1033463,8 @@ modestares	modest	JJ:K:GEN
 modestasts	modest	JJ:S:GEN
 modestastes	modest	JJ:S:BF:NM:GEN
 modestastes	modest	JJ:S:BF:M:GEN
+moderats	moderat	JJ:PU:GEN
+moderats	moderat	JJ:PN:GEN
 moderatas	moderat	JJ:P:GEN
 moderatas	moderat	JJ:BF:GEN
 moderates	moderat	JJ:M:GEN
@@ -1032659,6 +1033572,8 @@ markantaste	markant	JJ:S:BF:NM
 markantastes	markant	JJ:S:BF:NM:GEN
 markantaste	markant	JJ:S:BF:M
 markantastes	markant	JJ:S:BF:M:GEN
+manifests	manifest	JJ:PU:GEN
+manifests	manifest	JJ:PN:GEN
 manifestas	manifest	JJ:P:GEN
 manifestas	manifest	JJ:BF:GEN
 manifeste	manifest	JJ:M
@@ -1033513,6 +1034428,8 @@ kortklipptaste	kortklippt	JJ:S:BF:NM
 kortklipptastes	kortklippt	JJ:S:BF:NM:GEN
 kortklipptaste	kortklippt	JJ:S:BF:M
 kortklipptastes	kortklippt	JJ:S:BF:M:GEN
+korts	kort	JJ:PU:GEN
+korts	kort	JJ:PN:GEN
 kortas	kort	JJ:P:GEN
 kortas	kort	JJ:BF:GEN
 kortes	kort	JJ:M:GEN
@@ -1033601,6 +1034518,10 @@ konvergentaste	konvergent	JJ:S:BF:NM
 konvergentastes	konvergent	JJ:S:BF:NM:GEN
 konvergentaste	konvergent	JJ:S:BF:M
 konvergentastes	konvergent	JJ:S:BF:M:GEN
+konvalescent	konvalescent	JJ:PU
+konvalescents	konvalescent	JJ:PU:GEN
+konvalescent	konvalescent	JJ:PN
+konvalescents	konvalescent	JJ:PN:GEN
 konvalescenta	konvalescent	JJ:P
 konvalescentas	konvalescent	JJ:P:GEN
 konvalescenta	konvalescent	JJ:BF
@@ -1033629,6 +1034550,8 @@ kontantaste	kontant	JJ:S:BF:NM
 kontantastes	kontant	JJ:S:BF:NM:GEN
 kontantaste	kontant	JJ:S:BF:M
 kontantastes	kontant	JJ:S:BF:M:GEN
+konstants	konstant	JJ:PU:GEN
+konstants	konstant	JJ:PN:GEN
 konstantas	konstant	JJ:P:GEN
 konstantas	konstant	JJ:BF:GEN
 konstante	konstant	JJ:M
@@ -1033641,6 +1034564,10 @@ konstantaste	konstant	JJ:S:BF:NM
 konstantastes	konstant	JJ:S:BF:NM:GEN
 konstantaste	konstant	JJ:S:BF:M
 konstantastes	konstant	JJ:S:BF:M:GEN
+konsonant	konsonant	JJ:PU
+konsonants	konsonant	JJ:PU:GEN
+konsonant	konsonant	JJ:PN
+konsonants	konsonant	JJ:PN:GEN
 konsonanta	konsonant	JJ:P
 konsonantas	konsonant	JJ:P:GEN
 konsonanta	konsonant	JJ:BF
@@ -1034111,6 +1035038,8 @@ irrelevantaste	irrelevant	JJ:S:BF:NM
 irrelevantastes	irrelevant	JJ:S:BF:NM:GEN
 irrelevantaste	irrelevant	JJ:S:BF:M
 irrelevantastes	irrelevant	JJ:S:BF:M:GEN
+invariants	invariant	JJ:PU:GEN
+invariants	invariant	JJ:PN:GEN
 invariantas	invariant	JJ:P:GEN
 invariantas	invariant	JJ:BF:GEN
 invariante	invariant	JJ:M
@@ -1034142,6 +1035071,8 @@ intrikatares	intrikat	JJ:K:GEN
 intrikatasts	intrikat	JJ:S:GEN
 intrikatastes	intrikat	JJ:S:BF:NM:GEN
 intrikatastes	intrikat	JJ:S:BF:M:GEN
+intrigants	intrigant	JJ:PU:GEN
+intrigants	intrigant	JJ:PN:GEN
 intrigantas	intrigant	JJ:P:GEN
 intrigantas	intrigant	JJ:BF:GEN
 intrigantes	intrigant	JJ:M:GEN
@@ -1034698,6 +1035629,10 @@ illitterataste	illitterat	JJ:S:BF:NM
 illitteratastes	illitterat	JJ:S:BF:NM:GEN
 illitterataste	illitterat	JJ:S:BF:M
 illitteratastes	illitterat	JJ:S:BF:M:GEN
+ignorant	ignorant	JJ:PU
+ignorants	ignorant	JJ:PU:GEN
+ignorant	ignorant	JJ:PN
+ignorants	ignorant	JJ:PN:GEN
 ignoranta	ignorant	JJ:P
 ignorantas	ignorant	JJ:P:GEN
 ignoranta	ignorant	JJ:BF
@@ -1035133,6 +1036068,8 @@ halvsmältaste	halvsmält	JJ:S:BF:NM
 halvsmältastes	halvsmält	JJ:S:BF:NM:GEN
 halvsmältaste	halvsmält	JJ:S:BF:M
 halvsmältastes	halvsmält	JJ:S:BF:M:GEN
+halts	halt	JJ:PU:GEN
+halts	halt	JJ:PN:GEN
 haltas	halt	JJ:P:GEN
 haltas	halt	JJ:BF:GEN
 haltes	halt	JJ:M:GEN
@@ -1035302,6 +1036239,8 @@ girväxtaste	girväxt	JJ:S:BF:NM
 girväxtastes	girväxt	JJ:S:BF:NM:GEN
 girväxtaste	girväxt	JJ:S:BF:M
 girväxtastes	girväxt	JJ:S:BF:M:GEN
+gifts	gift	JJ:PU:GEN
+gifts	gift	JJ:PN:GEN
 giftas	gift	JJ:P:GEN
 giftas	gift	JJ:BF:GEN
 giftes	gift	JJ:M:GEN
@@ -1035751,6 +1036690,8 @@ flyhäntaste	flyhänt	JJ:S:BF:NM
 flyhäntastes	flyhänt	JJ:S:BF:NM:GEN
 flyhäntaste	flyhänt	JJ:S:BF:M
 flyhäntastes	flyhänt	JJ:S:BF:M:GEN
+flotts	flott	JJ:PU:GEN
+flotts	flott	JJ:PN:GEN
 flottas	flott	JJ:P:GEN
 flottas	flott	JJ:BF:GEN
 flotte	flott	JJ:M
@@ -1035905,6 +1036846,10 @@ explicitaste	explicit	JJ:S:BF:NM
 explicitastes	explicit	JJ:S:BF:NM:GEN
 explicitaste	explicit	JJ:S:BF:M
 explicitastes	explicit	JJ:S:BF:M:GEN
+expedit	expedit	JJ:PU
+expedits	expedit	JJ:PU:GEN
+expedit	expedit	JJ:PN
+expedits	expedit	JJ:PN:GEN
 expedita	expedit	JJ:P
 expeditas	expedit	JJ:P:GEN
 expedita	expedit	JJ:BF
@@ -1036284,6 +1037229,8 @@ dyrköptaste	dyrköpt	JJ:S:BF:NM
 dyrköptastes	dyrköpt	JJ:S:BF:NM:GEN
 dyrköptaste	dyrköpt	JJ:S:BF:M
 dyrköptastes	dyrköpt	JJ:S:BF:M:GEN
+dominants	dominant	JJ:PU:GEN
+dominants	dominant	JJ:PN:GEN
 dominantas	dominant	JJ:P:GEN
 dominantas	dominant	JJ:BF:GEN
 dominantes	dominant	JJ:M:GEN
@@ -1036495,6 +1037442,8 @@ definitaste	definit	JJ:S:BF:NM
 definitastes	definit	JJ:S:BF:NM:GEN
 definitaste	definit	JJ:S:BF:M
 definitastes	definit	JJ:S:BF:M:GEN
+defekts	defekt	JJ:PU:GEN
+defekts	defekt	JJ:PN:GEN
 defektas	defekt	JJ:P:GEN
 defektas	defekt	JJ:BF:GEN
 defekte	defekt	JJ:M
@@ -1036637,6 +1037586,10 @@ brunsvartaste	brunsvart	JJ:S:BF:NM
 brunsvartastes	brunsvart	JJ:S:BF:NM:GEN
 brunsvartaste	brunsvart	JJ:S:BF:M
 brunsvartastes	brunsvart	JJ:S:BF:M:GEN
+brunett	brunett	JJ:PU
+brunetts	brunett	JJ:PU:GEN
+brunett	brunett	JJ:PN
+brunetts	brunett	JJ:PN:GEN
 brunetta	brunett	JJ:P
 brunettas	brunett	JJ:P:GEN
 brunetta	brunett	JJ:BF
@@ -1036669,6 +1037622,8 @@ brisantaste	brisant	JJ:S:BF:NM
 brisantastes	brisant	JJ:S:BF:NM:GEN
 brisantaste	brisant	JJ:S:BF:M
 brisantastes	brisant	JJ:S:BF:M:GEN
+briljants	briljant	JJ:PU:GEN
+briljants	briljant	JJ:PN:GEN
 briljantas	briljant	JJ:P:GEN
 briljantas	briljant	JJ:BF:GEN
 briljantes	briljant	JJ:M:GEN
@@ -1036707,6 +1037662,8 @@ bredbentaste	bredbent	JJ:S:BF:NM
 bredbentastes	bredbent	JJ:S:BF:NM:GEN
 bredbentaste	bredbent	JJ:S:BF:M
 bredbentastes	bredbent	JJ:S:BF:M:GEN
+brants	brant	JJ:PU:GEN
+brants	brant	JJ:PN:GEN
 brantas	brant	JJ:P:GEN
 brantas	brant	JJ:BF:GEN
 brante	brant	JJ:M
@@ -1036865,6 +1037822,8 @@ blåviolettaste	blåviolett	JJ:S:BF:NM
 blåviolettastes	blåviolett	JJ:S:BF:NM:GEN
 blåviolettaste	blåviolett	JJ:S:BF:M
 blåviolettastes	blåviolett	JJ:S:BF:M:GEN
+blåsts	blåst	JJ:PU:GEN
+blåsts	blåst	JJ:PN:GEN
 blåstas	blåst	JJ:P:GEN
 blåstas	blåst	JJ:BF:GEN
 blåste	blåst	JJ:M
@@ -1037030,6 +1037989,8 @@ betrycktaste	betryckt	JJ:S:BF:NM
 betrycktastes	betryckt	JJ:S:BF:NM:GEN
 betrycktaste	betryckt	JJ:S:BF:M
 betrycktastes	betryckt	JJ:S:BF:M:GEN
+betjänts	betjänt	JJ:PU:GEN
+betjänts	betjänt	JJ:PN:GEN
 betjäntas	betjänt	JJ:P:GEN
 betjäntas	betjänt	JJ:BF:GEN
 betjänte	betjänt	JJ:M
@@ -1037189,6 +1038150,8 @@ barbentaste	barbent	JJ:S:BF:NM
 barbentastes	barbent	JJ:S:BF:NM:GEN
 barbentaste	barbent	JJ:S:BF:M
 barbentastes	barbent	JJ:S:BF:M:GEN
+bankrutts	bankrutt	JJ:PU:GEN
+bankrutts	bankrutt	JJ:PN:GEN
 bankruttas	bankrutt	JJ:P:GEN
 bankruttas	bankrutt	JJ:BF:GEN
 bankrutte	bankrutt	JJ:M
@@ -1037309,6 +1038272,8 @@ alertares	alert	JJ:K:GEN
 alertasts	alert	JJ:S:GEN
 alertastes	alert	JJ:S:BF:NM:GEN
 alertastes	alert	JJ:S:BF:M:GEN
+akuts	akut	JJ:PU:GEN
+akuts	akut	JJ:PN:GEN
 akutas	akut	JJ:P:GEN
 akutas	akut	JJ:BF:GEN
 akute	akut	JJ:M
@@ -1038978,6 +1039943,10 @@ mattsvarta	mattsvart	JJ:BF
 mattsvartas	mattsvart	JJ:BF:GEN
 mattsvarte	mattsvart	JJ:M
 mattsvartes	mattsvart	JJ:M:GEN
+lättvikt	lättvikt	JJ:PU
+lättvikts	lättvikt	JJ:PU:GEN
+lättvikt	lättvikt	JJ:PN
+lättvikts	lättvikt	JJ:PN:GEN
 lättvikta	lättvikt	JJ:P
 lättviktas	lättvikt	JJ:P:GEN
 lättvikta	lättvikt	JJ:BF
@@ -1041991,6 +1042960,8 @@ voluntaristiskas	voluntaristisk	JJ:P:GEN
 voluntaristiskas	voluntaristisk	JJ:BF:GEN
 voluntaristiske	voluntaristisk	JJ:M
 voluntaristiskes	voluntaristisk	JJ:M:GEN
+volontär	volontär	JJ:PU
+volontärs	volontär	JJ:PU:GEN
 volontärt	volontär	JJ:PN
 volontärts	volontär	JJ:PN:GEN
 volontära	volontär	JJ:P
@@ -1045820,6 +1046791,8 @@ peloponnesiska	peloponnesisk	JJ:BF
 peloponnesiskas	peloponnesisk	JJ:BF:GEN
 peloponnesiske	peloponnesisk	JJ:M
 peloponnesiskes	peloponnesisk	JJ:M:GEN
+pedofil	pedofil	JJ:PU
+pedofils	pedofil	JJ:PU:GEN
 pedofilt	pedofil	JJ:PN
 pedofilts	pedofil	JJ:PN:GEN
 pedofila	pedofil	JJ:P
@@ -1046841,6 +1047814,8 @@ neoimpressionistiska	neoimpressionistisk	JJ:BF
 neoimpressionistiskas	neoimpressionistisk	JJ:BF:GEN
 neoimpressionistiske	neoimpressionistisk	JJ:M
 neoimpressionistiskes	neoimpressionistisk	JJ:M:GEN
+nekrofil	nekrofil	JJ:PU
+nekrofils	nekrofil	JJ:PU:GEN
 nekrofilt	nekrofil	JJ:PN
 nekrofilts	nekrofil	JJ:PN:GEN
 nekrofila	nekrofil	JJ:P
@@ -1051217,6 +1052192,8 @@ fantomlika	fantomlik	JJ:BF
 fantomlikas	fantomlik	JJ:BF:GEN
 fantomlike	fantomlik	JJ:M
 fantomlikes	fantomlik	JJ:M:GEN
+fanerogam	fanerogam	JJ:PU
+fanerogams	fanerogam	JJ:PU:GEN
 fanerogamt	fanerogam	JJ:PN
 fanerogamts	fanerogam	JJ:PN:GEN
 fanerogama	fanerogam	JJ:P
@@ -1051317,6 +1052294,8 @@ extrafina	extrafin	JJ:BF
 extrafinas	extrafin	JJ:BF:GEN
 extrafine	extrafin	JJ:M
 extrafines	extrafin	JJ:M:GEN
+exteriör	exteriör	JJ:PU
+exteriörs	exteriör	JJ:PU:GEN
 exteriört	exteriör	JJ:PN
 exteriörts	exteriör	JJ:PN:GEN
 exteriöra	exteriör	JJ:P
@@ -1053415,6 +1054394,7 @@ agrarkommunistiska	agrarkommunistisk	JJ:BF
 agrarkommunistiskas	agrarkommunistisk	JJ:BF:GEN
 agrarkommunistiske	agrarkommunistisk	JJ:M
 agrarkommunistiskes	agrarkommunistisk	JJ:M:GEN
+agrars	agrar	JJ:PU:GEN
 agrarts	agrar	JJ:PN:GEN
 agraras	agrar	JJ:P:GEN
 agraras	agrar	JJ:BF:GEN
@@ -1053486,6 +1054466,7 @@ adiaforistiska	adiaforistisk	JJ:BF
 adiaforistiskas	adiaforistisk	JJ:BF:GEN
 adiaforistiske	adiaforistisk	JJ:M
 adiaforistiskes	adiaforistisk	JJ:M:GEN
+additivs	additiv	JJ:PU:GEN
 additivts	additiv	JJ:PN:GEN
 additivas	additiv	JJ:P:GEN
 additivas	additiv	JJ:BF:GEN
@@ -1055998,6 +1056979,8 @@ underutvecklats	underutvecklad	JJ:PN:GEN
 underutvecklades	underutvecklad	JJ:P:GEN
 underutvecklades	underutvecklad	JJ:BF:GEN
 underutvecklades	underutvecklad	JJ:M:GEN
+undertecknad	undertecknad	JJ:PU
+undertecknads	undertecknad	JJ:PU:GEN
 undertecknat	undertecknad	JJ:PN
 undertecknats	undertecknad	JJ:PN:GEN
 undertecknade	undertecknad	JJ:P
@@ -1057953,6 +1058936,8 @@ sommarvindsomfladdrade	sommarvindsomfladdrad	JJ:BF
 sommarvindsomfladdrades	sommarvindsomfladdrad	JJ:BF:GEN
 sommarvindsomfladdrade	sommarvindsomfladdrad	JJ:M
 sommarvindsomfladdrades	sommarvindsomfladdrad	JJ:M:GEN
+sommarmånad	sommarmånad	JJ:PU
+sommarmånads	sommarmånad	JJ:PU:GEN
 sommarmånat	sommarmånad	JJ:PN
 sommarmånats	sommarmånad	JJ:PN:GEN
 sommarmånade	sommarmånad	JJ:P
@@ -1091262,6 +1092247,7 @@ leopardmönstrade	leopardmönstrad	JJ:BF
 leopardmönstrades	leopardmönstrad	JJ:BF:GEN
 leopardmönstrade	leopardmönstrad	JJ:M
 leopardmönstrades	leopardmönstrad	JJ:M:GEN
+lejd	lejd	JJ:PU
 lejds	lejd	JJ:PU:GEN
 lejt	lejd	JJ:PN
 lejts	lejd	JJ:PN:GEN
@@ -1092911,6 +1093897,8 @@ hörselskadats	hörselskadad	JJ:PN:GEN
 hörselskadades	hörselskadad	JJ:P:GEN
 hörselskadades	hörselskadad	JJ:BF:GEN
 hörselskadades	hörselskadad	JJ:M:GEN
+höjd	höjd	JJ:PU
+höjds	höjd	JJ:PU:GEN
 höjt	höjd	JJ:PN
 höjts	höjd	JJ:PN:GEN
 höjde	höjd	JJ:P
@@ -1093796,7 +1094784,11 @@ handikappanpassade	handikappanpassad	JJ:BF
 handikappanpassades	handikappanpassad	JJ:BF:GEN
 handikappanpassade	handikappanpassad	JJ:M
 handikappanpassades	handikappanpassad	JJ:M:GEN
+handikappads	handikappad	JJ:PU:GEN
 handikappats	handikappad	JJ:PN:GEN
+handikappades	handikappad	JJ:P:GEN
+handikappades	handikappad	JJ:BF:GEN
+handikappades	handikappad	JJ:M:GEN
 halvskyddad	halvskyddad	JJ:PU
 halvskyddads	halvskyddad	JJ:PU:GEN
 halvskyddat	halvskyddad	JJ:PN
@@ -1098084,8 +1099076,12 @@ affekterades	affekterad	JJ:M:GEN
 50-talsinspirerades	50-talsinspirerad	JJ:BF:GEN
 50-talsinspirerade	50-talsinspirerad	JJ:M
 50-talsinspirerades	50-talsinspirerad	JJ:M:GEN
+vänsters	vänster	JJ:PU:GEN
+vänsters	vänster	JJ:PN:GEN
 vänstras	vänster	JJ:P:GEN
 vänstras	vänster	JJ:BF:GEN
+högers	höger	JJ:PU:GEN
+högers	höger	JJ:PN:GEN
 högras	höger	JJ:P:GEN
 högras	höger	JJ:BF:GEN
 tjuguförsta	tjuguförsta	JJ:P
@@ -1098145,6 +1099141,8 @@ ovanbemälda	ovanbemälda	JJ:BF
 ovanbemäldas	ovanbemälda	JJ:BF:GEN
 ovanbemälde	ovanbemälda	JJ:M
 ovanbemäldes	ovanbemälda	JJ:M:GEN
+nästas	nästa	JJ:P:GEN
+nästas	nästa	JJ:BF:GEN
 nästes	nästa	JJ:M:GEN
 nyssnämnda	nyssnämnda	JJ:P
 nyssnämndas	nyssnämnda	JJ:P:GEN
@@ -1098190,6 +1099188,8 @@ underst	underst	AB
 underdånigst	underdånigst	AB
 tidigast	tidigast	AB
 nederst	nederst	AB
+mitterst	mitterst	AB
+mellerst	mellerst	AB
 innerst	innerst	AB
 hiterst	hiterst	AB
 förnämligast	förnämligast	AB
@@ -1098229,6 +1099229,7 @@ tillfinnandes	tillfinnandes	AB
 tilldels	tilldels	AB
 särskilt	särskilt	AB
 särla	särla	AB
+syd	syd	AB
 svåra	svåra	AB
 stint	stint	AB
 sta	sta	AB
@@ -1098248,16 +1099249,20 @@ rykande	rykande	AB
 runtikring	runtikring	AB
 ritardando	ritardando	AB
 reverenter	reverenter	AB
+ren	ren	AB
 relativt	relativt	AB
 realiter	realiter	AB
 privatim	privatim	AB
 presto	presto	AB
+platt	platt	AB
 pizzicato	pizzicato	AB
 pin	pin	AB
+piano	piano	AB
 pianissimo	pianissimo	AB
 partout	partout	AB
 parlando	parlando	AB
 ovanbords	ovanbords	AB
+ost	ost	AB
 oppåt	oppåt	AB
 oppåner	oppåner	AB
 oppåned	oppåned	AB
@@ -1098272,6 +1099277,7 @@ obehindrat	obehindrat	AB
 oavvänt	oavvänt	AB
 nästgårds	nästgårds	AB
 normaliter	normaliter	AB
+nordan	nordan	AB
 nerströms	nerströms	AB
 nerom	nerom	AB
 nattetid	nattetid	AB
@@ -1098290,24 +1099296,32 @@ likvisst	likvisst	AB
 likmätigt	likmätigt	AB
 largo	largo	AB
 largetto	largetto	AB
+kull	kull	AB
+kloss	kloss	AB
+jätte	jätte	AB
 inomlands	inomlands	AB
 illande	illande	AB
 härstädes	härstädes	AB
 härjämte	härjämte	AB
 härhemma	härhemma	AB
 hjärtans	hjärtans	AB
+hem	hem	AB
 gudinog	gudinog	AB
 gudilov	gudilov	AB
 gränsle	gränsle	AB
 grave	grave	AB
+galant	galant	AB
 fördevind	fördevind	AB
 förbålt	förbålt	AB
 franko	franko	AB
 formaliter	formaliter	AB
 fob	fob	AB
+flott	flott	AB
 flerstädes	flerstädes	AB
+fett	fett	AB
 fastmera	fastmera	AB
 extempore	extempore	AB
+express	express	AB
 evar	evar	AB
 esomoftast	esomoftast	AB
 ellande	ellande	AB
@@ -1098318,6 +1099332,7 @@ dymedelst	dymedelst	AB
 dymedels	dymedels	AB
 diminuendo	diminuendo	AB
 deuce	deuce	AB
+crescendo	crescendo	AB
 comme-il-faut	comme-il-faut	AB
 cif	cif	AB
 Celsius	Celsius	AB
@@ -1098334,6 +1099349,8 @@ avista	avista	AB
 amok	amok	AB
 alpari	alpari	AB
 alfresko	alfresko	AB
+akter	akter	AB
+adagio	adagio	AB
 övergångsvis	övergångsvis	AB
 överalltifrån	överalltifrån	AB
 östöver	östöver	AB
@@ -1098355,6 +1099372,7 @@ västpå	västpå	AB
 vänskapligen	vänskapligen	AB
 vådligen	vådligen	AB
 visligen	visligen	AB
+vintertid	vintertid	AB
 vidpass	vidpass	AB
 varvidlag	varvidlag	AB
 vartsomhelst	vartsomhelst	AB
@@ -1098368,6 +1099386,7 @@ uppepå	uppepå	AB
 undertill	undertill	AB
 underhand	underhand	AB
 tätt	tätt	AB
+typ	typ	AB
 tvärsom	tvärsom	AB
 tvärsemot	tvärsemot	AB
 tvångsvis	tvångsvis	AB
@@ -1098387,12 +1099406,14 @@ terminsvis	terminsvis	AB
 telefonledes	telefonledes	AB
 säsongsvis	säsongsvis	AB
 säckvis	säckvis	AB
+synd	synd	AB
 sydvart	sydvart	AB
 svinbra	svinbra	AB
 ställvis	ställvis	AB
 styvt	styvt	AB
 storliga	storliga	AB
 språngvis	språngvis	AB
+sommartid	sommartid	AB
 snarliga	snarliga	AB
 skymfligen	skymfligen	AB
 skvättvis	skvättvis	AB
@@ -1098402,6 +1099423,7 @@ skedvis	skedvis	AB
 sjöledes	sjöledes	AB
 sjukt	sjukt	AB
 sjuhelvetes	sjuhelvetes	AB
+sen	sen	AB
 sektorsvis	sektorsvis	AB
 sektionsvis	sektionsvis	AB
 saligen	saligen	AB
@@ -1098480,6 +1099502,7 @@ kustnära	kustnära	AB
 kundnära	kundnära	AB
 kräsligen	kräsligen	AB
 kranbalksvis	kranbalksvis	AB
+kort	kort	AB
 korteligen	korteligen	AB
 korgvis	korgvis	AB
 kommunvis	kommunvis	AB
@@ -1098514,6 +1099537,7 @@ hemskt	hemskt	AB
 helt	helt	AB
 hejvilt	hejvilt	AB
 hartnär	hartnär	AB
+grymt	grymt	AB
 gruvligen	gruvligen	AB
 grundligen	grundligen	AB
 granneligen	granneligen	AB
@@ -1098529,6 +1099553,7 @@ förbundsvis	förbundsvis	AB
 föralldel	föralldel	AB
 fullkomligen	fullkomligen	AB
 fruktansvärt	fruktansvärt	AB
+fortsatt	fortsatt	AB
 flygledes	flygledes	AB
 flockvis	flockvis	AB
 evart	evart	AB
@@ -1098560,6 +1099585,7 @@ dussinvis	dussinvis	AB
 droppvis	droppvis	AB
 droppstilla	droppstilla	AB
 djävligt	djävligt	AB
+dikt	dikt	AB
 buntvis	buntvis	AB
 brigadvis	brigadvis	AB
 bataljonsvis	bataljonsvis	AB
@@ -1098579,6 +1099605,11 @@ alternativt	alternativt	AB
 alltmindre	alltmindre	AB
 alltframgent	alltframgent	AB
 alltemellan	alltemellan	AB
+akut	akut	AB
+närmare	nära	AB
+närmre	nära	AB
+närmast	nära	AB
+närmst	nära	AB
 mer	mycket	AB
 mera	mycket	AB
 mest	mycket	AB
@@ -1098594,6 +1099625,9 @@ hellre	gärna	AB
 helst	gärna	AB
 mindre	föga	AB
 minst	föga	AB
+bättre	bra	AB
+bäst	bra	AB
+saktare	sakta	AB
 saktast	sakta	AB
 oftare	ofta	AB
 oftast	ofta	AB

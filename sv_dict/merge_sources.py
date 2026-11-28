@@ -64,6 +64,30 @@ def read_saldo(path: Path) -> list[tuple[str, str, str]]:
     return rows
 
 
+OPEN_CLASSES = {"NN", "VB", "JJ", "AB", "NL"}
+
+
+def is_missing_open_class(tag: str, old_classes: set[str]) -> bool:
+    """True for a SALDO reading of a word class the old entry lacks, when
+    both sides are open classes (or numerals). Function words are left as
+    they are: "om" must not gain the noun "ohm", nor "samma" a pronoun
+    reading the rules do not expect.
+
+    Adjectives do not gain noun readings: SALDO has rare nouns spelled like
+    common adjectives ("ny", "stor", "glad"), and with them "en helt ny
+    form" reads as article + adjective + noun to the gender rules (20
+    false positives on Talbanken+LinES). Adverbs do not gain adjective
+    readings either: SALDO tags indeclinable "lagom", "gratis", "gradvis"
+    JJ:PU only, so "ett lagom tag" looked like a gender error."""
+    new_class = tag.split(":")[0]
+    if new_class == "NN" and old_classes == {"JJ"}:
+        return False
+    if new_class == "JJ" and old_classes == {"AB"}:
+        return False
+    return (new_class in OPEN_CLASSES and new_class not in old_classes
+            and old_classes <= OPEN_CLASSES)
+
+
 def merge(existing: list[tuple[str, str, str]], saldo: list[tuple[str, str, str]]):
     existing_set = set(existing)
     # Anything already covered for this exact (form, lemma) pair, regardless
@@ -80,6 +104,13 @@ def merge(existing: list[tuple[str, str, str]], saldo: list[tuple[str, str, str]
     # readings dictionary-wide were affected before this fix.
     existing_form_lemma = {(f, l) for f, l, _ in existing}
     existing_noun_form_lemma = {(f, l) for f, l, t in existing if t.startswith("NN:")}
+    # Word classes per (form, lemma). Homographs of different classes share
+    # form and lemma ("två" the numeral and the verb, "botten" the noun and
+    # the adjective), so the pair check above also dropped SALDO's reading
+    # for the other class: the old dictionary kept only one of them.
+    existing_classes: dict[tuple[str, str], set[str]] = {}
+    for f, l, t in existing:
+        existing_classes.setdefault((f, l), set()).add(t.split(":")[0])
 
     added = []
     added_set = set()
@@ -95,7 +126,8 @@ def merge(existing: list[tuple[str, str, str]], saldo: list[tuple[str, str, str]
         # must not gain noun readings next to their function-word ones.
         if (form, lemma) in existing_form_lemma and not (
                 tag.startswith(("NN:OF:PLU", "NN:BF:PLU"))
-                and (form, lemma) in existing_noun_form_lemma):
+                and (form, lemma) in existing_noun_form_lemma) and not (
+                is_missing_open_class(tag, existing_classes[(form, lemma)])):
             continue
         added.append(row)
         added_set.add(row)
